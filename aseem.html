@@ -128,6 +128,15 @@
   .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+  /* ---------- real pet photos ---------- */
+  .hero-grid #petStage{aspect-ratio:auto!important;overflow:visible;background:none}
+  .pets{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+  .pet{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#eef6f4;aspect-ratio:3/4;box-shadow:0 10px 30px rgba(18,80,74,.10)}
+  .pet img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease,filter .4s ease}
+  .pet figcaption{position:absolute;inset:auto 10px 10px 10px;background:rgba(255,255,255,.94);color:#0f4a45;font-size:.78rem;font-weight:800;border-radius:999px;padding:4px 10px;text-align:center}
+  .pets.sel-dog .pet[data-k="CAT"] img,.pets.sel-cat .pet[data-k="DOG"] img{filter:grayscale(.55) brightness(.94);transform:scale(.97)}
+  .pets .species{top:10px;inset-inline-end:auto;inset-inline-start:50%;transform:translateX(50%)}
 </style>
 </head>
 <body>
@@ -158,12 +167,13 @@
           <span><b>4.3</b> من 102 مراجعة على جوجل</span>
         </div>
       </div>
-      <div id="petStage">
+      <div id="petStage" class="pets sel-dog">
+        <figure class="pet" data-k="DOG"><img data-img="DOG" src="" alt="كلب في العيادة"><figcaption>كلاب</figcaption></figure>
+        <figure class="pet" data-k="CAT"><img data-img="CAT" src="" alt="قطة في العيادة"><figcaption>قطط</figcaption></figure>
         <div class="species">
           <button id="spDog" aria-pressed="true">كلب</button>
           <button id="spCat" aria-pressed="false">قطة</button>
         </div>
-        <span class="hint">اسحب تلف الحيوان</span>
       </div>
     </div>
     <div class="wrap stats">
@@ -397,7 +407,8 @@
     views.push(v);
     return v;
   }
-  var stage1 = makeView(document.getElementById('petStage'));
+  var petHolder = document.createElement('div');
+  var stage1 = {el:petHolder, r:{render:function(){}, setSize:function(){}, setPixelRatio:function(){}}, cam:new THREE.PerspectiveCamera()};
   var stage2 = makeView(document.getElementById('caseStage'));
 
   var scene = new THREE.Scene();
@@ -493,11 +504,15 @@
 
   document.getElementById('spDog').addEventListener('click', function(){
     species = 'dog'; this.setAttribute('aria-pressed','true');
-    document.getElementById('spCat').setAttribute('aria-pressed','false'); buildPet();
+    document.getElementById('spCat').setAttribute('aria-pressed','false');
+    document.getElementById('petStage').classList.add('sel-dog');
+    document.getElementById('petStage').classList.remove('sel-cat');
   });
   document.getElementById('spCat').addEventListener('click', function(){
     species = 'cat'; this.setAttribute('aria-pressed','true');
-    document.getElementById('spDog').setAttribute('aria-pressed','false'); buildPet();
+    document.getElementById('spDog').setAttribute('aria-pressed','false');
+    document.getElementById('petStage').classList.add('sel-cat');
+    document.getElementById('petStage').classList.remove('sel-dog');
   });
 
   var rotY = 0.5, targetRotY = 0.5, drag = false, lastX = 0, auto = true;
@@ -540,5 +555,6 @@
   renderCase(activeCase);
 })();
 </script>
+<script src="aseem-photos.js"></script>
 </body>
 </html>
