@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كارما كار كير ٧٧ — المنصورة | غسيل وتنظيف سيارات</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0E12;--coal:#14181F;--coal2:#1D232C;--line:#2A323D;--cyan:#3DE1FF;--amber:#FFC53D;--paper:#F4F6F9;--mut:#93A1B3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--ink);color:#E7EDF5;line-height:1.8}
+h1,h2,h3,.cg{font-family:'Cairo',sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
+header{position:sticky;top:0;z-index:40;background:rgba(11,14,18,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(145deg,#1B2430,#0C1116);color:var(--cyan);display:grid;place-items:center;font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;border:1.5px solid #33414F;flex:0 0 auto;box-shadow:0 0 18px rgba(61,225,255,.16)}
+.bn{font-family:'Cairo',sans-serif;font-size:15px;font-weight:900;line-height:1.35}
+.bs{font-size:11.5px;color:var(--mut)}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--cyan);color:#04222B;padding:10px 17px;border-radius:10px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif}
+.btn.amber{background:var(--amber);color:#2A1B00}
+.btn.ghost{background:transparent;color:#DCE7F2;border:1.4px solid #3B4757}
+.wrap{max-width:1060px;margin:auto;padding:0 16px}
+.hero{padding:26px 0 6px;display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;color:var(--cyan);border:1px solid #2C3B49;background:#111A21;padding:5px 11px;border-radius:99px;margin-bottom:12px}
+h1{font-size:34px;line-height:1.4;font-weight:900}
+@media(max-width:860px){h1{font-size:26px}}
+h1 em{font-style:normal;color:var(--amber)}
+.lead{color:#B9C7D6;font-size:14.5px;margin-top:11px;max-width:46ch}
+.cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--mut)}
+.meta b{color:#EAF2FA;font-family:'Cairo',sans-serif}
+.heroimg{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative;background:#0F141A}
+.heroimg img{width:100%;height:400px;object-fit:cover}
+@media(max-width:860px){.heroimg img{height:240px}}
+.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(5,8,11,.94),transparent);color:#CFE0EE;font-size:11px;padding:24px 12px 9px}
+.hazard{height:8px;background:repeating-linear-gradient(45deg,#FFC53D 0 12px,#171B21 12px 24px);opacity:.85}
+section{padding:44px 0}
+.sec-h{font-size:24px;font-weight:900;margin-bottom:6px}
+.sec-p{color:var(--mut);font-size:13.5px;margin-bottom:22px}
+.card{background:var(--coal);border:1px solid var(--line);border-radius:18px}
+/* configurator */
+.cfg{display:grid;grid-template-columns:1fr 330px;gap:16px}
+@media(max-width:860px){.cfg{grid-template-columns:1fr}}
+.stage{position:relative;border-radius:18px;overflow:hidden;background:radial-gradient(circle at 50% 34%,#22303C 0%,#0D1218 62%,#080B0F 100%);border:1px solid var(--line);min-height:360px}
+#car{display:block;width:100%;height:360px;touch-action:pan-y}
+.stage .hint{position:absolute;top:10px;inset-inline-start:12px;font-size:11px;color:#8FA3B6;background:rgba(8,12,16,.6);padding:4px 9px;border-radius:99px;border:1px solid #26313C}
+.stage .stagenote{position:absolute;bottom:9px;inset-inline-start:12px;font-size:11.5px;color:#BBD0E2;background:rgba(8,12,16,.62);padding:5px 10px;border-radius:8px;border:1px solid #26313C}
+.panel{padding:16px}
+.plabel{font-size:11.5px;font-weight:700;color:var(--mut);margin:0 0 8px}
+.pkgs{display:grid;gap:7px;margin-bottom:14px}
+.pkg{display:flex;align-items:center;gap:9px;text-align:start;background:#101620;border:1px solid #2A3542;color:#D7E3EF;padding:9px 11px;border-radius:11px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:13px;transition:.18s}
+.pkg:hover{border-color:#3B4C5E}
+.pkg.on{border-color:var(--cyan);background:#0E2028;box-shadow:0 0 0 1px rgba(61,225,255,.25) inset}
+.pkg .dot{width:9px;height:9px;border-radius:50%;background:#3A4756;flex:0 0 auto}
+.pkg.on .dot{background:var(--cyan);box-shadow:0 0 9px var(--cyan)}
+.cols{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid #2B3642;cursor:pointer}
+.sw.on{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.14)}
+.panel .note{font-size:11.5px;color:var(--mut);border-top:1px dashed #2A3542;padding-top:10px}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.svc{background:var(--coal);border:1px solid var(--line);border-radius:16px;padding:17px}
+.svc h3{font-size:16px;margin-bottom:6px}
+.svc p{font-size:13px;color:#AFBECE}
+.svc .ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#0F1A22;border:1px solid #2A3B48;margin-bottom:10px;font-size:16px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
+.gal figure{border-radius:13px;overflow:hidden;border:1px solid var(--line);background:#0E141A;position:relative}
+.gal img{width:100%;height:150px;object-fit:cover;transition:.3s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;inset-inline:0;bottom:0;font-size:10.5px;padding:16px 8px 6px;background:linear-gradient(to top,rgba(4,7,10,.92),transparent);color:#C9DBEA}
+/* band */
+.band{background:linear-gradient(120deg,#0F2A33,#101A22 60%,#1A1410);border:1px solid #27414D;border-radius:20px;padding:26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.band h2{font-size:21px}
+.band p{color:#A9BCCD;font-size:13px;margin-top:5px;max-width:52ch}
+/* info */
+.info{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+.box{background:var(--coal);border:1px solid var(--line);border-radius:16px;padding:17px}
+.box h3{font-size:15px;margin-bottom:9px}
+.kv{display:flex;gap:9px;font-size:13px;color:#B7C6D5;padding:7px 0;border-bottom:1px dashed #232D38}
+.kv:last-child{border:0}
+.kv b{color:#EAF2FA;min-width:74px;font-weight:700;font-family:'Cairo',sans-serif;font-size:12.5px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:#7E8FA1;font-size:12px;text-align:center;line-height:2}
+.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:11px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.45);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+</style>
+</head>
+<body>
+<div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+<header>
+  <div class="hrow">
+    <div class="logo">77</div>
+    <div>
+      <div class="bn">كارما كار كير ٧٧</div>
+      <div class="bs">غسيل وتنظيف سيارات · المنصورة</div>
+    </div>
+    <div class="sp"></div>
+    <a class="btn" href="https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%A8%D8%A7%D9%83%D8%AF%D8%AC%20%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener">اسأل على واتساب</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">★ 5.0 على جوجل · 37 مراجعة</div>
+      <h1>عربيتك داخلة مغبّرة،<br>وخارجة <em>بتلمع زي المعرض</em></h1>
+      <p class="lead">كارما كار كير ٧٧ في المنصورة — غسيل وتنظيف من برّه لجوّه. اختار الباكدج على الشاشة وشوف العربية بتتغسل قدامك، وبعدين ابعتلهم على واتساب يظبطوا معاك الميعاد.</p>
+      <div class="cta">
+        <a class="btn amber" href="https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%BA%D8%B3%D9%8A%D9%84%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener">احجز غسلة على واتساب</a>
+        <a class="btn ghost" href="tel:+201012400680">اتصل: 01012400680</a>
+      </div>
+      <div class="meta">
+        <div>المنصورة · <b>مصنع الكارتون، خلف طريق الميناء</b></div>
+        <div>مفتوح لحد <b>١ بعد منتصف الليل</b></div>
+      </div>
+    </div>
+    <div class="heroimg">
+      <img id="heroPh" alt="كارما كار كير ٧٧ — مدخل المحطة">
+      <div class="cap">صورة من صفحتهم على جوجل ماب — مدخل المحطة</div>
+    </div>
+  </div>
+</div>
+
+<div class="hazard"></div>
+
+<section>
+  <div class="wrap">
+    <h2 class="sec-h">اختار الباكدج وشوف العربية بتتغسل</h2>
+    <p class="sec-p">حرّك الماوس أو صوّب بإصبعك على العربية لتدويرها. الباكدج بيغيّر شكل الغسيل على الشاشة — السعر بقى حسب حجم العربية، فاسألهم على واتساب.</p>
+    <div class="cfg">
+      <div class="stage">
+        <canvas id="car"></canvas>
+        <div class="hint">اسحب لتدوير العربية</div>
+        <div class="stagenote" id="stagenote">غسيل خارجي — رغوة وبعدين شطف</div>
+      </div>
+      <div class="panel card">
+        <p class="plabel">الباكدج</p>
+        <div class="pkgs" id="pkgs">
+          <button class="pkg on" data-p="0"><span class="dot"></span>غسيل خارجي — رغوة وشطف وتجفيف</button>
+          <button class="pkg" data-p="1"><span class="dot"></span>غسيل داخلي وخارجي</button>
+          <button class="pkg" data-p="2"><span class="dot"></span>تنظيف داخلي بالتفصيل</button>
+          <button class="pkg" data-p="3"><span class="dot"></span>تلميع ولمعة نهائية</button>
+        </div>
+        <p class="plabel">لون العربية</p>
+        <div class="cols" id="cols">
+          <button class="sw on" data-c="#B9C3CC" style="background:#B9C3CC"></button>
+          <button class="sw" data-c="#1B1F24" style="background:#1B1F24"></button>
+          <button class="sw" data-c="#8E2B2B" style="background:#8E2B2B"></button>
+          <button class="sw" data-c="#1E4B7A" style="background:#1E4B7A"></button>
+          <button class="sw" data-c="#D9D2C2" style="background:#D9D2C2"></button>
+        </div>
+        <p class="note">الأسعار مش معلنة على صفحتهم، فمش هنخترعها: اسألهم على واتساب وهم بيقولولك السعر على حسب نوع العربية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <h2 class="sec-h">اللي بيبان من شغلهم</h2>
+    <p class="sec-p">الخدمات دي مستخرجة من صور شغلهم نفسهم على جوجل ماب — مش من كلامنا.</p>
+    <div class="grid3">
+      <div class="svc"><div class="ico">💧</div><h3>غسيل خارجي</h3><p>رغوة وشطف وتجفيف في باية الغسيل بتاعتهم — الحوائط فيها أسهم صفرا ومسار مياه.</p></div>
+      <div class="svc"><div class="ico">🧽</div><h3>تنظيف داخلي</h3><p>صور شغلهم فيها تنظيف الكراسي الجلد والتابلوه والفرش — من جوّه بالتفصيل.</p></div>
+      <div class="svc"><div class="ico">✨</div><h3>لمعة وتلميع</h3><p>اللمعة النهائية بعد الغسيل. لو عايز باكدج تلميع كامل، اسألهم على واتساب.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <h2 class="sec-h">صور من شغلهم</h2>
+    <p class="sec-p">كل الصور دي من صفحتهم على جوجل ماب.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>عايز تحجز قبل ما تروح؟</h2>
+        <p>ابعتلهم على واتساب: نوع العربية والوقت اللي يناسبك، وهما يقولولك السعر والميعاد على طول.</p>
+      </div>
+      <a class="btn amber" href="https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%BA%D8%B3%D9%8A%D9%84%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87" target="_blank" rel="noopener">افتح واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="info">
+      <div class="box">
+        <h3>العنوان والمواعيد</h3>
+        <div class="kv"><b>العنوان</b><span>مصنع الكارتون، المربع خلف طريق الميناء، عيد — محافظة الدقهلية 35111 (ثان المنصورة)</span></div>
+        <div class="kv"><b>التليفون</b><span>01012400680</span></div>
+        <div class="kv"><b>المواعيد</b><span>مفتوح لحد ١ بعد منتصف الليل — حسب إعلانهم على جوجل، والأفضل تتأكد قبل ما تروح.</span></div>
+        <div class="kv"><b>التقييم</b><span>5.0 من 37 مراجعة على جوجل</span></div>
+      </div>
+      <div class="box">
+        <h3>ليه صفحة زي دي؟</h3>
+        <p style="font-size:13px;color:#AFBECE">لأن الزبون بيدوّر قبل ما يروح. صفحة فيها صور شغلك وباكدجاتك وزرار واتساب بتوفر عليك مكالمات، وبتخلي اللي لاقاك على جوجل يثق ويروح على طول.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+          <a class="btn ghost" href="https://maps.google.com/?q=%D9%83%D8%A7%D8%B1%D9%85%D8%A7+%D9%83%D8%A7%D8%B1+%D9%83%D9%8A%D8%B1+Karma+car+care+77+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener">الموقع على الخريطة</a>
+          <a class="btn ghost" href="tel:+201012400680">اتصال</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    كارما كار كير ٧٧ — المنصورة · غسيل وتنظيف سيارات<br>
+    نموذج تصميم مقترح من إعداد هاجر عبد الحكيم — الصفحة دي مش الموقع الرسمي للنشاط، وكل الصور والمعلومات من إعلانهم المعلن على جوجل ماب.
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201012400680?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener">واتساب</a>
+
+<script src="karma-photos.js"></script>
+<script src="karma-photos2.js"></script>
+<script src="karma-photos3.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+(function(){
+  var P = Object.assign({},window.KM_P,window.KM_P1,window.KM_P2,window.KM_P3);
+  var keys = Object.keys(P);
+  function u(v){return !v?'' : (v.indexOf('data:')===0?v:'data:image/jpeg;base64,'+v);}
+  document.getElementById('heroPh').src = u(P.p0);
+  var gal = document.getElementById('gal');
+  var caps = ['مدخل المحطة بالليل','لوحة كارما ٧٧','الباية من برّه','العربية جوّه الباية','أرضية الباية والأسهم','تنظيف الكراسي','التابلوه والفرش','مدخل تاني','العربية على البوابة','الشغل بالليل'];
+  keys.slice(1,9).forEach(function(k,i){
+    var f=document.createElement('figure');
+    f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من شغل كارما كار كير ٧٧"><figcaption>'+(caps[i+1]||'من شغلهم')+'</figcaption>';
+    gal.appendChild(f);
+  });
+
+  // ---- three.js car
+  var cv=document.getElementById('car');
+  var renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  var scene=new THREE.Scene();
+  var cam=new THREE.PerspectiveCamera(38,1,0.1,100);
+  cam.position.set(4.6,1.9,5.6); cam.lookAt(0,0.6,0);
+  scene.add(new THREE.HemisphereLight(0x9fd9ff,0x101820,1.15));
+  var d1=new THREE.DirectionalLight(0xffffff,1.5); d1.position.set(5,7,4); scene.add(d1);
+  var d2=new THREE.DirectionalLight(0x3de1ff,0.9); d2.position.set(-5,3,-4); scene.add(d2);
+  var d3=new THREE.DirectionalLight(0xffc53d,0.5); d3.position.set(0,2,6); scene.add(d3);
+
+  var grp=new THREE.Group(); scene.add(grp);
+  var paint=new THREE.MeshStandardMaterial({color:0xB9C3CC,metalness:0.65,roughness:0.3});
+  var glass=new THREE.MeshStandardMaterial({color:0x1B2A38,metalness:0.9,roughness:0.12});
+  var dark=new THREE.MeshStandardMaterial({color:0x15181C,roughness:0.85});
+  var chrome=new THREE.MeshStandardMaterial({color:0xDDE6EE,metalness:1,roughness:0.2});
+  function box(w,h,d,m,x,y,z){var b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);grp.add(b);return b;}
+  box(3.5,0.62,1.72,paint,0,0.62,0);        // body
+  box(2.0,0.5,1.6,paint,-0.2,1.12,0);    // cabin base
+  box(1.88,0.44,1.5,glass,-0.2,1.14,0);      // glass
+  box(1.94,0.1,1.54,paint,-0.2,1.38,0);    // roof
+  box(0.42,0.2,1.66,dark,1.62,0.62,0);      // front
+  box(0.24,0.16,1.6,chrome,1.74,0.72,0);
+  box(0.3,0.18,1.66,dark,-1.7,0.64,0);      // rear
+  var wm=new THREE.MeshStandardMaterial({color:0x101316,roughness:0.9});
+  var hm=new THREE.MeshStandardMaterial({color:0xB8C2CC,metalness:1,roughness:0.28});
+  [[1.1,0.86],[-1.1,0.86],[1.1,-0.86],[-1.1,-0.86]].forEach(function(p){
+    var w=new THREE.Mesh(new THREE.CylinderGeometry(0.44,0.44,0.3,26),wm);
+    w.rotation.x=Math.PI/2; w.position.set(p[0],0.44,p[1]); grp.add(w);
+    var h=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.32,20),hm);
+    h.rotation.x=Math.PI/2; h.position.set(p[0],0.44,p[1]); grp.add(h);
+  });
+  var lamp=new THREE.MeshStandardMaterial({color:0xFFF6D6,emissive:0xFFE9A8,emissiveIntensity:1.6,roughness:0.4});
+  var tail=new THREE.MeshStandardMaterial({color:0x8E1B1B,emissive:0xC01818,emissiveIntensity:1.2,roughness:0.5});
+  box(0.1,0.16,0.34,lamp,1.83,0.66,0.55); box(0.1,0.16,0.34,lamp,1.83,0.66,-0.55);
+  box(0.1,0.14,0.3,tail,-1.85,0.7,0.55); box(0.1,0.14,0.3,tail,-1.85,0.7,-0.55);
+  // ground glow
+  var ring=new THREE.Mesh(new THREE.CircleGeometry(3.1,48),new THREE.MeshBasicMaterial({color:0x3DE1FF,transparent:true,opacity:0.06}));
+  ring.rotation.x=-Math.PI/2; ring.position.y=0.005; scene.add(ring);
+
+  // foam particles
+  var foamGeo=new THREE.BufferGeometry();
+  var N=260, pos=new Float32Array(N*3), seed=[];
+  for(var i=0;i<N;i++){
+    var a=Math.random()*Math.PI*2, r=0.2+Math.random()*1.9;
+    pos[i*3]=Math.cos(a)*r; pos[i*3+1]=0.35+Math.random()*1.5; pos[i*3+2]=Math.sin(a)*r*0.55;
+    seed.push(Math.random()*6.28);
+  }
+  foamGeo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  var foam=new THREE.Points(foamGeo,new THREE.PointsMaterial({color:0xFFFFFF,size:0.3,transparent:true,opacity:0.75,depthWrite:false}));
+  grp.add(foam);
+  // shine flash
+  var flash=new THREE.PointLight(0xffffff,0,14); flash.position.set(0,2.4,0); scene.add(flash);
+
+  var state={pkg:0,foamTarget:1,flashT:0,rot:-0.6,drag:false,lastX:0,vel:0.16};
+  var notes=['غسيل خارجي — رغوة وبعدين شطف','غسيل داخلي وخارجي — برّه وجوّه','تنظيف داخلي بالتفصيل — كراسي وتابلوه','تلميع ولمعة نهائية'];
+  var noteEl=document.getElementById('stagenote');
+
+  function setPkg(i){
+    state.pkg=i; noteEl.textContent=notes[i];
+    state.foamTarget = (i===0||i===1)?1:0;
+    if(i===3) state.flashT=1;
+    if(i===2) state.flashT=0.45;
+    Array.prototype.forEach.call(document.querySelectorAll('#pkgs .pkg'),function(b,k){b.classList.toggle('on',k===i)});
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('#pkgs .pkg'),function(b){
+    b.addEventListener('click',function(){setPkg(+b.dataset.p)});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(b){
+    b.addEventListener('click',function(){
+      paint.color.set(b.dataset.c);
+      Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(x){x.classList.toggle('on',x===b)});
+    });
+  });
+  function down(x){state.drag=true;state.lastX=x;}
+  function move(x){if(!state.drag)return;state.vel=(x-state.lastX)*0.012;state.rot+=state.vel;state.lastX=x;}
+  function up(){state.drag=false;}
+  cv.addEventListener('pointerdown',function(e){down(e.clientX)});
+  window.addEventListener('pointermove',function(e){move(e.clientX)});
+  window.addEventListener('pointerup',up);
+  cv.addEventListener('touchstart',function(e){down(e.touches[0].clientX)},{passive:true});
+  cv.addEventListener('touchmove',function(e){move(e.touches[0].clientX)},{passive:true});
+  cv.addEventListener('touchend',up);
+
+  function size(){
+    var w=cv.clientWidth||360, h=cv.clientHeight||360;
+    renderer.setSize(w,h,false);
+    cam.aspect=w/h; cam.updateProjectionMatrix();
+  }
+  window.addEventListener('resize',size); size();
+
+  var t0=performance.now();
+  function loop(now){
+    var t=(now-t0)/1000;
+    if(!state.drag){ state.rot+=state.vel; state.vel+=(0.16-state.vel)*0.02; }
+    grp.rotation.y=state.rot;
+    foam.material.opacity += (state.foamTarget*0.9 - foam.material.opacity)*0.04;
+    if(foam.material.opacity>0.02){
+      var p=foamGeo.attributes.position.array;
+      for(var i=0;i<N;i++){ p[i*3+1]=0.35+Math.abs(Math.sin(t*0.9+seed[i]))*1.55; }
+      foamGeo.attributes.position.needsUpdate=true;
+      foam.rotation.y=-state.rot*0.6;
+    }
+    if(state.flashT>0){ state.flashT-=0.012; flash.intensity=Math.max(0,state.flashT*2.6); }
+    else flash.intensity=0;
+    paint.roughness = state.pkg===3 ? 0.1 : 0.3;
+    paint.metalness = state.pkg===3 ? 0.85 : 0.65;
+    renderer.render(scene,cam);
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
