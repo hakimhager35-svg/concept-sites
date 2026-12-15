@@ -1,0 +1,940 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUP IT — WHO CARES COFFEE | طنطا</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-teal': '#0E7C7B',
+        'brand-mint': '#E8F6F6',
+        'brand-ink': '#1A2E2E',
+        'success': '#0E7C7B',
+        'warning': '#A35D39',
+        'light-primary': '#006161',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E7C7B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#446463',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E8F6F6',
+        'light-on-secondary-container': '#1A2E2E',
+        'light-tertiary': '#854524',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE6',
+        'light-on-tertiary-container': '#552002',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D7DBDA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6FAF9',
+        'light-surface-container': '#E8F6F6',
+        'light-surface-container-high': '#D9E5E4',
+        'light-surface-container-highest': '#C7E9E8',
+        'light-on-surface': '#1A2E2E',
+        'light-on-surface-variant': '#3E4948',
+        'light-outline': '#6E7979',
+        'light-outline-variant': '#BDC9C8',
+        'dark-primary': '#7CD5D3',
+        'dark-on-primary': '#003736',
+        'dark-primary-container': '#0E7C7B',
+        'dark-on-primary-container': '#C3FFFD',
+        'dark-secondary': '#ABCDCC',
+        'dark-on-secondary': '#153535',
+        'dark-secondary-container': '#2F4E4E',
+        'dark-on-secondary-container': '#E8F6F6',
+        'dark-tertiary': '#FFB693',
+        'dark-on-tertiary': '#552002',
+        'dark-tertiary-container': '#713615',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#262B2B',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2B',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#DFE3E2',
+        'dark-on-surface-variant': '#BDC9C8',
+        'dark-outline': '#879392',
+        'dark-outline-variant': '#3E4948',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '900' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '900' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '900' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800;900&amp;family=Source+Code+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-brand-teal selection:text-light-on-primary">
+  <div role="note" aria-label="تنويه عن النموذج" style="background:#0E7C7B;color:#fff;text-align:center;padding:10px 16px;font-family:Cairo,sans-serif;font-size:14px;font-weight:700;line-height:1.65">نموذج تصميم مقترح من هاجر عبد الحكيم، وليس الموقع الرسمي لـ CUP IT. المعلومات والأسعار تجريبية، والصور للتوضيح فقط. الطلبات والحجوزات لا تُرسل للمكان، وأي بيانات تُحفظ في المتصفح الحالي فقط؛ من فضلك لا تُدخل بيانات شخصية حقيقية.</div>
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Brand Strip -->
+    <div class="bg-brand-teal text-light-on-primary py-gutter-sm px-gutter-md text-center">
+      <p class="font-label text-label-sm tracking-wide" data-design-text-token="label-sm">
+        CUP IT — WHO CARES COFFEE • طنطا • Your Fav Spot is Already Decided
+      </p>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky top-0 z-40 bg-light-surface/95 backdrop-blur-md border-b border-light-surface-container-high">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-11 h-11 rounded-full bg-brand-teal text-light-on-primary flex items-center justify-center font-display text-title-lg">
+            C
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">
+              CUP <span class="text-brand-teal">IT</span>
+            </span>
+            <span class="font-label text-label-sm text-light-primary leading-tight" data-design-text-token="label-sm">
+              WHO CARES COFFEE
+            </span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="#menu" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">المنيو</a>
+          <a href="#gallery" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">الجاليري</a>
+          <a href="#reserve" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">احجز ترابيزة</a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openCart()" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container px-gutter-md py-gutter-sm text-light-on-secondary-container transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">السلة (<span id="cartCount" class="tabular-nums">0</span>)</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showAdmin()" class="inline-flex items-center justify-center gap-gutter-xs rounded-full border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">admin_panel_settings</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">أدمن</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <header id="home" class="relative overflow-hidden bg-gradient-to-b from-light-surface-container via-light-surface-container-low to-light-surface py-gutter-xl md:py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Copy Column -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface px-gutter-md py-gutter-xs border border-light-surface-container-high font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              طنطا • WHO CARES COFFEE
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              CUP <span class="text-brand-teal">IT</span><br>مكانك المفضل للقهوة المختصة
+            </h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              بن محمص طازج يومياً، مشروبات سيجنتشر باردة وساخنة، ومخبوزات طازجة في أجواء هادئة ومودرن في قلب طنطا.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-primary -->
+              <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary px-gutter-xl py-gutter-md text-light-on-primary shadow-sm transition-transform duration-state-change ease-state-change hover:bg-brand-teal hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">اطلب دلوقتي</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#reserve" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-primary bg-light-surface px-gutter-xl py-gutter-md text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_seat</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">احجز ترابيزة</span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">تابعنا:</span>
+              <a href="https://www.instagram.com/cupit_eg" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface px-gutter-md py-gutter-xs border border-light-outline-variant/60 font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-sm">
+                Instagram
+              </a>
+              <a href="https://www.tiktok.com/@cupit.eg" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface px-gutter-md py-gutter-xs border border-light-outline-variant/60 font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-sm">
+                TikTok
+              </a>
+              <a href="#footer" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface px-gutter-md py-gutter-xs border border-light-outline-variant/60 font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-sm">
+                Facebook
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual Column -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-xl bg-light-surface p-gutter-md border border-light-surface-container-high shadow-lg">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFozJP7aKy3EuPaFYr2TTGPLdRaXCXp1MwqQUds22SBKjpYp7HZpoLRGEivQni4vQMWLkv20xVmBRT2Q1Z0mkjG7j5UxAVG0Ps_kH0a1NzP6OssGiiudh4wkq6MNNL-OG7V92VMySX-p1rq85suv5fw_PNXDmZhO0FWq3ycXDnBDQYA7d9EmZZzYY2W86CdH8eAIdudFea957mX_T01ABS2zL3JQceaScFhVQLo45yzMpawcyaGip6h1Nj" alt="كوب قهوة CUP IT المميز باللون التيل" class="w-full aspect-[4/3] object-cover rounded-lg">
+              <div class="mt-gutter-md flex items-center justify-between gap-gutter-md px-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-surface-container text-brand-teal">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">coffee</span>
+                  </span>
+                  <div>
+                    <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">سيجنتشر كوب إت</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">أرابيكا 100% محمصة طازجاً</p>
+                  </div>
+                </div>
+                <span class="rounded-full bg-light-surface-container px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+                  طنطا
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Menu Section -->
+      <section id="menu" class="py-section px-gutter-md md:px-gutter-xl max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              المنيو المختار
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+              اختر مشروبك أو حلوياتك المفضلة وأضفها للسلة — ويمكن للأونر تعديل أو إضافة أي صنف من لوحة الأدمن.
+            </p>
+          </div>
+          <div id="cats" class="flex flex-wrap items-center gap-gutter-sm"></div>
+        </div>
+
+        <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+
+        <div id="emptyMenu" class="hidden rounded-xl bg-light-surface-container p-gutter-xl text-center flex flex-col items-center gap-gutter-md mt-gutter-lg">
+          <span class="material-symbols-outlined text-display-md text-brand-teal" aria-hidden="true">local_cafe</span>
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">المنيو لسه فاضي</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">الأونر يقدر يضيف أول صنف من لوحة الأدمن وهيظهر هنا فوراً.</p>
+          <button type="button" onclick="showAdmin()" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary">
+            <span data-design-text-token="label-lg">أضف صنف من الأدمن</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery" class="bg-light-surface-container py-section px-gutter-md md:px-gutter-xl">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                أجواء المكان
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+                لقطات من ركن الإسبريسو وأوقاتنا في CUP IT طنطا.
+              </p>
+            </div>
+            <a href="https://www.instagram.com/cupit_eg" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+              <span>شوف أكتر على إنستجرام</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+
+          <div id="galleryGrid" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch"></div>
+
+          <div id="emptyGallery" class="hidden rounded-xl bg-light-surface p-gutter-xl text-center">
+            <p class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">لسه مفيش صور — ضيف صورك من الأدمن</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table Reservation Section -->
+      <section id="reserve" class="py-section px-gutter-md md:px-gutter-xl max-w-7xl mx-auto">
+        <div class="rounded-xl bg-light-primary text-light-on-primary p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="inline-flex w-fit items-center gap-gutter-xs rounded-full bg-light-surface px-gutter-md py-gutter-xs font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+              مفتوح يومياً 9 صباحاً – 2 بعد منتصف الليل
+            </span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">
+              احجز ترابيزتك في طنطا
+            </h2>
+            <p class="font-body text-body-lg text-light-on-primary text-pretty" data-design-text-token="body-lg">
+              سواء جاي تذاكر، تشتغل، أو تتجمع مع صحابك — احجز مكانك قبل ما توصل وهنجهزلك الترابيزة.
+            </p>
+            <div class="flex items-center gap-gutter-sm pt-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+              <span id="reserveAddress" class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">طنطا — العنوان هيتحدث من لوحة الأدمن</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form onsubmit="reserve(event)" class="rounded-xl bg-light-surface text-light-on-surface p-gutter-lg md:p-gutter-xl shadow-xl flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">الاسم</span>
+                  <input id="rName" required type="text" placeholder="اسمك بالكامل" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">رقم الموبايل</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute right-3 text-title-md text-light-on-surface-variant" aria-hidden="true">call</span>
+                    <input id="rPhone" required type="tel" inputmode="tel" placeholder="01012345678" class="w-full rounded-md border border-light-outline-variant bg-light-surface pr-10 pl-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">التاريخ</span>
+                  <input id="rDate" type="date" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">الوقت</span>
+                  <input id="rTime" type="time" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">عدد الأفراد</span>
+                  <input id="rGuests" type="number" min="1" placeholder="2" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+              </div>
+
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary px-gutter-lg py-gutter-md text-light-on-primary shadow-sm transition-transform duration-state-change ease-state-change hover:bg-brand-teal active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">تأكيد الحجز</span>
+              </button>
+
+              <p id="reserveMsg" class="text-center font-label text-label-lg text-light-primary" data-design-text-token="label-lg"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Owner Admin Section (toggled from Navbar) -->
+      <section id="admin" class="hidden py-section px-gutter-md md:px-gutter-xl max-w-5xl mx-auto">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-gutter-lg md:p-gutter-xl">
+          <div class="flex items-center justify-between gap-gutter-md mb-gutter-lg">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">لوحة تحكم الأونر</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">الباسورد الافتراضي: <span class="font-mono text-mono-md text-light-primary">Cupit123!</span></p>
+            </div>
+            <button type="button" onclick="hideAdmin()" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-light-surface text-light-on-surface hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-title-lg">close</span>
+            </button>
+          </div>
+
+          <div id="adminLogin" class="max-w-md mx-auto rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">باسورد الأونر</span>
+              <input id="adminPass" type="password" placeholder="أدخل الباسورد" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+            </label>
+            <button type="button" onclick="adminLogin()" class="w-full rounded-full bg-light-primary py-gutter-sm font-label text-label-lg text-light-on-primary hover:bg-brand-teal">
+              دخول الأدمن
+            </button>
+          </div>
+
+          <div id="adminPanel" class="hidden flex flex-col gap-gutter-lg">
+            <!-- Add Menu Item -->
+            <div class="rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">إضافة صنف جديد للمنيو</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <input id="newName" placeholder="اسم الصنف" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="newPrice" type="number" placeholder="السعر بالجنيه" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="newCat" placeholder="التصنيف (قهوة باردة / قهوة ساخنة / حلو)" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="newImg" placeholder="مسار أو رابط الصورة" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="newDesc" placeholder="وصف قصير للصنف" class="md:col-span-2 rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+              </div>
+              <button type="button" onclick="addItem()" class="rounded-full bg-light-primary py-gutter-sm px-gutter-lg font-label text-label-lg text-light-on-primary hover:bg-brand-teal">
+                حفظ الصنف
+              </button>
+            </div>
+
+            <!-- Add Gallery Photo -->
+            <div class="rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">إضافة صورة للجاليري</h3>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <input id="newGalleryImg" placeholder="مسار أو رابط الصورة" class="flex-1 min-w-[200px] rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="newGalleryTitle" placeholder="عنوان الصورة" class="flex-1 min-w-[160px] rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <button type="button" onclick="addGallery()" class="rounded-full bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary hover:bg-brand-teal">
+                  أضف صورة
+                </button>
+              </div>
+            </div>
+
+            <!-- Settings -->
+            <div class="rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">إعدادات الدفع والكافيه</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+                <input id="setVodafone" placeholder="رقم فودافون كاش" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="setInsta" placeholder="حساب انستا باي (مثال: @cupit.eg)" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="setPhone" placeholder="رقم واتساب الكافيه" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+                <input id="setAddress" placeholder="عنوان الكافيه في طنطا" class="rounded-md border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md">
+              </div>
+              <button type="button" onclick="saveSettings()" class="rounded-full bg-brand-ink py-gutter-sm px-gutter-lg font-label text-label-lg text-light-on-primary">
+                حفظ الإعدادات
+              </button>
+              <p id="settingsMsg" class="font-label text-label-lg text-light-primary text-center"></p>
+            </div>
+
+            <!-- Orders & Reservations & Menu Management -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <div class="rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">الطلبات (<span id="orderCount" class="tabular-nums">0</span>)</h3>
+                <div id="ordersList" class="font-body text-body-md text-light-on-surface-variant"></div>
+                <h3 class="font-title text-title-lg text-light-on-surface pt-gutter-md" data-design-text-token="title-lg">الحجوزات</h3>
+                <div id="reservationsList" class="font-body text-body-md text-light-on-surface-variant"></div>
+              </div>
+
+              <div class="rounded-xl bg-light-surface p-gutter-lg border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">المنيو الحالي</h3>
+                <div id="adminMenuList" class="font-body text-body-md text-light-on-surface-variant"></div>
+                <button type="button" onclick="clearAll()" class="mt-gutter-md w-fit rounded-full bg-light-error px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-error">
+                  إعادة ضبط البيانات
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-light-surface border-t border-light-surface-container-high py-gutter-xl px-gutter-md md:px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col items-center md:items-start gap-gutter-xs">
+          <p class="font-display text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            CUP <span class="text-brand-teal">IT</span> — <span class="text-brand-teal">WHO CARES COFFEE</span>
+          </p>
+          <p id="footerAddress" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            طنطا — العنوان هيتحدث من لوحة الأدمن
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+          <a href="https://www.instagram.com/cupit_eg" target="_blank" rel="noopener" class="rounded-full bg-brand-teal px-gutter-md py-gutter-xs font-label text-label-lg text-light-on-primary hover:bg-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Instagram</a>
+          <a href="https://www.tiktok.com/@cupit.eg" target="_blank" rel="noopener" class="rounded-full bg-brand-ink px-gutter-md py-gutter-xs font-label text-label-lg text-light-on-primary" data-design-text-token="label-lg">TikTok</a>
+          <a href="#reserve" class="rounded-full border border-light-primary px-gutter-md py-gutter-xs font-label text-label-lg text-light-primary hover:bg-light-surface-container" data-design-text-token="label-lg">Facebook</a>
+        </div>
+
+        <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">© 2026 CUP IT Tanta</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Cart & Checkout Dialog -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="cartModal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-standard-01-title" aria-describedby="modal-standard-01-desc modal-standard-01-body" class="w-full max-w-lg rounded-xl bg-light-surface p-gutter-lg text-light-on-surface shadow-2xl border border-light-outline-variant/40 backdrop:bg-brand-ink/60">
+    <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-surface-container">
+      <div>
+        <h2 id="modal-standard-01-title" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">سلة الطلبات</h2>
+        <p id="modal-standard-01-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">راجع طلباتك واختر وسيلة الدفع المناسبة</p>
+      </div>
+      <button type="button" onclick="closeCart()" aria-label="إغلاق" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+
+    <div id="modal-standard-01-body" class="py-gutter-md flex flex-col gap-gutter-md max-h-[614px] overflow-y-auto" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+      <div id="cartItems" class="flex flex-col gap-gutter-xs"></div>
+
+      <div class="flex items-center justify-between pt-gutter-sm border-t border-light-surface-container">
+        <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">الإجمالي</span>
+        <span class="font-mono text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg"><span id="cartTotal">0</span> ج.م</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <input id="custName" placeholder="اسمك" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+        <input id="custPhone" type="tel" inputmode="tel" placeholder="رقم الموبايل" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">طريقة الدفع</span>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" onclick="selectPay(&#39;card&#39;, this)" class="payBtn rounded-md bg-light-primary py-gutter-sm font-label text-label-sm text-light-on-primary">كارت</button>
+          <button type="button" onclick="selectPay(&#39;vodafone&#39;, this)" class="payBtn rounded-md bg-light-surface-container py-gutter-sm font-label text-label-sm text-light-on-surface">فودافون كاش</button>
+          <button type="button" onclick="selectPay(&#39;instapay&#39;, this)" class="payBtn rounded-md bg-light-surface-container py-gutter-sm font-label text-label-sm text-light-on-surface">انستا باي</button>
+        </div>
+        <div id="payInfo" class="rounded-md bg-light-surface-container p-gutter-sm font-body text-body-md text-light-on-secondary-container"></div>
+      </div>
+
+      <p id="checkoutMsg" class="text-center font-label text-label-lg text-light-primary"></p>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-surface-container">
+      <button type="button" onclick="closeCart()" class="rounded-full px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface-variant hover:bg-light-surface-container">
+        <span data-design-text-token="label-lg">إلغاء</span>
+      </button>
+      <button type="button" onclick="checkout()" class="rounded-full bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary hover:bg-brand-teal">
+        <span data-design-text-token="label-lg">تأكيد الطلب</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script data-stitch-original-script="6c27ab9339cc1230===../../images/menu_spanish_latte.jpg|||6c27ab9339cc1230===../../images/menu_spanish_latte.jpg|||24a1b84ecfdd58e7===../../images/menu_matcha_cloud.jpg|||ecefb354814a902d===../../images/menu_flat_white.jpg|||b495a40a9f123277===../../images/menu_pistachio_croissant.jpg|||f38d6a06e1e4a420===../../images/hero_cup_signature.jpg|||3bc202e5212d6f76===../../images/gallery_barista_pour.jpg|||316b824f4cbf66fd===../../images/gallery_cafe_interior.jpg|||3bc202e5212d6f76===../../images/gallery_barista_pour.jpg|||f38d6a06e1e4a420===../../images/hero_cup_signature.jpg|||b495a40a9f123277===../../images/menu_pistachio_croissant.jpg">
+    const ADMIN_PASSWORD = 'Cupit123!';
+    const DEFAULT_IMG = 'https://lh3.googleusercontent.com/aida/ALJJyrB1pe0oTb1rc8c9mQgGx3o4CzHTwh4tMW94lwWnHVIzy4SL9PRhsy9QA2oEdGKMTqsdLqv8G3HsAsQt1tyUywOXBuIpbWndhMOmLYYDywxg39t58JxqnyBDOa89cktVW4CEDX1j57w64cI6DG46e0uAoYU0H3Ytf7qADOriaQOV7_qJ3CJFeT6xuQ_4lcTNcyv2oW0GZq50PSlXuQukJrlBQqVxoMdqXjfBFyYUSt8MMn4etEhhPDhMByVS';
+
+    const SEED_MENU = [
+      {
+        id: 101,
+        name: 'آيس سبانش لاتيه',
+        price: 95,
+        cat: 'قهوة باردة',
+        desc: 'إسبريسو مزدوج محمص طازج مع حليب مكثف محلى وثلج نقي.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrB1pe0oTb1rc8c9mQgGx3o4CzHTwh4tMW94lwWnHVIzy4SL9PRhsy9QA2oEdGKMTqsdLqv8G3HsAsQt1tyUywOXBuIpbWndhMOmLYYDywxg39t58JxqnyBDOa89cktVW4CEDX1j57w64cI6DG46e0uAoYU0H3Ytf7qADOriaQOV7_qJ3CJFeT6xuQ_4lcTNcyv2oW0GZq50PSlXuQukJrlBQqVxoMdqXjfBFyYUSt8MMn4etEhhPDhMByVS'
+      },
+      {
+        id: 102,
+        name: 'كلاود ماتشا بارد',
+        price: 110,
+        cat: 'سيجنتشر',
+        desc: 'ماتشا يابانية فاخرة مع فوم حليب الشوفان الكريمي.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBKNTGXmZJOTjqPi-HEWS164tgt1SA5PAd3PePl4eXSlhfJnJG8ZxTaLc003y4VhH-brDgsIagpxH_Z1vxfiFjBki63Gsj6q-P8DYGgl0-FOqdQtuyWAPqcb1A9Mr7mcZbFkLtZtiMihJzP8TDwhRK61DcgONZr4UuFrmf1LQF15_nfDwDtuLEJecH_x2ydpdY9cwIxpSTkd5D9-C2Gbm9RqVDrSY_DLVh_Bufqc09c5iosOSPr_Sboa6o'
+      },
+      {
+        id: 103,
+        name: 'فلات وايت',
+        price: 75,
+        cat: 'قهوة ساخنة',
+        desc: 'شوت إسبريسو متوازن مع مايكروفوم حليب حريري.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD3Nn-rgO9C9T8i0E_JlQD8SMCaVGwP_HRHL0yMIgBdIEm2SJrr-ku26W-ZAn6hKe5fc_hk4k-hEiA6mgnXTVC0IEEzjSamNObc7KbXLw3V9tHF2yiX0a-cTxxxOkByCDu_TSnwQo5fWNaVJz_7NVQtmSb0i8q0a1wVi-ZNHvsIgj1am_dzKrKfY2qoMJ6XAwzGzn6NO0zjTgPUNaR6PyYIW5xfmmOKe4nFPi_P_baKLFzodCOFCpTy'
+      },
+      {
+        id: 104,
+        name: 'كرواسون فستق',
+        price: 85,
+        cat: 'مخبوزات وحلو',
+        desc: 'كرواسون زبدة مقرمش محشو بكريمة الفستق المحمص.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrB2JbYse3JOMFMtTAQdGsYCCJhe3zXNFsNtFbKnspZI-MSMQuoHboDTBhW8z4f44TF_hJ0gpEZQ0YTMcibIuI3zwipPTu2l96IRusH0K6WtIHUtMPPsNkHstY2sB0-u6BAwSXMJUrnJi9Sdm6PCdmWSSQh4gvcGcArrGZjVSdjI-uczGuaFEfu-Xf0yassD88O685AM2hrPFHIn-upIMe3JflMXdvZNkZsZCZFAU6mH0Ib6Pvbb3McpiJOJRWya3rYX'
+      },
+      {
+        id: 105,
+        name: 'كوب إت سيجنتشر',
+        price: 105,
+        cat: 'سيجنتشر',
+        desc: 'الخلطة الخاصة لكافيه CUP IT بنكهة الكراميل المملح والقهوة الباردة.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBFozJP7aKy3EuPaFYr2TTGPLdRaXCXp1MwqQUds22SBKjpYp7HZpoLRGEivQni4vQMWLkv20xVmBRT2Q1Z0mkjG7j5UxAVG0Ps_kH0a1NzP6OssGiiudh4wkq6MNNL-OG7V92VMySX-p1rq85suv5fw_PNXDmZhO0FWq3ycXDnBDQYA7d9EmZZzYY2W86CdH8eAIdudFea957mX_T01ABS2zL3JQceaScFhVQLo45yzMpawcyaGip6h1Nj'
+      },
+      {
+        id: 106,
+        name: 'سبانش لاتيه ساخن',
+        price: 85,
+        cat: 'قهوة ساخنة',
+        desc: 'دفء الإسبريسو الغني مع لمسة حلاوة متوازنة.',
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrBYy0Y_zGlsx9vJjGorZx0YyTPwyhAcryrYl12dc9_w5yhS3P4IWFDKREI-l-5KirwegF84G3pAkhnMWcfnqy9KsWOFYhiLQ2kuPjiyTuZtix1s3sRhcTyC2y4JhcZPg-zQC0aLKnykMsOvS75Ie457eaj_PS8Brzyx7GRKRvIa3ORs2ozrijG0Iw4uTx9j6uiJyPixgPfcJ9IBHnGePzh0XoTYGDAd0VvwpRSVrcQGa28hnhkkUrBFBILllS4'
+      }
+    ];
+
+    const SEED_GALLERY = [
+      { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCOJkPI63yzepT9s5TM3i_Ra8DabqKSwbQK3qbIneswJY7nv706S1yV3qTIuVioSwkstW1hXLtDSykAzVLuM5APidPEf_yfjsLnSA3oneDFpcGKdhR6i_quUNXIFumdmk5y07FuHTCBf9i_sRqnoVT5oxuoglkMEFrr83mxhPdrad5l9Lsi4A_yMZDbPzf5dKbmibUbioIAeW1SbnarA5RUORy1NDERU8aHbbGf0PCGeYMHX03hohHadhDuKYxD', title: 'مساحة CUP IT في طنطا' },
+      { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBYy0Y_zGlsx9vJjGorZx0YyTPwyhAcryrYl12dc9_w5yhS3P4IWFDKREI-l-5KirwegF84G3pAkhnMWcfnqy9KsWOFYhiLQ2kuPjiyTuZtix1s3sRhcTyC2y4JhcZPg-zQC0aLKnykMsOvS75Ie457eaj_PS8Brzyx7GRKRvIa3ORs2ozrijG0Iw4uTx9j6uiJyPixgPfcJ9IBHnGePzh0XoTYGDAd0VvwpRSVrcQGa28hnhkkUrBFBILllS4', title: 'تحضير القهوة المختصة' },
+      { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBFozJP7aKy3EuPaFYr2TTGPLdRaXCXp1MwqQUds22SBKjpYp7HZpoLRGEivQni4vQMWLkv20xVmBRT2Q1Z0mkjG7j5UxAVG0Ps_kH0a1NzP6OssGiiudh4wkq6MNNL-OG7V92VMySX-p1rq85suv5fw_PNXDmZhO0FWq3ycXDnBDQYA7d9EmZZzYY2W86CdH8eAIdudFea957mX_T01ABS2zL3JQceaScFhVQLo45yzMpawcyaGip6h1Nj', title: 'تصميم الكوب المميز' },
+      { img: 'https://lh3.googleusercontent.com/aida/ALJJyrB2JbYse3JOMFMtTAQdGsYCCJhe3zXNFsNtFbKnspZI-MSMQuoHboDTBhW8z4f44TF_hJ0gpEZQ0YTMcibIuI3zwipPTu2l96IRusH0K6WtIHUtMPPsNkHstY2sB0-u6BAwSXMJUrnJi9Sdm6PCdmWSSQh4gvcGcArrGZjVSdjI-uczGuaFEfu-Xf0yassD88O685AM2hrPFHIn-upIMe3JflMXdvZNkZsZCZFAU6mH0Ib6Pvbb3McpiJOJRWya3rYX', title: 'مخبوزات طازجة يومياً' }
+    ];
+
+    function safeGet(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSet(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {}
+    }
+
+    let MENU = safeGet('cupit_menu', SEED_MENU);
+    let GALLERY = safeGet('cupit_gallery', SEED_GALLERY);
+    let SETTINGS = safeGet('cupit_settings', { vodafone: '', insta: '', phone: '', address: 'طنطا — شارع النحاس، أمام نادي طنطا' });
+    let cart = safeGet('cupit_cart', []);
+    let orders = safeGet('cupit_orders', []);
+    let reservations = safeGet('cupit_reserv', []);
+    let currentCat = 'all';
+    let payMethod = 'card';
+
+    function save() {
+      safeSet('cupit_menu', MENU);
+      safeSet('cupit_gallery', GALLERY);
+      safeSet('cupit_settings', SETTINGS);
+      safeSet('cupit_cart', cart);
+      safeSet('cupit_orders', orders);
+      safeSet('cupit_reserv', reservations);
+      applySettings();
+    }
+
+    function applySettings() {
+      if (SETTINGS.address) {
+        document.getElementById('footerAddress').innerText = SETTINGS.address;
+        document.getElementById('reserveAddress').innerText = SETTINGS.address;
+      }
+      const info = document.getElementById('payInfo');
+      if (payMethod === 'vodafone') {
+        info.innerHTML = SETTINGS.vodafone
+          ? `فودافون كاش: حول على <b>${SETTINGS.vodafone}</b>`
+          : 'سيتم تأكيد رقم فودافون كاش عند الاتصال بك.';
+      } else if (payMethod === 'instapay') {
+        info.innerHTML = SETTINGS.insta
+          ? `انستا باي: حول على <b>${SETTINGS.insta}</b>`
+          : 'سيتم تأكيد حساب انستا باي عند الاتصال بك.';
+      } else {
+        info.innerHTML = 'الدفع الإلكتروني بالكارت متاح عند الاستلام أو عبر رابط الدفع.';
+      }
+    }
+
+    function renderMenu() {
+      const grid = document.getElementById('menuGrid');
+      const cats = [...new Set(MENU.map(i => i.cat))];
+      document.getElementById('cats').innerHTML =
+        `<button type="button" onclick="filterMenu('all')" class="rounded-full px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ${currentCat === 'all' ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-secondary-container hover:bg-light-surface-container-high'}">الكل</button>` +
+        cats.map(c =>
+          `<button type="button" onclick="filterMenu('${c}')" class="rounded-full px-gutter-md py-gutter-xs font-label text-label-lg transition-colors duration-state-change ${currentCat === c ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container text-light-on-secondary-container hover:bg-light-surface-container-high'}">${c}</button>`
+        ).join('');
+
+      const list = MENU.filter(i => currentCat === 'all' || i.cat === currentCat);
+      document.getElementById('emptyMenu').classList.toggle('hidden', MENU.length !== 0);
+
+      grid.innerHTML = list.map(i => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="h-full rounded-xl bg-light-surface p-gutter-md border border-light-outline-variant/50 flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:shadow-lg"
+        >
+          <div class="flex flex-col gap-gutter-md">
+            <img src="${i.img || DEFAULT_IMG}" alt="${i.name}" class="w-full aspect-[4/3] object-cover rounded-lg bg-light-surface-container" onerror="this.src='${DEFAULT_IMG}'">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">${i.name}</h3>
+                <span class="rounded-full bg-light-surface-container px-gutter-sm py-gutter-xs font-label text-label-sm text-light-primary shrink-0" data-design-text-token="label-sm">${i.cat}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${i.desc || ''}</p>
+            </header>
+          </div>
+          <footer class="flex items-center justify-between pt-gutter-sm border-t border-light-surface-container">
+            <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="mono-md">${i.price} ج.م</span>
+            <button
+              type="button"
+              onclick="addToCart(${i.id})"
+              class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary px-gutter-md py-gutter-sm text-light-on-primary transition-colors duration-state-change hover:bg-brand-teal active:scale-95"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">أضف للسلة</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+
+      renderGallery();
+    }
+
+    function filterMenu(cat) {
+      currentCat = cat;
+      renderMenu();
+    }
+
+    function addToCart(id) {
+      const item = MENU.find(i => i.id === id);
+      if (!item) return;
+      cart.push(item);
+      save();
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      document.getElementById('cartCount').innerText = cart.length;
+      const box = document.getElementById('cartItems');
+      let total = 0;
+      if (cart.length === 0) {
+        box.innerHTML = '<p class="py-gutter-md text-center font-body text-body-md text-light-on-surface-variant">السلة فاضية حالياً — اختر مشروبك من المنيو.</p>';
+      } else {
+        box.innerHTML = cart.map((it, idx) => {
+          total += Number(it.price);
+          return `
+            <div class="flex items-center justify-between py-gutter-sm border-b border-light-surface-container">
+              <span class="font-title text-title-md text-light-on-surface">${it.name}</span>
+              <div class="flex items-center gap-gutter-md">
+                <span class="font-mono text-mono-md text-light-primary tabular-nums">${it.price} ج.م</span>
+                <button type="button" onclick="removeCart(${idx})" aria-label="حذف" class="text-light-error hover:opacity-80">
+                  <span class="material-symbols-outlined text-title-md">delete</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+      document.getElementById('cartTotal').innerText = total;
+    }
+
+    function removeCart(idx) {
+      cart.splice(idx, 1);
+      save();
+      updateCartUI();
+    }
+
+    function openCart() {
+      const dlg = document.getElementById('cartModal');
+      updateCartUI();
+      applySettings();
+      if (typeof dlg.showModal === 'function') dlg.showModal();
+    }
+
+    function closeCart() {
+      const dlg = document.getElementById('cartModal');
+      if (typeof dlg.close === 'function') dlg.close();
+    }
+
+    function renderGallery() {
+      document.getElementById('emptyGallery').classList.toggle('hidden', GALLERY.length !== 0);
+      document.getElementById('galleryGrid').innerHTML = GALLERY.map((g, idx) => {
+        const spanClass = idx === 0 ? 'md:col-span-6' : idx === 1 ? 'md:col-span-6' : 'md:col-span-6';
+        return `
+          <article class="${spanClass} rounded-xl bg-light-surface p-gutter-sm border border-light-outline-variant/40 flex flex-col gap-gutter-sm">
+            <img src="${g.img}" alt="${g.title || 'CUP IT طنطا'}" class="w-full h-64 object-cover rounded-lg" onerror="this.src='${DEFAULT_IMG}'">
+            <p class="px-gutter-xs pb-gutter-xs font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${g.title || ''}</p>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectPay(m, btn) {
+      payMethod = m;
+      document.querySelectorAll('.payBtn').forEach(b => {
+        b.className = 'payBtn rounded-md bg-light-surface-container py-gutter-sm font-label text-label-sm text-light-on-surface';
+      });
+      btn.className = 'payBtn rounded-md bg-light-primary py-gutter-sm font-label text-label-sm text-light-on-primary';
+      applySettings();
+    }
+
+    function checkout() {
+      if (cart.length === 0) {
+        document.getElementById('checkoutMsg').innerText = 'السلة فاضية — أضف مشروب أولاً.';
+        return;
+      }
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      if (!name || !phone) {
+        document.getElementById('checkoutMsg').innerText = 'اكتب اسمك ورقم الموبايل للتأكيد.';
+        return;
+      }
+      const total = cart.reduce((s, i) => s + Number(i.price), 0);
+      orders.push({
+        name,
+        phone,
+        total,
+        pay: payMethod,
+        date: new Date().toLocaleString('ar-EG'),
+        items: cart.map(i => i.name).join('، ')
+      });
+      cart = [];
+      save();
+      updateCartUI();
+      document.getElementById('checkoutMsg').innerText = 'تم استلام طلبك بنجاح! هنتواصل معاك على ' + phone + ' للتأكيد.';
+    }
+
+    function reserve(e) {
+      e.preventDefault();
+      const r = {
+        name: document.getElementById('rName').value.trim(),
+        phone: document.getElementById('rPhone').value.trim(),
+        date: document.getElementById('rDate').value,
+        time: document.getElementById('rTime').value,
+        guests: document.getElementById('rGuests').value || '2'
+      };
+      reservations.push(r);
+      save();
+      document.getElementById('reserveMsg').innerText = 'تم تأكيد حجز ترابيزتك يا ' + r.name + ' في انتظارك!';
+    }
+
+    function showAdmin() {
+      const sec = document.getElementById('admin');
+      sec.classList.remove('hidden');
+      sec.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function hideAdmin() {
+      document.getElementById('admin').classList.add('hidden');
+    }
+
+    function adminLogin() {
+      if (document.getElementById('adminPass').value === ADMIN_PASSWORD) {
+        document.getElementById('adminLogin').classList.add('hidden');
+        document.getElementById('adminPanel').classList.remove('hidden');
+        renderAdmin();
+      } else {
+        document.getElementById('adminPass').placeholder = 'باسورد غير صحيح';
+      }
+    }
+
+    function renderAdmin() {
+      document.getElementById('orderCount').innerText = orders.length;
+      document.getElementById('ordersList').innerHTML = orders.map(o =>
+        `<div class="border-b border-light-surface-container py-gutter-xs flex justify-between gap-gutter-sm"><span>${o.name} — ${o.total} ج.م (${o.pay})</span><span class="font-label text-label-sm text-light-primary">جديد</span></div>`
+      ).join('') || 'مفيش طلبات جديدة حالياً';
+
+      document.getElementById('reservationsList').innerHTML = reservations.map(r =>
+        `<div class="border-b border-light-surface-container py-gutter-xs">${r.name} — ${r.date} ${r.time} (${r.guests} أفراد) — ${r.phone}</div>`
+      ).join('') || 'مفيش حجوزات جديدة حالياً';
+
+      document.getElementById('adminMenuList').innerHTML = MENU.map(m =>
+        `<div class="flex items-center justify-between py-gutter-xs border-b border-light-surface-container"><span>${m.name} — ${m.price} ج.م</span><button type="button" onclick="deleteItem(${m.id})" class="font-label text-label-sm text-light-error">حذف</button></div>`
+      ).join('') || 'المنيو فاضي';
+
+      document.getElementById('setVodafone').value = SETTINGS.vodafone || '';
+      document.getElementById('setInsta').value = SETTINGS.insta || '';
+      document.getElementById('setPhone').value = SETTINGS.phone || '';
+      document.getElementById('setAddress').value = SETTINGS.address || '';
+    }
+
+    function addItem() {
+      const name = document.getElementById('newName').value.trim();
+      const price = Number(document.getElementById('newPrice').value);
+      const cat = document.getElementById('newCat').value.trim() || 'سيجنتشر';
+      const img = document.getElementById('newImg').value.trim() || DEFAULT_IMG;
+      const desc = document.getElementById('newDesc').value.trim();
+      if (!name || !price) return;
+      MENU.push({ id: Date.now(), name, price, cat, desc, img });
+      save();
+      renderMenu();
+      renderAdmin();
+      document.getElementById('newName').value = '';
+      document.getElementById('newPrice').value = '';
+      document.getElementById('newDesc').value = '';
+    }
+
+    function deleteItem(id) {
+      MENU = MENU.filter(i => i.id !== id);
+      save();
+      renderMenu();
+      renderAdmin();
+    }
+
+    function addGallery() {
+      const img = document.getElementById('newGalleryImg').value.trim();
+      const title = document.getElementById('newGalleryTitle').value.trim();
+      if (!img) return;
+      GALLERY.push({ img, title });
+      save();
+      renderGallery();
+      renderAdmin();
+      document.getElementById('newGalleryImg').value = '';
+      document.getElementById('newGalleryTitle').value = '';
+    }
+
+    function saveSettings() {
+      SETTINGS = {
+        vodafone: document.getElementById('setVodafone').value.trim(),
+        insta: document.getElementById('setInsta').value.trim(),
+        phone: document.getElementById('setPhone').value.trim(),
+        address: document.getElementById('setAddress').value.trim()
+      };
+      save();
+      document.getElementById('settingsMsg').innerText = 'تم حفظ إعدادات الكافيه بنجاح';
+      renderAdmin();
+    }
+
+    function clearAll() {
+      MENU = [...SEED_MENU];
+      GALLERY = [...SEED_GALLERY];
+      orders = [];
+      reservations = [];
+      cart = [];
+      save();
+      renderMenu();
+      renderAdmin();
+      updateCartUI();
+    }
+
+    renderMenu();
+    updateCartUI();
+    applySettings();
+  </script>
+
+
+</body></html>
