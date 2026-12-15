@@ -61,14 +61,14 @@ section{padding:30px 0}
 .step p{margin:0;font-size:15.5px}
 
 .lic{display:flex;gap:12px;align-items:flex-start}
-.lic .ic{flex:0 0 44px;height:44px;border-radius:14px;background:#eaf6ee;display:grid;place-items:center;font-size:20px}
+.lic .ic{flex:0 0 44px;height:44px;border-radius:14px;background:#eaf6ee;color:#377d53;display:grid;place-items:center;font-size:20px;font-weight:700}
 .lic b{display:block;font-size:16.5px}
 .lic span{font-size:14px;color:var(--ink2)}
 
 .clock{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .ring{width:104px;height:104px;flex:0 0 104px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--sky) 0deg var(--deg,240deg), #e8eef2 var(--deg,240deg) 360deg);position:relative}
 .ring::after{content:"";position:absolute;inset:9px;background:#fff;border-radius:50%}
-.ring span{position:relative;z-index:1;font-weight:700;font-size:15px;text-align:center;line-height:1.25}
+.ring span{position:relative;z-index:1;font-weight:700;font-size:14px;text-align:center;line-height:1.2;white-space:nowrap}
 
 .known{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
 .krow{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;font-size:15px}
@@ -156,8 +156,8 @@ footer .fnote{font-size:13.5px;color:#8a9aa3;line-height:1.7}
   <h2>أول حاجة بتسألي عنها — موجودة</h2>
   <p class="muted small">الأم اللي بتدوّر على حضانة في دمياط أول سؤال عندها «مرخّصة ولا لأ». الحضانة دي مرخّصة من جهتين، والترخيص مكتوب في وصفها بنفسها:</p>
   <div class="g2" style="margin-top:12px">
-    <div class="card lic"><div class="ic">📘</div><div><b>ترخيص التربية والتعليم</b><span>ترخيص معتمد من وزارة التربية والتعليم.</span></div></div>
-    <div class="card lic"><div class="ic">🤝</div><div><b>ترخيص الشئون الاجتماعية</b><span>ترخيص من وزارة التضامن / الشئون الاجتماعية.</span></div></div>
+    <div class="card lic"><div class="ic">ت</div><div><b>ترخيص التربية والتعليم</b><span>ترخيص معتمد من وزارة التربية والتعليم.</span></div></div>
+    <div class="card lic"><div class="ic">ش</div><div><b>ترخيص الشئون الاجتماعية</b><span>ترخيص من وزارة التضامن / الشئون الاجتماعية.</span></div></div>
   </div>
 </section>
 
@@ -168,7 +168,7 @@ footer .fnote{font-size:13.5px;color:#8a9aa3;line-height:1.7}
   <h2>من 8 الصبح لـ2 الضهر</h2>
   <div class="card" style="margin-top:12px">
     <div class="clock">
-      <div class="ring" id="ring"><span id="ringTxt">8ص<br>2م</span></div>
+      <div class="ring" id="ring"><span id="ringTxt">8ص–2م</span></div>
       <div>
         <p style="margin:0"><b>الأحد – الخميس</b></p>
         <p class="muted small" style="margin:2px 0 0">6 ساعات يوميًا، على قد مواعيد الشغل. الجمعة والسبت أجازة.</p>
