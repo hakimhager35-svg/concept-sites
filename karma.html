@@ -235,10 +235,9 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:#7E8FA1;font-s
   function u(v){return !v?'' : (v.indexOf('data:')===0?v:'data:image/jpeg;base64,'+v);}
   document.getElementById('heroPh').src = u(P.p0);
   var gal = document.getElementById('gal');
-  var caps = ['مدخل المحطة بالليل','لوحة كارما ٧٧','الباية من برّه','العربية جوّه الباية','أرضية الباية والأسهم','تنظيف الكراسي','التابلوه والفرش','مدخل تاني','العربية على البوابة','الشغل بالليل'];
-  keys.slice(1,9).forEach(function(k,i){
+  keys.slice(1,9).forEach(function(k){
     var f=document.createElement('figure');
-    f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من شغل كارما كار كير ٧٧"><figcaption>'+(caps[i+1]||'من شغلهم')+'</figcaption>';
+    f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من شغل كارما كار كير ٧٧ على جوجل ماب">';
     gal.appendChild(f);
   });
 
