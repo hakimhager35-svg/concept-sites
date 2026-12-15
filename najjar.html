@@ -262,6 +262,29 @@
     font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:80;white-space:nowrap
   }
   .toast.show{opacity:1;transform:translate(50%,0)}
+
+  /* ---------- products + gallery ---------- */
+  .prods{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+  @media(min-width:700px){.prods{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.prods{grid-template-columns:repeat(3,1fr)}}
+  .prod{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(246,236,223,.03);display:flex;flex-direction:column}
+  .prod .ph{aspect-ratio:4/3;overflow:hidden;background:linear-gradient(145deg,#2c1e12,#1b1209);display:grid;place-items:center;font-size:34px;color:var(--copper-hi)}
+  .prod .ph img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+  .prod .bd{padding:14px 16px 16px}
+  .prod b{display:block;font-size:1.02rem;font-weight:800}
+  .prod span{display:block;font-size:.85rem;color:var(--cream-dim);margin-top:3px}
+  .prod .tag{display:inline-block;margin-top:10px;font-size:.78rem;color:var(--copper-hi);border:1px solid rgba(201,137,74,.42);border-radius:999px;padding:3px 11px;font-weight:600}
+  .gal{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+  @media(min-width:760px){.gal{grid-template-columns:1fr 1fr}.gal .wide{grid-column:span 2}}
+  .shot{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#1d140c}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;aspect-ratio:4/3}
+  .shot.wide img{aspect-ratio:16/9}
+  .shot figcaption{padding:10px 14px;font-size:.84rem;color:var(--cream-dim);line-height:1.5}
+  #lb{position:fixed;inset:0;background:rgba(10,7,4,.95);display:none;place-items:center;z-index:300;padding:16px}
+  #lb.on{display:grid}
+  #lb img{max-width:100%;max-height:86vh;border-radius:12px}
+  #lb .x{position:absolute;top:14px;inset-inline-end:18px;font-size:1.6rem;color:var(--cream);background:none;border:0;cursor:pointer}
+  .note{border:1px solid rgba(201,137,74,.35);background:rgba(201,137,74,.07);border-radius:14px;padding:12px 15px;font-size:.85rem;color:var(--cream-dim);margin-top:18px}
 </style>
 </head>
 <body>
@@ -273,6 +296,8 @@
     <nav>
       <a href="#kitchen">المطبخ بمقاسك</a>
       <a href="#rooms">الأقسام</a>
+      <a href="#products">المعروضات</a>
+      <a href="#gallery">صور المعرض</a>
       <a href="#packages">الباكدجات</a>
       <a href="#visit">المعرض</a>
     </nav>
@@ -403,6 +428,72 @@
   </section>
 
   <!-- PACKAGES -->
+
+  <!-- PRODUCTS -->
+  <section id="products" style="background:var(--ink-2);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">المعروضات</span>
+        <h2>اللي بتلاقيه في المعرض</h2>
+        <p>معرض أثاث متكامل مش مطابخ بس — ودي الأسعار المعلنة اللي بنقدر نقولها بالرقم.</p>
+      </div>
+      <div class="prods">
+        <div class="prod reveal">
+          <div class="ph"><img data-img="GM1" src="" alt="مطبخ منفّذ من شغل المعرض" loading="lazy"></div>
+          <div class="bd"><b>مطابخ</b><span>بومبية/عمولة بتتفصّل على المقاس واللون، وأكريليك وخشب عملي وضد الماية</span><span class="tag">مطبخ 1.20 م · 4,000 ج شامل الرخامة</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph"><img data-img="GM5" src="" alt="ركنة معروضة في المعرض" loading="lazy"></div>
+          <div class="bd"><b>ركنات وانتريهات</b><span>ركنة وانتريه بقماش وقياسات مختلفة</span><span class="tag">داخل باكدج 65,000 ج</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">🛏</div>
+          <div class="bd"><b>غرف نوم</b><span>سرير، دولاب، تسريحة — والمقاسات بتتظبط على الأوضة</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">🧸</div>
+          <div class="bd"><b>غرف أطفال</b><span>سرير بمقاس صغير ودواليب، بألوان تناسب سن الطفل</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">🪞</div>
+          <div class="bd"><b>نيش وديكور</b><span>وحدات عرض وشغل ديكور للريسبشن</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">🍽</div>
+          <div class="bd"><b>سفرة</b><span>طربيزة وكراسي — مقاسات حسب عدد الأفراد</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">🔌</div>
+          <div class="bd"><b>أجهزة كهربائية</b><span>أجهزة «فرز أول» — بوتاجازات وثلاجات وغسالات</span><span class="tag">معروضة في فرع الأجهزة جنب المعرض</span></div>
+        </div>
+        <div class="prod reveal">
+          <div class="ph">📦</div>
+          <div class="bd"><b>باكدج فرش شقة</b><span>غرفة نوم + أطفال + ركنة + نيش + هدية</span><span class="tag">65,000 ج · وفيه باكدج 85,000 ج</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">صور حقيقية</span>
+        <h2>المعرض — وشغل عملناه</h2>
+        <p>صور من المعرض نفسه في دمياط الجديدة، ومن مطابخ منفّذة. دوس على أي صورة تكبر.</p>
+      </div>
+      <div class="gal">
+        <figure class="shot wide reveal"><img data-img="GM2" src="" alt="واجهة معرض النجار للأثاث والمطابخ" loading="lazy"><figcaption>واجهة المعرض — المجاورة 28، مقابل نادي وادي دجلة، أمام الكنيسة الجديدة. وجنبها فرع الأجهزة الكهربائية.</figcaption></figure>
+        <figure class="shot reveal"><img data-img="GM5" src="" alt="ركنة معروضة قدام المعرض" loading="lazy"><figcaption>ركنة معروضة قدام المعرض — من اللي بتتفرش في الباكدج.</figcaption></figure>
+        <figure class="shot reveal"><img data-img="GM1" src="" alt="مطبخ منفّذ" loading="lazy"><figcaption>مطبخ منفّذ: وحدات علوية بلونين ورفوف زجاج، ورخامة جرانيت.</figcaption></figure>
+        <figure class="shot reveal"><img data-img="GM3" src="" alt="مطبخ منفّذ بمقاس صغير" loading="lazy"><figcaption>مطبخ منفّذ بمقاس صغير — نفس الفكرة على مساحة أصغر.</figcaption></figure>
+      </div>
+      <p class="note">الصور دي متجمّعة من صفحات المعرض على جوجل. لو المعرض عنده صور أوضح للشغل (قبل/بعد، أوض نوم، سفرة)، بنستبدلها بصورهم الأصلية — الصفحة متظبطة إنها تشيل أي عدد صور.</p>
+    </div>
+  </section>
+
+  <div id="lb"><button class="x" id="lbx" aria-label="قفل">✕</button><img id="lbimg" alt=""></div>
+
   <section id="packages">
     <div class="wrap">
       <div class="sec-head reveal">
@@ -529,12 +620,7 @@
   }
 
   var hasThree = typeof THREE !== 'undefined';
-  if(!hasThree){
-    document.querySelectorAll('#stage,#cfgCanvas,#catCanvas').forEach(function(el){
-      el.innerHTML = '<div style="position:absolute;inset:0;display:grid;place-items:center;color:#cbb9a4;font-size:.9rem;text-align:center;padding:24px">المعاينة ثلاثية الأبعاد محتاجة نت — افتح الصفحة والنت شغال.</div>';
-    });
-    return;
-  }
+  if(!hasThree){ return; }
 
   /* ================= KITCHEN (hero + configurator share one scene) ================= */
   var heroState = { w:1.2, finish:'acrylic', color:'#e9e2d4', shelf:false, tall:false };
@@ -921,5 +1007,19 @@
   setTimeout(resizeCat, 60);
 })();
 </script>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'), lbx=document.getElementById('lbx');
+  document.querySelectorAll('.shot img').forEach(function(im){
+    im.addEventListener('click',function(){ lbimg.src=im.src; lb.classList.add('on'); });
+  });
+  function close(){ lb.classList.remove('on'); lbimg.src=''; }
+  lb.addEventListener('click',function(e){ if(e.target!==lbimg) close(); });
+  lbx.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+<script src="najjar-photos.js"></script>
 </body>
 </html>
