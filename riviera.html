@@ -126,6 +126,22 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
   .bar .in{justify-content:flex-start}
   .bar .btn{flex:0 0 auto}
 }
+
+/* --- real photos --- */
+.phhero{margin:6px 0 18px;border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative;background:#0a2233}
+.phhero img{width:100%;height:300px;object-fit:cover;display:block}
+@media(max-width:820px){.phhero img{height:220px}}
+.phcap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(4,18,27,.92),rgba(4,18,27,0));color:var(--sand);font-size:12px;padding:24px 12px 9px}
+.pmain{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0a2233;position:relative}
+.pmain img{width:100%;height:360px;object-fit:cover;display:block}
+@media(max-width:820px){.pmain img{height:230px}}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+@media(max-width:520px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+.pgrid button{padding:0;border:2px solid transparent;border-radius:11px;overflow:hidden;background:#0a2233;cursor:pointer;line-height:0}
+.pgrid button.on{border-color:var(--coral)}
+.pgrid img{width:100%;height:86px;object-fit:cover}
+.pcap{font-size:11.5px;color:rgba(239,223,194,.66);margin-top:9px;line-height:1.7}
+
 </style>
 </head>
 <body>
@@ -139,6 +155,10 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
 </header>
 
 <div class="wrap hero">
+  <div class="phhero">
+    <img data-img="q2" alt="قاعة ريفيرا من الداخل — نجف ودانس فلور وطاولات">
+    <div class="phcap"><b>القاعة من جوّه</b> — صورة من صور القاعة نفسها على منصة «قاعات»</div>
+  </div>
   <div class="kicker">
     <span class="pill">قاعة داخلية · 200 مكان</span>
     <span class="pill sand">موسم رأس البر</span>
@@ -159,6 +179,26 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
     <button class="zbtn" data-z="entry">المدخل</button>
   </div>
 </div>
+
+
+<section class="wrap" id="photos">
+  <span class="eyebrow">صور حقيقية</span>
+  <h2>شكل القاعة الحقيقي</h2>
+  <p class="muted small">سبع صور من صفحة القاعة نفسها على منصة «قاعات»، وصورتين من صفحتها على جوجل مابس. اضغط على أي صورة مصغّرة تشوفها كبيرة.</p>
+  <div class="pmain"><img id="pbig" data-img="q2" alt=""></div>
+  <div class="pgrid" id="pgrid">
+    <button class="on" data-k="q2"><img data-img="q2" alt=""></button>
+    <button data-k="q1"><img data-img="q1" alt=""></button>
+    <button data-k="q4"><img data-img="q4" alt=""></button>
+    <button data-k="q3"><img data-img="q3" alt=""></button>
+    <button data-k="q5"><img data-img="q5" alt=""></button>
+    <button data-k="q6"><img data-img="q6" alt=""></button>
+    <button data-k="q7"><img data-img="q7" alt=""></button>
+    <button data-k="real1"><img data-img="real1" alt=""></button>
+    <button data-k="real2"><img data-img="real2" alt=""></button>
+  </div>
+  <p class="pcap" id="pcap">قاعة ريفيرا — النجف والدانس فلور والطاولات. صور القاعة على «قاعات» (القاعة هي اللي رافعاها)، والصورة اللي بره في الساحة من جوجل مابس.</p>
+</section>
 
 <div class="wrap"><div class="rule"></div></div>
 
@@ -205,9 +245,10 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
   <div class="grid2" style="margin-top:14px">
     <div class="card">
       <h3>السعة والشكل</h3>
-      <p class="muted small" style="margin-top:6px">قاعة مناسبات داخلية في رأس البر، السعة المعلنة 200 مكان. تتشال على شكل 20 طاولة × 10 كراسي، ودانس فلور في النص، وكوشة في آخر القاعة.</p>
+      <p class="muted small" style="margin-top:6px">قاعة مناسبات في منطقة الجربي، السنانية، رأس البر. السعة المعلنة 200 مكان. تتشال على شكل 20 طاولة × 10 كراسي، ودانس فلور في النص، وكوشة في آخر القاعة.</p>
       <div class="mkt" style="margin-top:12px">
-        <div class="mrow"><span>السعة</span><span>200 مكان</span></div>
+        <div class="mrow"><span>السعة</span><span>200 مكان (حسب إدراجها)</span></div>
+        <div class="mrow"><span>المواعيد</span><span>مفتوحة لحد ١٢ بالليل</span></div>
         <div class="mrow"><span>النوع</span><span>قاعة داخلية</span></div>
         <div class="mrow"><span>المناسبات</span><span>أفراح · خطوبة · كتب كتاب</span></div>
       </div>
@@ -256,7 +297,7 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
   <div class="contact">
     <a class="crow" href="tel:01015773654"><span><span class="k">تليفون</span><br><span class="v">01015773654</span></span><span class="pill">اتصال</span></a>
     <a class="crow" href="tel:01002353142"><span><span class="k">تليفون تاني</span><br><span class="v">01002353142</span></span><span class="pill">اتصال</span></a>
-    <div class="crow" style="cursor:default"><span><span class="k">العنوان</span><br>منطقة الجربي، السنانية، رأس البر، دمياط</span></div>
+    <div class="crow" style="cursor:default"><span><span class="k">العنوان</span><br>منطقة الجربي، السنانية، رأس البر، دمياط<br><span class="muted small">FRVG+GM3, Al-Jerbi, As Senaneyah, Ras El Bar, Damietta Governorate 8072140</span></span></div>
     <div class="crow" style="cursor:default"><span><span class="k">الحجز</span><br>بالموعد — والموسم بيبدأ يمتلي من بدري</span></div>
   </div>
 </section>
@@ -272,6 +313,24 @@ footer .fnote{font-size:13.5px;color:rgba(239,223,194,.55);line-height:1.7}
   </div>
 </div>
 
+<script src="riviera-photos.js"></script>
+<script src="riviera-photos2.js"></script>
+<script src="riviera-photos3.js"></script>
+<script>
+(function(){
+  var A=Object.assign({},window.RV_P1||{},window.RV_P2||{},window.RV_P3||{});
+  document.querySelectorAll('[data-img]').forEach(function(el){var s=A[el.getAttribute('data-img')];if(s)el.src=s;});
+  var caps={q2:'النجف والدانس فلور والطاولات — القاعة من جوّه.',q1:'الكوشة والدانس فلور من ناحية تانية.',q4:'مدخل القاعة ولافتة Riviera بالليل.',q3:'الطاولات المستديرة والكراسي الذهبية.',q5:'قاعة الاستقبال بالنجف.',q6:'الطاولات والكوشة في النص.',q7:'القاعة من الزاوية — الستائر والنجف.',real1:'الساحة بره بالليل — ترابيزات وكراسي على النجيلة.',real2:'حفل على الساحة — المسرح والإضاءة.'};
+  document.getElementById('pgrid').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.remove('on');});
+    b.classList.add('on');
+    var k=b.getAttribute('data-k');
+    document.getElementById('pbig').src=A[k];
+    document.getElementById('pcap').textContent=caps[k]||'';
+  });
+})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
 /* ---------- 3D hall ---------- */
