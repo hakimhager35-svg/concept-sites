@@ -1,0 +1,28 @@
+name: import-concept-sites
+
+on:
+  push:
+    paths:
+      - 'concept-sites-10.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip into the repo root
+        run: |
+          set -e
+          rm -rf badeer barkadelo disney eyama karma msgift mybike rosale samah superstar
+          unzip -o concept-sites-10.zip
+          mv concept-sites/* .
+          rmdir concept-sites
+          rm -f concept-sites-10.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "نشر النسخة الجديدة من المواقع العشرة" || echo "nothing to commit"
+          git push
