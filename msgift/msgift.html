@@ -266,22 +266,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8B7D6F;font-s
   });
   setAsk();
 
-  function size(){var w=cv.clientWidth||360,h=cv.clientHeight||350;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
-  window.addEventListener('resize',size); size();
-
-  function loop(){
-    if(!st.drag){ st.rot+=st.vel; st.vel+=(0.12-st.vel)*0.02; }
-    grp.rotation.y=st.rot;
-    var target=st.opening?1:0;
-    st.open+=(target-st.open)*0.08;
-    lid.position.y=st.open*0.72;
-    lid.rotation.z=-st.open*0.26;
-    bow.rotation.z=st.open*0.4;
-    if(!st.opening && st.open<0.05) peek.visible=false;
-    renderer.render(scene,cam);
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
 })();
 </script>
 <script>
