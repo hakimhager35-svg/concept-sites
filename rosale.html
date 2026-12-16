@@ -1,259 +1,596 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-fl="coral">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rosale Flowers — ورد المنصورة | بوكيهات وتوصيل ٢٤ ساعة</title>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<title>Rosale Flowers — ورد المنصورة | بوكيهات ورد طبيعي وتوصيل ٢٤ ساعة</title>
+<meta name="description" content="Rosale Flowers في الصديق، المنصورة: بوكيهات ورد طبيعي بألوان تفرّح، مع تشوكليت وهدايا وتغليف شيك. اختار المناسبة واللون والحجم، والصفحة تجهّز طلبك على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Lemonada:wght@400;600;700&family=Rakkas&display=swap" rel="stylesheet">
 <style>
-:root{--green:#14352A;--green2:#1E4A3A;--rose:#C4344E;--rose2:#E4637A;--cream:#FFF9F5;--line:#EFE0D8;--gold:#C9A24B}
+:root{
+  --cream:#FFFCF5;--ink:#241E2B;--ink2:#6E6377;--line:#F2E6D9;
+  --coral:#FF6B57;--marigold:#FFB324;--leaf:#35A46B;--sky:#37A6E0;--lilac:#9B6BE8;--pink:#FF5E9C;
+  --accent:#FF7A5C;--accent-ink:#A62B12;--accent-soft:#FFE9E3;
+}
+html[data-fl="marigold"]{--accent:#FFC24B;--accent-ink:#8A5A00;--accent-soft:#FFF1D6}
+html[data-fl="leaf"]{--accent:#63C98A;--accent-ink:#17643B;--accent-soft:#E1F6E9}
+html[data-fl="sky"]{--accent:#6CC3F0;--accent-ink:#0F5B84;--accent-soft:#E2F2FB}
+html[data-fl="lilac"]{--accent:#B18CF0;--accent-ink:#5B2FA6;--accent-soft:#EFE7FC}
+html[data-fl="pink"]{--accent:#FF8FBE;--accent-ink:#A31C5B;--accent-soft:#FFE8F2}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:#241C18;line-height:1.85}
-h1,h2,h3,.ms{font-family:'El Messiri',serif}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Alexandria',system-ui,sans-serif;font-weight:400;background:var(--cream);color:var(--ink);
+  line-height:1.9;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:
+    radial-gradient(760px 420px at 92% -120px,rgba(255,143,190,.20) 0%,rgba(255,143,190,0) 70%),
+    radial-gradient(700px 400px at 4% -60px,rgba(255,194,75,.20) 0%,rgba(255,194,75,0) 70%),
+    radial-gradient(820px 460px at 50% 320px,rgba(108,195,240,.13) 0%,rgba(108,195,240,0) 70%);
+  background-repeat:no-repeat;
+}
+h1,h2,h3,.lem{font-family:'Lemonada',serif;font-weight:600;line-height:1.45}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
-header{position:sticky;top:0;z-index:40;background:rgba(255,249,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hrow{max-width:1040px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
-.logo{width:40px;height:40px;border-radius:12px;background:var(--green);color:#F6E7DC;display:grid;place-items:center;font-family:'El Messiri',serif;font-size:17px;flex:0 0 auto}
-.bn{font-family:'El Messiri',serif;font-size:16px;font-weight:700;line-height:1.3}
-.bs{font-size:11.5px;color:#8B7A70}
+button{font:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
+.fl{width:1em;height:1em;display:inline-block;vertical-align:-.12em;flex:0 0 auto}
+.pt{fill:currentColor}.cr{fill:#FFD36E}
+
+/* ---------- proposal ribbon ---------- */
+.strip{
+  background:linear-gradient(90deg,#FFF0D6,#FFE7EF,#E9F6FF,#FFF0D6);
+  color:#5B4A38;font-size:12px;padding:8px 14px;text-align:center;font-weight:500;letter-spacing:.1px;
+}
+.strip b{color:#8A3A2A}
+
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:60;background:rgba(255,252,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hrow{max-width:1080px;margin:auto;display:flex;align-items:center;gap:10px;padding:10px 18px}
+.mark{display:flex;align-items:center;gap:2px;font-size:19px}
+.mark .fl:nth-child(1){color:var(--coral)}
+.mark .fl:nth-child(2){color:var(--marigold);margin-inline-start:-7px;font-size:16px;transform:translateY(4px)}
+.mark .fl:nth-child(3){color:var(--lilac);margin-inline-start:-7px;font-size:14px;transform:translateY(-3px)}
+.bn{font-family:'Lemonada',serif;font-size:15px;font-weight:700;line-height:1.25;margin-inline-start:4px}
+.bs{font-size:11px;color:var(--ink2);line-height:1.4}
 .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--rose);color:#fff;padding:10px 17px;border-radius:10px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif}
-.btn.line{background:transparent;color:var(--green);border:1.4px solid var(--green)}
-.wrap{max-width:1040px;margin:auto;padding:0 16px}
-.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:16px;align-items:center;padding:22px 0 4px}
-@media(max-width:820px){.hero{grid-template-columns:1fr}}
-.hero .ph{border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
-.hero .ph img{width:100%;height:420px;object-fit:cover}
-@media(max-width:820px){.hero .ph img{height:280px}}
-.pcap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(15,30,24,.9),transparent);color:#F4E7DF;font-size:11.5px;padding:22px 12px 9px}
-.tag{display:inline-flex;gap:7px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:700;color:var(--green)}
-h1{font-size:32px;line-height:1.3;margin:12px 0 8px;font-weight:700}
-@media(max-width:820px){h1{font-size:25px}}
-h1 em{font-style:normal;color:var(--rose)}
-.lead{font-size:14.5px;color:#5E4C43;max-width:33em}
-.stars{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:#6E5C52}
-.stars b{font-family:'El Messiri',serif;font-size:18px;color:var(--green)}
-h2{font-size:24px;margin:34px 0 3px;font-weight:700;color:var(--green)}
-.sub{font-size:13px;color:#8B7A70;margin-bottom:14px}
-.builder{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:820px){.builder{grid-template-columns:1fr}}
-.builder canvas{width:100%;height:260px;display:block;border-radius:14px;background:radial-gradient(circle at 50% 35%,#25453A,#0E231C)}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.opt{border:1.4px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;font-family:'Tajawal',sans-serif;color:var(--green)}
-.opt.on{background:var(--green);color:#fff;border-color:var(--green)}
-.lbl{font-size:12px;color:#8B7A70;margin-bottom:6px;font-weight:700}
-input[type=text],textarea{width:100%;border:1.4px solid var(--line);border-radius:10px;padding:9px 11px;font-family:'Tajawal',sans-serif;font-size:13.5px;background:#FFFDFC;color:#241C18}
-textarea{height:64px;resize:none}
-.summary{background:#FBF1EC;border-radius:12px;padding:11px 13px;font-size:13px;color:#5E4C43;margin:10px 0}
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gal img{width:100%;height:210px;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
-@media(max-width:520px){.gal img{height:150px}}
-.says{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
-.says blockquote{font-size:13.5px;color:#4A3A33;padding:10px 0;border-bottom:1px dashed var(--line)}
-.says blockquote:last-child{border:0}
-.says .who{display:block;font-size:11.5px;color:#9B8A80;margin-top:4px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13.5px}
-.card h3{font-size:18px;margin-bottom:7px;color:var(--green)}
-.note{background:#FFF4D6;border:1px solid #EBD28A;color:#5A4300;border-radius:12px;padding:11px 13px;font-size:12.5px;margin-top:12px}
-.cta{background:var(--green);color:#fff;border-radius:22px;padding:26px 20px;text-align:center;margin:34px 0 10px}
-.cta h2{color:#fff;margin:0 0 6px}
-.cta p{color:#CFE0D6;font-size:13.5px;margin-bottom:15px}
-.cta .btn{background:var(--rose2)}
-footer{border-top:1px solid var(--line);margin-top:24px;padding:20px 0 32px;text-align:center;font-size:12.5px;color:#8B7A70}
-.fab{position:fixed;inset-inline-end:14px;bottom:14px;z-index:50;background:#25D366;color:#fff;border-radius:999px;padding:12px 17px;font-weight:800;font-size:14px;box-shadow:0 12px 24px -12px #000;display:flex;gap:8px;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:var(--ink);
+  padding:10px 18px;border-radius:999px;font-weight:600;font-size:13px;border:0;cursor:pointer;
+  box-shadow:0 8px 18px -10px rgba(36,30,43,.55);transition:transform .18s ease, box-shadow .18s ease;
+}
+.pill:hover{transform:translateY(-2px);box-shadow:0 12px 22px -12px rgba(36,30,43,.6)}
+.pill.ghost{background:#fff;border:1.6px solid var(--ink);box-shadow:none}
+.pill.ghost:hover{background:var(--accent-soft)}
+
+/* ---------- ticker ---------- */
+.ticker{background:#fff;border-bottom:1px solid var(--line);overflow:hidden;padding:9px 0}
+.tk-track{display:flex;gap:26px;width:max-content;direction:ltr;animation:slide 42s linear infinite}
+.tk{display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--ink2);white-space:nowrap;direction:rtl}
+.tk .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:34px 0 8px}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:18px;padding-top:6px}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600;color:var(--accent-ink);
+  box-shadow:0 6px 14px -12px rgba(36,30,43,.6)
+}
+h1{font-size:clamp(26px,4.4vw,44px);font-weight:700;line-height:1.4;margin:14px 0 10px;letter-spacing:-.3px}
+h1 .w1{color:var(--coral)}h1 .w2{color:var(--leaf)}h1 .w3{color:var(--lilac)}
+h1 u{text-decoration:none;position:relative;white-space:nowrap;isolation:isolate}
+h1 u::after{content:"";position:absolute;inset-inline:-5px;bottom:7px;height:13px;border-radius:7px;background:var(--accent-soft);z-index:-1}
+.lead{font-size:14.5px;color:#544A5C;max-width:34em;font-weight:300}
+.rate{display:flex;align-items:center;gap:10px;margin-top:16px}
+.badge{
+  display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--accent);
+  color:var(--ink);font-family:'Lemonada',serif;font-weight:700;font-size:17px;line-height:1;
+  transform:rotate(-7deg);box-shadow:0 10px 20px -12px rgba(36,30,43,.65);text-align:center
+}
+.badge span{display:block;font-size:10px;font-weight:600;margin-top:2px}
+.rate .stars{color:var(--marigold);font-size:14px;letter-spacing:2px}
+.rate .cnt{font-size:12px;color:var(--ink2)}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+
+/* photo collage */
+.collage{position:relative;height:470px}
+@media(max-width:860px){.collage{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:6px}}
+.pcard{background:#fff;padding:8px 8px 10px;border-radius:16px;box-shadow:0 20px 38px -24px rgba(36,30,43,.7);position:absolute}
+.pcard img{border-radius:10px;width:100%;object-fit:cover}
+.pcard .cap{font-size:10.5px;color:var(--ink2);text-align:center;padding-top:6px;font-weight:500}
+.pc1{width:64%;inset-inline-end:0;top:0;transform:rotate(1.8deg);z-index:1}
+.pc1 img{height:322px}
+.pc2{width:44%;inset-inline-start:0;top:34px;transform:rotate(-4deg);z-index:3}
+.pc2 img{height:196px}
+.pc3{width:42%;inset-inline-start:2%;bottom:0;transform:rotate(-1.6deg);z-index:2}
+.pc3 img{height:168px}
+@media(max-width:860px){
+  .pcard{position:static;transform:none;padding:6px 6px 8px}
+  .pc1{grid-column:1 / -1;width:auto}.pc1 img{height:240px}
+  .pc2,.pc3{width:auto}.pc2 img,.pc3 img{height:150px}
+}
+.pin{position:absolute;font-size:34px;z-index:5;filter:drop-shadow(0 6px 10px rgba(36,30,43,.18))}
+.pin.a{color:var(--pink);inset-inline-start:-6px;top:8px;animation:bob 6s ease-in-out infinite}
+.pin.b{color:var(--marigold);inset-inline-start:30%;bottom:-4px;font-size:24px;animation:bob 7.5s ease-in-out infinite reverse}
+@media(max-width:860px){.pin{display:none}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-9px) rotate(6deg)}}
+
+/* ---------- palette switcher ---------- */
+.palette{margin:26px 0 6px}
+.pbox{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px 18px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;box-shadow:0 16px 34px -30px rgba(36,30,43,.7)
+}
+.pbox .txt{font-size:13px;font-weight:600;line-height:1.6}
+.pbox .txt small{display:block;font-weight:400;color:var(--ink2);font-size:11.5px}
+.sws{display:flex;gap:9px;margin-inline-start:auto}
+.sw{
+  width:38px;height:38px;border-radius:50%;border:2.5px solid #fff;cursor:pointer;position:relative;
+  box-shadow:0 0 0 1.5px var(--line);transition:transform .16s ease
+}
+.sw:hover{transform:scale(1.09)}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 2.5px var(--ink);transform:scale(1.06)}
+.sw::after{content:"";position:absolute;inset:7px;border-radius:50%;background:rgba(255,255,255,.42)}
+
+/* ---------- sections ---------- */
+h2{font-size:clamp(20px,3vw,29px);font-weight:700;margin-bottom:4px;position:relative;display:inline-block}
+h2 .swash{display:block;height:7px;border-radius:6px;background:var(--accent);opacity:.85;margin-top:-11px;width:38%;position:relative;z-index:-1}
+.sub{font-size:13px;color:var(--ink2);margin:8px 0 18px;font-weight:300}
+section{padding:34px 0}
+
+/* ---------- builder ---------- */
+.build{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:start}
+@media(max-width:880px){.build{grid-template-columns:1fr}}
+.steps{display:grid;gap:12px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 15px}
+.step-h{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.num{
+  width:26px;height:26px;border-radius:9px;background:var(--accent);color:var(--ink);
+  display:grid;place-items:center;font-family:'Lemonada',serif;font-weight:700;font-size:13px;flex:0 0 auto
+}
+.step-h b{font-size:13.5px;font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.ch{
+  border:1.5px solid var(--line);background:#FFFDFA;border-radius:999px;padding:7px 14px;font-size:12.5px;
+  cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:7px;font-weight:500;
+  transition:background .15s ease,border-color .15s ease,transform .15s ease
+}
+.ch:hover{transform:translateY(-1px);border-color:#E3D3C2}
+.ch[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ch .dot{width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+input[type=text]{
+  width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 13px;
+  font-family:'Alexandria',sans-serif;font-size:13px;background:#FFFDFA;color:var(--ink)
+}
+input[type=text]:focus{outline:2px solid var(--accent);outline-offset:1px}
+
+/* the card */
+.kwrap{position:relative}
+.kcard{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px 20px;text-align:center;
+  box-shadow:0 26px 44px -32px rgba(36,30,43,.85);position:relative;overflow:hidden;
+  transform:rotate(-1.1deg)
+}
+.kcard::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:8px;
+  background:linear-gradient(90deg,var(--coral),var(--marigold),var(--leaf),var(--sky),var(--lilac),var(--pink))
+}
+.kflower{display:flex;justify-content:center;gap:4px;font-size:19px;margin-bottom:12px}
+.kflower .fl:nth-child(1){color:var(--coral)}
+.kflower .fl:nth-child(2){color:var(--marigold);font-size:15px;transform:translateY(3px)}
+.kflower .fl:nth-child(3){color:var(--lilac)}
+.kline{font-family:'Rakkas',serif;font-size:22px;line-height:1.75;color:var(--ink);margin:0 4px 14px}
+.kmeta{font-size:12px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:11px}
+.ksign{font-family:'Lemonada',serif;font-size:11.5px;color:var(--accent-ink);margin-top:8px;font-weight:600}
+.klabel{font-size:11px;color:var(--ink2);text-align:center;margin-top:12px}
+.kbtns{display:flex;gap:9px;margin-top:14px}
+.kbtns .pill{flex:1;justify-content:center}
+
+/* ---------- flower wall ---------- */
+.wall{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:166px;gap:10px}
+.wall figure{position:relative;overflow:hidden;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.wall img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.wall figure:hover img{transform:scale(1.045)}
+.wall figcaption{
+  position:absolute;inset-inline:0;bottom:0;padding:22px 11px 9px;font-size:11px;color:#fff;font-weight:500;
+  background:linear-gradient(to top,rgba(24,18,30,.86),rgba(24,18,30,0))
+}
+.w1{grid-column:span 3;grid-row:span 2}
+.w2{grid-column:span 3;grid-row:span 1}
+.w3{grid-column:span 3;grid-row:span 1}
+.w4{grid-column:span 2;grid-row:span 1}
+.w5{grid-column:span 2;grid-row:span 1}
+.w6{grid-column:span 2;grid-row:span 1;display:grid;place-items:center;background:var(--accent-soft);text-align:center;padding:14px}
+.w6 .big{font-family:'Lemonada',serif;font-weight:700;font-size:15px;line-height:1.6;color:var(--accent-ink)}
+.w6 small{font-size:11px;color:var(--ink2);display:block;margin-top:5px}
+@media(max-width:760px){
+  .wall{grid-template-columns:repeat(2,1fr);grid-auto-rows:152px}
+  .w1,.w2,.w3,.w4,.w5,.w6{grid-column:span 1;grid-row:span 1}
+  .w1{grid-column:span 2;grid-row:span 2}
+  .w6{grid-column:span 2;grid-row:span 1}
+}
+.src{font-size:11px;color:var(--ink2);margin-top:10px}
+
+/* ---------- voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+@media(max-width:860px){.voices{grid-template-columns:1fr}}
+.bub{
+  background:#fff;border:1px solid var(--line);border-radius:20px 20px 20px 6px;padding:18px 17px;font-size:13px;
+  color:#4B4154;box-shadow:0 18px 34px -30px rgba(36,30,43,.8);position:relative
+}
+.bub:nth-child(1){transform:rotate(-1.4deg)}
+.bub:nth-child(2){transform:rotate(1.1deg);background:var(--accent-soft);border-color:transparent}
+.bub:nth-child(3){transform:rotate(-.7deg)}
+.bub .who{display:block;font-size:11px;color:var(--ink2);margin-top:9px;font-weight:500}
+.bub .qm{font-family:'Lemonada',serif;font-size:26px;line-height:.6;color:var(--accent);display:block;margin-bottom:8px}
+.stat{
+  border-radius:20px;padding:18px;background:var(--ink);color:#fff;text-align:center;display:grid;
+  place-content:center;gap:2px;transform:rotate(.9deg);box-shadow:0 18px 34px -26px rgba(36,30,43,.9)
+}
+.stat .big{font-family:'Lemonada',serif;font-weight:700;font-size:34px;line-height:1.2}
+.stat .st{color:#FFC24B;font-size:14px;letter-spacing:3px}
+.stat .who2{font-size:11.5px;color:#CFC5D6}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.vcard{border:2px dashed var(--line);border-radius:20px;padding:20px;background:#fff}
+.vcard h3{font-size:17px;margin-bottom:8px;display:flex;align-items:center;gap:9px}
+.vcard h3 .fl{font-size:21px}
+.vcard p{font-size:13px;color:#4B4154}
+.vcard .big{font-family:'Lemonada',serif;font-weight:700;font-size:20px;color:var(--accent-ink);letter-spacing:.5px}
+.tel{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;font-size:14px}
+.tel:hover{color:var(--accent-ink)}
+
+/* ---------- band ---------- */
+.band{
+  margin:38px 0 0;padding:40px 0;position:relative;overflow:hidden;
+  background:linear-gradient(115deg,var(--accent) 0%,#FFF0D6 55%,var(--accent) 100%)
+}
+.band::before,.band::after{
+  content:"";position:absolute;font-size:0;width:190px;height:190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,0) 68%)
+}
+.band::before{top:-70px;inset-inline-start:-40px}
+.band::after{bottom:-90px;inset-inline-end:-30px}
+.band .wrap{position:relative;text-align:center}
+.band h2{color:var(--ink);font-size:clamp(21px,3.2vw,31px)}
+.band p{font-size:13.5px;color:#4B4154;margin:8px auto 18px;max-width:30em}
+.band .pill{background:var(--ink);color:#fff}
+.band .pill:hover{background:#3A3145}
+
+footer{padding:24px 0 34px;text-align:center;font-size:12px;color:var(--ink2)}
+footer .fm{font-family:'Lemonada',serif;font-weight:700;color:var(--ink);font-size:13px}
+footer .fine{font-size:10.5px;margin-top:8px;line-height:1.9;opacity:.85}
+
+.fab{
+  position:fixed;inset-inline-end:14px;bottom:14px;z-index:70;background:#22C35E;color:#fff;border-radius:999px;
+  padding:12px 18px;font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center;
+  box-shadow:0 16px 28px -14px rgba(0,0,0,.55)
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
-<div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
-<header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="fld" viewBox="0 0 100 100">
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(45 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(90 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(135 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(180 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(225 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(270 50 50)"/>
+    <ellipse class="pt" cx="50" cy="25" rx="12.5" ry="20" transform="rotate(315 50 50)"/>
+    <circle class="cr" cx="50" cy="50" r="13"/>
+  </symbol>
+  <symbol id="flb" viewBox="0 0 100 100">
+    <path class="pt" d="M50 12c13 0 22 9 22 21S63 54 50 54 28 45 28 33s9-21 22-21z"/>
+    <path class="pt" d="M50 88c-13 0-22-9-22-21s9-21 22-21 22 9 22 21-9 21-22 21z"/>
+    <path class="pt" d="M12 50c0-13 9-22 21-22s21 9 21 22-9 22-21 22S12 63 12 50z"/>
+    <path class="pt" d="M88 50c0 13-9 22-21 22S46 63 46 50s9-22 21-22 21 9 21 22z"/>
+    <circle class="cr" cx="50" cy="50" r="11"/>
+  </symbol>
+  <symbol id="flt" viewBox="0 0 100 100">
+    <path class="pt" d="M50 8c9 0 16 7 16 16 0 12-7 20-16 20S34 36 34 24C34 15 41 8 50 8z"/>
+    <path class="pt" d="M26 26c8 2 12 9 11 17-2 10-10 15-18 12-8-2-11-11-8-18 2-7 8-12 15-11z"/>
+    <path class="pt" d="M74 26c7-1 13 4 15 11 3 7 0 16-8 18-8 3-16-2-18-12-1-8 3-15 11-17z"/>
+    <path class="pt" d="M50 44v48" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="strip">نموذج تصميم مقترح — إعداد <b>هاجر عبد الحكيم</b> · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+
+<header class="hd">
   <div class="hrow">
-    <div class="logo">R</div>
+    <div class="mark" aria-hidden="true">
+      <svg class="fl"><use href="#fld"/></svg>
+      <svg class="fl"><use href="#flb"/></svg>
+      <svg class="fl"><use href="#flt"/></svg>
+    </div>
     <div>
       <div class="bn">Rosale Flowers</div>
-      <div class="bs">المنصورة · الصديق</div>
+      <div class="bs">الصديق · المنصورة</div>
     </div>
     <div class="sp"></div>
-    <a class="btn" href="#build">اعمل بوكيه</a>
+    <a class="pill" href="#build">اعمل بوكيه <svg class="fl" style="font-size:14px"><use href="#fld"/></svg></a>
   </div>
 </header>
 
-<div class="wrap">
-  <section class="hero">
+<div class="ticker" aria-hidden="true">
+  <div class="tk-track" id="tk"></div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
     <div>
-      <span class="tag">ورد طازة · توصيل · مفتوح ٢٤ ساعة</span>
-      <h1>بوكيه يوصّل الكلام اللي <em>مش عارف تقوله</em>.</h1>
-      <p class="lead">Rosale Flowers في المنصورة — بوكيهات ورد طبيعي، مع تشوكليت وهدايا، وتغليف شيك. بتفتح ٢٤ ساعة، وبتوصّل. اختار المناسبة واللون والحجم، والصفحة تجهّز طلبك.</p>
-      <div class="stars"><b>5.0</b><span>★★★★★</span><span>· ١٧٠ مراجعة على جوجل</span></div>
-      <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn" id="waTop" href="#">اطلب على واتساب</a>
-        <a class="btn line" href="tel:01013602588">اتصال</a>
+      <span class="eyebrow"><svg class="fl" style="font-size:15px;color:var(--coral)"><use href="#fld"/></svg> ورد طبيعي · توصيل · مفتوح ٢٤ ساعة</span>
+      <h1>بوكيه يوصّل <span class="w1">الكلام</span> اللي <u><span class="w2">مش عارف</span></u> <span class="w3">تقوله</span>.</h1>
+      <p class="lead">ورد طبيعي بألوان تفرّح، وتغليف شيك، ومعاه تشوكليت أو هدية لو تحب. Rosale Flowers في الصديق، المنصورة — بتفتح ٢٤ ساعة، وبتوصّل.</p>
+      <div class="rate">
+        <div class="badge">5.0<span>على جوجل</span></div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <div class="cnt">١٧٠ مراجعة على جوجل</div>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="pill" id="waTop" href="#">اطلب على واتساب</a>
+        <a class="pill ghost" href="tel:01013602588">اتصل بينا</a>
       </div>
     </div>
-    <div class="ph">
-      <img data-img="r2" alt="بوكيه ورد أحمر من Rosale">
-      <div class="pcap">من شغلهم — صورة من صور المكان على جوجل مابس</div>
-    </div>
-  </section>
-
-  <h2>اعمل بوكيه على مزاجك</h2>
-  <div class="sub">اختار، وشوف البوكيه بيتكوّن قدامك، وبعدها ابعت الطلب جاهز على واتساب.</div>
-  <div class="builder">
-    <canvas id="bouquet"></canvas>
-    <div>
-      <div class="lbl">المناسبة</div>
-      <div class="row" id="occ">
-        <button class="opt on" data-o="عيد ميلاد">عيد ميلاد</button>
-        <button class="opt" data-o="زواج أو خطوبة">زواج</button>
-        <button class="opt" data-o="اعتذار">اعتذار</button>
-        <button class="opt" data-o="تهنئة">تهنئة</button>
-        <button class="opt" data-o="من غير مناسبة">من غير مناسبة</button>
-      </div>
-      <div class="lbl">لون الورد</div>
-      <div class="row" id="col">
-        <button class="opt on" data-c="#C4344E" data-n="أحمر">أحمر</button>
-        <button class="opt" data-c="#F4E3E8" data-n="أبيض">أبيض</button>
-        <button class="opt" data-c="#E8A0B4" data-n="وردي">وردي</button>
-        <button class="opt" data-c="#E8C24B" data-n="أصفر">أصفر</button>
-        <button class="opt" data-c="#B07AB8" data-n="موف">موف</button>
-      </div>
-      <div class="lbl">الحجم</div>
-      <div class="row" id="size">
-        <button class="opt" data-s="9" data-n="صغير">صغير · ٩ وردات</button>
-        <button class="opt on" data-s="15" data-n="وسط">وسط · ١٥ وردة</button>
-        <button class="opt" data-s="25" data-n="كبير">كبير · ٢٥ وردة</button>
-      </div>
-      <div class="lbl">تحب تضيف إيه؟</div>
-      <input type="text" id="extra" placeholder="مثال: تشوكليت، بالون، كارت مكتوب عليه…">
-      <div class="summary" id="sum">بوكيه وسط · ١٥ وردة أحمر — عيد ميلاد</div>
-      <a class="btn" id="waBuild" href="#" style="width:100%;justify-content:center">ابعت الطلب على واتساب</a>
+    <div class="collage">
+      <figure class="pcard pc1"><img data-img="r1" alt="بوكس ورد طبيعي بألوان مع تشوكليت قدام حيطة ورد في محل Rosale"><figcaption class="cap">من شغلهم</figcaption></figure>
+      <figure class="pcard pc2"><img data-img="r4" alt="بوكيه ورد وردي وكريمي بتغليف أبيض"><figcaption class="cap">ورد وردي وكريمي</figcaption></figure>
+      <figure class="pcard pc3"><img data-img="r5" alt="بوكيه أقحوان موف بتغليف أبيض"><figcaption class="cap">أقحوان موف</figcaption></figure>
+      <svg class="fl pin a"><use href="#fld"/></svg>
+      <svg class="fl pin b"><use href="#flb"/></svg>
     </div>
   </div>
 
-  <h2>من شغلهم</h2>
-  <div class="sub">صور من صفحتهم على جوجل مابس.</div>
-  <div class="gal">
-    <img data-img="r1" alt="بوكيه ورد مع تشوكليت">
-    <img data-img="r3" alt="بوكيه ورد مغلّف">
-    <img data-img="r5" alt="بوكيه ورد أبيض ووردي">
-    <img data-img="r4" alt="ورد وألعاب في المحل">
-  </div>
-
-  <h2>الناس بتقول إيه</h2>
-  <div class="sub">١٧٠ مراجعة على جوجل، والتقييم ٥٫٠.</div>
-  <div class="says">
-    <blockquote>«البوكيه تحفة بجد، شكله كان أجمل من الصور كمان، والورد فريش ومتنسق بذوق»<span class="who">— من مراجعة حديثة</span></blockquote>
-    <blockquote>«الشغل تحفة والتنسيق جميل جدًا والتغليف شيك وراقي»<span class="who">— من مراجعة تانية</span></blockquote>
-  </div>
-  <div class="note">أكتر كلمة بتتكرر في المراجعات: «الورد» (٣٦ مرة) و«فريش» — يعني الناس بتشكر في الطزاجة والشكل، ودي الحاجة اللي لازم تبان في أول الصفحة.</div>
-
-  <h2>التوصيل والمواعيد</h2>
-  <div class="two">
-    <div class="card">
-      <h3>مفتوح ٢٤ ساعة</h3>
-      <p>المحل شغال على مدار اليوم حسب بيانات جوجل، وفيه خدمة توصيل. اطلب في أي وقت — والأحسن تبعت قبلها بنص ساعة لو البوكيه مخصوص.</p>
-      <div class="note">المواعيد من بيانات المكان على جوجل — أكدها في الأعياد والمناسبات.</div>
-    </div>
-    <div class="card">
-      <h3>فين</h3>
-      <p>أمام بوابة القرية الأولمبية، ناصية الشارع عند Coffee point — الصديق، المنصورة، الدقهلية.</p>
-      <p style="margin-top:8px"><a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rosale+Flowers+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9">افتح على الخريطة</a></p>
-      <p style="margin-top:10px">تليفون: <a href="tel:01013602588"><b>01013602588</b></a></p>
+  <div class="wrap palette">
+    <div class="pbox">
+      <div class="txt">
+        لوّن الصفحة بلون الورد اللي بتحبه
+        <small>دوس على اللون وشوف الموقع بيتغيّر — ودّي الطلب بنفس اللون.</small>
+      </div>
+      <div class="sws" id="sws">
+        <button class="sw" data-fl="coral" style="background:#FF7A5C" aria-pressed="true" aria-label="مرجاني"></button>
+        <button class="sw" data-fl="marigold" style="background:#FFC24B" aria-pressed="false" aria-label="أصفر"></button>
+        <button class="sw" data-fl="leaf" style="background:#63C98A" aria-pressed="false" aria-label="أخضر"></button>
+        <button class="sw" data-fl="sky" style="background:#6CC3F0" aria-pressed="false" aria-label="سماوي"></button>
+        <button class="sw" data-fl="lilac" style="background:#B18CF0" aria-pressed="false" aria-label="موف"></button>
+        <button class="sw" data-fl="pink" style="background:#FF8FBE" aria-pressed="false" aria-label="وردي"></button>
+      </div>
     </div>
   </div>
+</section>
 
-  <div class="cta">
+<section id="build">
+  <div class="wrap">
+    <h2>بوكيهك على الورق<span class="swash"></span></h2>
+    <p class="sub">اختار المناسبة واللون والحجم، والكارت بيتكتب قدامك — وتقدر تبعته زي ما هو على واتساب.</p>
+
+    <div class="build">
+      <div class="steps">
+        <div class="step">
+          <div class="step-h"><span class="num">١</span><b>المناسبة</b></div>
+          <div class="chips" id="occ">
+            <button class="ch" data-o="عيد ميلاد" aria-pressed="true">عيد ميلاد</button>
+            <button class="ch" data-o="زواج أو خطوبة" aria-pressed="false">زواج أو خطوبة</button>
+            <button class="ch" data-o="تهنئة" aria-pressed="false">تهنئة</button>
+            <button class="ch" data-o="اعتذار" aria-pressed="false">اعتذار</button>
+            <button class="ch" data-o="شكر" aria-pressed="false">شكر</button>
+            <button class="ch" data-o="من غير مناسبة" aria-pressed="false">من غير مناسبة</button>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-h"><span class="num">٢</span><b>لون الورد</b></div>
+          <div class="chips" id="col">
+            <button class="ch" data-c="أحمر" data-h="#C4344E" aria-pressed="true"><span class="dot" style="background:#C4344E"></span>أحمر</button>
+            <button class="ch" data-c="أبيض" data-h="#F2EFF0" aria-pressed="false"><span class="dot" style="background:#F2EFF0"></span>أبيض</button>
+            <button class="ch" data-c="وردي" data-h="#F49AC1" aria-pressed="false"><span class="dot" style="background:#F49AC1"></span>وردي</button>
+            <button class="ch" data-c="أصفر" data-h="#F5C543" aria-pressed="false"><span class="dot" style="background:#F5C543"></span>أصفر</button>
+            <button class="ch" data-c="موف" data-h="#9B6BE8" aria-pressed="false"><span class="dot" style="background:#9B6BE8"></span>موف</button>
+            <button class="ch" data-c="ملوّن" data-h="#FF6B57" aria-pressed="false"><span class="dot" style="background:linear-gradient(90deg,#FF6B57,#FFB324,#35A46B,#37A6E0,#9B6BE8)"></span>ملوّن</button>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-h"><span class="num">٣</span><b>الحجم</b></div>
+          <div class="chips" id="size">
+            <button class="ch" data-s="9" aria-pressed="false">صغير · ٩ وردات</button>
+            <button class="ch" data-s="15" aria-pressed="true">وسط · ١٥ وردة</button>
+            <button class="ch" data-s="25" aria-pressed="false">كبير · ٢٥ وردة</button>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-h"><span class="num">٤</span><b>تحب نضيف إيه؟ <span style="font-weight:400;color:var(--ink2);font-size:12px">(اختياري)</span></b></div>
+          <input type="text" id="extra" placeholder="مثال: تشوكليت، بالون، كارت بإيدك…">
+        </div>
+      </div>
+
+      <div class="kwrap">
+        <div class="kcard">
+          <div class="kflower" aria-hidden="true">
+            <svg class="fl"><use href="#fld"/></svg>
+            <svg class="fl"><use href="#flb"/></svg>
+            <svg class="fl"><use href="#fld"/></svg>
+          </div>
+          <p class="kline" id="kline">كل سنة وإنت أحلى حاجة في يومي.</p>
+          <div class="kmeta" id="kmeta">بوكيه وسط · ١٥ وردة أحمر — عيد ميلاد</div>
+          <div class="ksign">Rosale Flowers · المنصورة</div>
+        </div>
+        <div class="klabel">الكارت اللي هيتبعت مع البوكيه</div>
+        <div class="kbtns">
+          <a class="pill" id="waBuild" href="#">ابعت الطلب على واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>من شغلهم<span class="swash"></span></h2>
+    <p class="sub">لقطات من الشغل الحقيقي — مش صور ستوك.</p>
+    <div class="wall">
+      <figure class="w1"><img data-img="r1" alt="بوكس ورد بألوان مع تشوكليت قدام حيطة ورد"><figcaption>بوكس ورد مع تشوكليت — على حيطة الورد</figcaption></figure>
+      <figure class="w2"><img data-img="r2" alt="بوكيه جوري أحمر بتغليف أسود"><figcaption>جوري أحمر · تغليف أسود</figcaption></figure>
+      <figure class="w3"><img data-img="r3" alt="بوكيه جوري أحمر مع شوكولاتة"><figcaption>جوري أحمر مع شوكولاتة</figcaption></figure>
+      <figure class="w4"><img data-img="r4" alt="بوكيه ورد وردي وكريمي"><figcaption>وردي وكريمي</figcaption></figure>
+      <figure class="w5"><img data-img="r5" alt="بوكيه أقحوان موف"><figcaption>أقحوان موف</figcaption></figure>
+      <div class="w6">
+        <div>
+          <div class="big">تحب بوكيه زي ده؟</div>
+          <small>ابعتلهم صورة اللي عاجبك، وهما يعملوا زيه.</small>
+        </div>
+      </div>
+    </div>
+    <p class="src">الصور من صفحة المكان على جوجل مابس.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>الناس بتقول إيه<span class="swash"></span></h2>
+    <p class="sub">١٧٠ مراجعة على جوجل، والتقييم ٥٫٠.</p>
+    <div class="voices">
+      <blockquote class="bub"><span class="qm">”</span>البوكيه تحفة بجد، شكله كان أجمل من الصور كمان، والورد فريش ومتنسق بذوق.<span class="who">— من مراجعة على جوجل</span></blockquote>
+      <blockquote class="bub"><span class="qm">”</span>الشغل تحفة والتنسيق جميل جدًا والتغليف شيك وراقي.<span class="who">— من مراجعة على جوجل</span></blockquote>
+      <div class="stat">
+        <div class="big">5.0</div>
+        <div class="st">★★★★★</div>
+        <div class="who2">١٧٠ مراجعة على جوجل</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>المواعيد وفين هما<span class="swash"></span></h2>
+    <p class="sub">المحل في الصديق، المنصورة.</p>
+    <div class="visit">
+      <div class="vcard">
+        <h3><svg class="fl" style="color:var(--marigold)"><use href="#flb"/></svg> مفتوح ٢٤ ساعة</h3>
+        <p>شغالين على مدار اليوم، وفيه توصيل. لو البوكيه مخصوص (لون معيّن أو حجم كبير) ابعت قبلها بنص ساعة يبقى جاهز في ميعاده.</p>
+        <a class="pill" style="margin-top:14px" id="waTime" href="#">اسأل عن ميعاد التوصيل</a>
+      </div>
+      <div class="vcard">
+        <h3><svg class="fl" style="color:var(--leaf)"><use href="#flt"/></svg> العنوان والتليفون</h3>
+        <p>أمام بوابة القرية الأولمبية، ناصية الشارع عند Coffee point — الصديق، المنصورة، الدقهلية.</p>
+        <p class="big" style="margin-top:10px"><a href="tel:01013602588">01013602588</a></p>
+        <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:12px">
+          <a class="pill ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rosale+Flowers+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9">افتح على الخريطة</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
     <h2>الورد بيقول اللي إنت مش قايله</h2>
-    <p>ابعت المناسبة واللون والحجم — وهما يجهزوا البوكيه ويوصّلوه.</p>
-    <a class="btn" id="waCta" href="#">واتساب ٠١٠١٣٦٠٢٥٨٨</a>
+    <p>ابعت المناسبة واللون والحجم، وهما يجهزوا البوكيه ويوصّلوه.</p>
+    <a class="pill" id="waCta" href="#">كلّمهم على واتساب</a>
   </div>
 </div>
 
 <footer>
-  <div>Rosale Flowers · الصديق، المنصورة · ٠١٠١٣٦٠٢٥٨٨</div>
-  <div style="margin-top:6px">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم</div>
+  <div class="wrap">
+    <div class="fm">Rosale Flowers</div>
+    <div>الصديق، المنصورة · <a href="tel:01013602588">01013602588</a></div>
+    <div class="fine">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصور والتقييم والمواعيد من صفحة المكان على جوجل مابس.</div>
+  </div>
 </footer>
-<a class="fab" id="fab" href="#">واتساب</a>
+
+<a class="fab" id="fab" href="#">
+  <svg class="fl" style="font-size:16px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.3.1.4.2.5.3 0 .2 0 .9-.3 1.4z"/></svg>
+  واتساب
+</a>
+
 <script src="rosale-photos.js"></script>
 <script src="rosale-photos2.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
 (function(){
-  var A=Object.assign({},window.RO_P1||{},window.RO_P2||{});
-  document.querySelectorAll('[data-img]').forEach(function(el){var s=A[el.getAttribute('data-img')];if(s)el.src=s;});
+  var A = Object.assign({}, window.RO_P1 || {}, window.RO_P2 || {});
+  document.querySelectorAll('[data-img]').forEach(function(el){
+    var s = A[el.getAttribute('data-img')];
+    if (s) el.src = s;
+  });
 
-  var occ='عيد ميلاد', colName='أحمر', col='#C4344E', sizeN='وسط', size=15, extra='';
-  function msg(){
-    return 'السلام عليكم، عايز أطلب بوكيه من Rosale — المناسبة: '+occ+' · اللون: '+colName+' · الحجم: '+sizeN+' ('+size+' وردة)'+(extra?(' · إضافة: '+extra):'')+'. ممكن السعر وميعاد التوصيل؟';
+  /* ticker */
+  var words = [
+    ['جوري', '#C4344E'], ['بلدي', '#FFB324'], ['جبسوفيليا', '#FFFFFF'], ['عباد الشمس', '#F5C543'],
+    ['ستاتيس', '#9B6BE8'], ['أوركيد', '#FF5E9C'], ['توليب', '#FF6B57'], ['أقحوان', '#37A6E0'],
+    ['ليزيانثس', '#63C98A'], ['ورد أبيض', '#F2EFF0']
+  ];
+  var track = document.getElementById('tk');
+  function chip(w){
+    return '<span class="tk"><span class="dot" style="background:' + w[1] + ';box-shadow:inset 0 0 0 1px rgba(0,0,0,.14)"></span>' + w[0] + '</span>';
+  }
+  var row = words.map(chip).join('');
+  track.innerHTML = row + row;
+
+  /* palette switch */
+  var sws = document.querySelectorAll('#sws .sw');
+  sws.forEach(function(b){
+    b.addEventListener('click', function(){
+      sws.forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      document.documentElement.setAttribute('data-fl', b.getAttribute('data-fl'));
+    });
+  });
+
+  /* builder */
+  var LINES = {
+    'عيد ميلاد': 'كل سنة وإنت أحلى حاجة في يومي، وأحلى وردة في الدنيا.',
+    'زواج أو خطوبة': 'ألف مبروك… وأحلى بداية تبدأ بالورد.',
+    'تهنئة': 'مبروك من القلب، وتستاهل كل حاجة حلوة.',
+    'اعتذار': 'مش كل الكلام بيتقال، بس الورد بيعرف يقول اللي جوايا.',
+    'شكر': 'متشكر بجد، ودي أقل حاجة أقدر أقولها.',
+    'من غير مناسبة': 'من غير مناسبة… عشان إنت وخلاص.'
+  };
+  var occ = 'عيد ميلاد', colName = 'أحمر', sizeN = 'وسط', size = 15, extra = '';
+
+  function order(){
+    return 'السلام عليكم، عايز أطلب بوكيه من Rosale — المناسبة: ' + occ +
+      ' · اللون: ' + colName + ' · الحجم: ' + sizeN + ' (' + size + ' وردة)' +
+      (extra ? (' · إضافة: ' + extra) : '') + '. ممكن السعر وميعاد التوصيل؟';
   }
   function upd(){
-    document.getElementById('sum').textContent='بوكيه '+sizeN+' · '+size+' وردة '+colName+' — '+occ;
-    var u='https://wa.me/201013602588?text='+encodeURIComponent(msg());
-    ['waTop','waBuild','waCta','fab'].forEach(function(id){var e=document.getElementById(id);if(e)e.href=u;});
-  }
-  function bind(id,fn){
-    var box=document.getElementById(id);
-    box.addEventListener('click',function(e){
-      var b=e.target.closest('.opt'); if(!b)return;
-      box.querySelectorAll('.opt').forEach(function(x){x.classList.remove('on');});
-      b.classList.add('on'); fn(b); upd();
+    document.getElementById('kline').textContent = LINES[occ] || LINES['من غير مناسبة'];
+    document.getElementById('kmeta').textContent = 'بوكيه ' + sizeN + ' · ' + size + ' وردة ' + colName + ' — ' + occ;
+    var u = 'https://wa.me/201013602588?text=' + encodeURIComponent(order());
+    ['waTop', 'waBuild', 'waCta', 'waTime', 'fab'].forEach(function(id){
+      var e = document.getElementById(id); if (e) e.href = u;
     });
   }
-  bind('occ',function(b){occ=b.getAttribute('data-o');});
-  bind('col',function(b){col=b.getAttribute('data-c');colName=b.getAttribute('data-n');if(window.__setFlowers)window.__setFlowers(col);});
-  bind('size',function(b){size=+b.getAttribute('data-s');sizeN=b.getAttribute('data-n');if(window.__buildBouquet)window.__buildBouquet(size);});
-  document.getElementById('extra').addEventListener('input',function(){extra=this.value.trim();upd();});
+  function bind(id, fn){
+    var box = document.getElementById(id);
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.ch'); if (!b) return;
+      box.querySelectorAll('.ch').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      fn(b); upd();
+    });
+  }
+  bind('occ', function(b){ occ = b.getAttribute('data-o'); });
+  bind('col', function(b){ colName = b.getAttribute('data-c'); });
+  bind('size', function(b){ size = +b.getAttribute('data-s'); sizeN = b.textContent.split('·')[0].trim(); });
+  document.getElementById('extra').addEventListener('input', function(){ extra = this.value.trim(); upd(); });
   upd();
-
-  try{
-    var cv=document.getElementById('bouquet'), W=cv.clientWidth||320, H=260;
-    var sc=new THREE.Scene(), cam=new THREE.PerspectiveCamera(42,W/H,.1,100); cam.position.set(0,.1,4.2);
-    var rd=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true}); rd.setSize(W,H,false);
-    var grp=new THREE.Group(); sc.add(grp);
-    var stemMat=new THREE.MeshStandardMaterial({color:0x2F6B4F,roughness:.7});
-    var petalMat=new THREE.MeshStandardMaterial({color:new THREE.Color(col),roughness:.45,metalness:.05});
-    var leafMat=new THREE.MeshStandardMaterial({color:0x3C7A58,roughness:.8});
-    var flowers=[];
-    window.__setFlowers=function(c){ petalMat.color.set(c); };
-    window.__buildBouquet=function(n){
-      flowers.forEach(function(f){grp.remove(f);});
-      flowers=[];
-      var layers=Math.max(2,Math.round(Math.sqrt(n)/1.6)), made=0;
-      for(var ring=0;ring<layers+2 && made<n;ring++){
-        var count=ring===0?1:Math.round(ring*5.2);
-        var rad=ring*0.54;
-        for(var k=0;k<count && made<n;k++){
-          var a=(k/count)*Math.PI*2 + ring*0.4;
-          var f=new THREE.Group();
-          var head=new THREE.Mesh(new THREE.SphereGeometry(.175,18,18),petalMat);
-          head.scale.set(1,.85,1); f.add(head);
-          var stem=new THREE.Mesh(new THREE.CylinderGeometry(.018,.022,.9,7),stemMat);
-          stem.position.set(0,-.5,0); f.add(stem);
-          var leaf=new THREE.Mesh(new THREE.SphereGeometry(.11,10,10),leafMat);
-          leaf.scale.set(.45,.9,.2); leaf.position.set(.09,-.45,0); f.add(leaf);
-          f.position.set(Math.cos(a)*rad, Math.sin(rad*.8)*.08 + ring*.05, Math.sin(a)*rad*.62);
-          f.rotation.z=Math.cos(a)*rad*.35; f.rotation.x=Math.sin(a)*rad*.3;
-          grp.add(f); flowers.push(f); made++;
-        }
-      }
-    };
-    window.__buildBouquet(size);
-    grp.position.y=-0.25; grp.rotation.x=.32;
-    sc.add(new THREE.AmbientLight(0xffffff,.9));
-    var l1=new THREE.PointLight(0xFFE9D8,2.2,30); l1.position.set(3,3,5); sc.add(l1);
-    var l2=new THREE.PointLight(0xBFE3C9,1.0,30); l2.position.set(-3,-1,3); sc.add(l2);
-    var wrap=new THREE.Mesh(new THREE.ConeGeometry(.85,1.5,24,1,true),new THREE.MeshStandardMaterial({color:0xF3E7DA,roughness:.85,side:THREE.DoubleSide}));
-    wrap.position.y=-1.05; grp.add(wrap);
-    var drag=false,lx=0;
-    cv.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;});
-    window.addEventListener('pointerup',function(){drag=false;});
-    window.addEventListener('pointermove',function(e){if(drag){grp.rotation.y+=(e.clientX-lx)*.012;lx=e.clientX;}});
-    (function loop(){requestAnimationFrame(loop); if(!drag)grp.rotation.y+=.004; rd.render(sc,cam);})();
-    window.addEventListener('resize',function(){var w=cv.clientWidth,h=cv.clientHeight;rd.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();});
-  }catch(e){}
 })();
 </script>
 <script src="https://hakimhager35-svg.github.io/concept-sites/enquiry.js" defer></script>
