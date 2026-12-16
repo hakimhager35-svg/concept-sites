@@ -17,7 +17,7 @@
   window.__enquiryFormLoaded = true;
 
   /* ===== 1. THE ONE LINE =========================================== */
-  var ENDPOINT = 'https://REPLACE-ME.example.workers.dev/api/requests';
+  var ENDPOINT = 'https://edubridge-api.edubridge.workers.dev/api/requests';
   /* ================================================================= */
 
   var PREVIEW = /(\?|&)enquiry=preview\b/.test(location.search);
