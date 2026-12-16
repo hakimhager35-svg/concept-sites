@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بدير للستائر والأنتيكات — المنصورة | ستائر · أشجار صناعية · أنتيكات</title>
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--ivory:#FBF7F0;--paper:#fff;--ink:#2E2530;--plum:#4A2C4D;--plum2:#6B3E6F;--gold:#C9A227;--gold2:#E3C568;--line:#EBE0D2;--mut:#7E7280}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.9}
+h1,h2,h3,.cg{font-family:'Aref Ruqaa','Tajawal',serif}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
+header{position:sticky;top:0;z-index:40;background:rgba(251,247,240,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
+.logo{width:44px;height:44px;border-radius:50%;background:var(--plum);color:var(--gold2);display:grid;place-items:center;font-family:'Aref Ruqaa',serif;font-size:19px;font-weight:700;flex:0 0 auto}
+.bn{font-family:'Aref Ruqaa',serif;font-size:17px;font-weight:700;line-height:1.4}
+.bs{font-size:11.5px;color:var(--mut)}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--plum);color:#fff;padding:10px 18px;border-radius:8px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif}
+.btn.gold{background:var(--gold);color:#2C1F00}
+.btn.ghost{background:transparent;color:var(--plum);border:1.4px solid #D8C8D9}
+.wrap{max-width:1060px;margin:auto;padding:0 16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:26px 0 8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#F4ECF5;border:1px solid #E0D0E2;color:#4A2C4D;padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:700;margin-bottom:12px}
+h1{font-size:31px;line-height:1.6;font-weight:700}
+@media(max-width:860px){h1{font-size:23px}}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{color:#5A505C;font-size:14.5px;margin-top:8px;max-width:46ch}
+.cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:15px;font-size:12.5px;color:var(--mut)}
+.meta b{color:var(--ink);font-weight:700}
+.heroimg{border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative;background:#F2EAE0}
+.heroimg img{width:100%;height:400px;object-fit:cover}
+@media(max-width:860px){.heroimg img{height:240px}}
+.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(30,22,30,.92),transparent);color:#F6EEE2;font-size:11px;padding:22px 12px 9px}
+section{padding:38px 0}
+.sec-h{font-size:22px;font-weight:700;margin-bottom:5px}
+.sec-p{color:var(--mut);font-size:13.5px;margin-bottom:20px}
+/* visualizer */
+.viz{display:grid;grid-template-columns:1fr 330px;gap:16px}
+@media(max-width:860px){.viz{grid-template-columns:1fr}}
+.stage{position:relative;border-radius:14px;overflow:hidden;border:1px solid #E0D3C4;background:linear-gradient(180deg,#F6EEE2,#EADFCF);min-height:350px}
+#win{display:block;width:100%;height:350px;touch-action:pan-y}
+.stage .hint{position:absolute;top:10px;inset-inline-start:12px;font-size:11px;color:#6B5B6C;background:rgba(255,255,255,.8);padding:4px 9px;border-radius:99px;border:1px solid #E2D6C8}
+.panel{padding:16px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.plabel{font-size:11.5px;font-weight:700;color:var(--mut);margin:0 0 8px}
+.cols{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.sw{width:32px;height:32px;border-radius:6px;border:2px solid #E2D6C8;cursor:pointer}
+.sw.on{border-color:var(--plum);box-shadow:0 0 0 3px rgba(74,44,77,.12)}
+input[type=range]{width:100%;accent-color:var(--plum);height:26px}
+.panel .note{font-size:11.5px;color:var(--mut);border-top:1px dashed #E7DACB;padding-top:10px;margin-top:12px}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px}
+.svc h3{font-size:16px;margin-bottom:6px}
+.svc p{font-size:13px;color:#5A505C}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
+.gal figure{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#F2EAE0}
+.gal img{width:100%;height:150px;object-fit:cover}
+/* quote */
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;font-size:13.5px;color:#5A505C}
+.q b{display:block;font-size:12px;color:var(--plum);margin-bottom:6px}
+.q .st{color:var(--gold);font-size:12px}
+/* band */
+.band{background:linear-gradient(120deg,#3C2440,#4A2C4D 60%,#5C3A46);color:#fff;border-radius:14px;padding:26px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.band h2{font-size:21px}
+.band p{color:#E4D6E4;font-size:13px;margin-top:5px;max-width:52ch}
+/* info */
+.info{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px}
+.box h3{font-size:15px;margin-bottom:9px}
+.kv{display:flex;gap:10px;font-size:13px;color:#5A505C;padding:7px 0;border-bottom:1px dashed #EDE2D4}
+.kv:last-child{border:0}
+.kv b{color:var(--ink);min-width:72px;font-size:12.5px}
+footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8E8492;font-size:12px;text-align:center;line-height:2}
+.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:11px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+</style>
+<link rel="stylesheet" href="premium-motion.css">
+</head>
+<body>
+<div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
+<header>
+  <div class="hrow">
+    <div class="logo">ب</div>
+    <div>
+      <div class="bn">بدير للستائر والأنتيكات</div>
+      <div class="bs">ستائر · أشجار صناعية · أنتيكات · المنصورة</div>
+    </div>
+    <div class="sp"></div>
+    <a class="btn" href="https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%8A%D8%B1" target="_blank" rel="noopener">اسأل على واتساب</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="pill">★ 4.8 على جوجل · 56 مراجعة</div>
+      <h1>الستارة اللي بتكمّل <em>بيتك</em></h1>
+      <p class="lead">بدير للستائر والأنتيكات — فرع المنصورة. ستائر وتفصيل وتركيب وغسيل، ومعاها أشجار صناعية وأنتيكات. جرّب لون الستارة وشوفها على الشباك قبل ما تروح، وبعدين كلّمهم على واتساب.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1" target="_blank" rel="noopener">اسأل عن الستائر</a>
+        <a class="btn ghost" href="tel:+201069464197">اتصل: 01069464197</a>
+      </div>
+      <div class="meta">
+        <div>المنصورة · <b>توريل الجديدة، دوران جديلة</b></div>
+        <div>بتفتح <b>1:00 م</b></div>
+      </div>
+    </div>
+    <div class="heroimg">
+      <img id="heroPh" alt="بدير للستائر والأنتيكات — من جوّه المعرض">
+      <div class="cap">صورة من صفحتهم على جوجل ماب — من جوّه المعرض</div>
+    </div>
+  </div>
+</div>
+
+<section style="padding-top:24px">
+  <div class="wrap">
+    <h2 class="sec-h">جرّب الستارة على الشباك</h2>
+    <p class="sec-p">اختار لون الستارة، واسحب الشريط تفتحها وتقفلها. الشكل ده توضيحي بس — الألوان الحقيقية بتتشاف في المعرض.</p>
+    <div class="viz">
+      <div class="stage">
+        <canvas id="win"></canvas>
+        <div class="hint">اسحب لتدوير المشهد</div>
+      </div>
+      <div class="panel">
+        <p class="plabel">لون الستارة</p>
+        <div class="cols" id="cols">
+          <button class="sw on" data-c="#B9A48C" style="background:#B9A48C"></button>
+          <button class="sw" data-c="#8E6C8A" style="background:#8E6C8A"></button>
+          <button class="sw" data-c="#C98B8B" style="background:#C98B8B"></button>
+          <button class="sw" data-c="#6E7F8D" style="background:#6E7F8D"></button>
+          <button class="sw" data-c="#4A2C4D" style="background:#4A2C4D"></button>
+          <button class="sw" data-c="#E3C568" style="background:#E3C568"></button>
+        </div>
+        <p class="plabel">فتح وقفل الستارة</p>
+        <input id="open" type="range" min="0" max="100" value="18">
+        <a class="btn" id="ask" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center;margin-top:14px">اسأل عن اللون ده على واتساب</a>
+        <p class="note">الأسعار والمقاسات مش منشورة على صفحتهم، فمش هنخترعها — اسألهم على واتساب.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <h2 class="sec-h">اللي بيعملوه</h2>
+    <p class="sec-p">من إعلانهم ومراجعاتهم وصور شغلهم على جوجل ماب.</p>
+    <div class="grid3">
+      <div class="svc"><h3>ستائر وتفصيل</h3><p>ستائر للمعيشة وغرف النوم والمجالس — تفصيل على المقاس، والصور كلها من شغلهم.</p></div>
+      <div class="svc"><h3>تركيب وغسيل</h3><p>المراجعات بتتكلم عن «فك وتركيب وغسيل» — يعني بياخدوا الستارة ويرجّعوها.</p></div>
+      <div class="svc"><h3>أشجار صناعية وأنتيكات</h3><p>نباتات صناعية وانتيكات وأطقم ضيافة معروضة في المعرض — زي ما هو واضح في الصور.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <h2 class="sec-h">من جوّه المعرض</h2>
+    <p class="sec-p">كل الصور دي من صفحتهم على جوجل ماب.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <h2 class="sec-h">كلام الناس عنهم</h2>
+    <p class="sec-p">مقتطف من مراجعات جوجل — زي ما كتبوه.</p>
+    <div class="q">
+      <b>ابراهيم صبرى</b><span class="st">★★★★★</span>
+      <p>«حد كويس بتاع ستائر فى المنصورة و محترم جداً … بتاع ستائر ملتزم وأمين وفك وتركيب وغسيل وحاجه محترمه جداً … و بتاع الشجار صناعيه وانتيكات كويس جدا فى المنصورة دوران جديله»</p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>عايز تشوف الستائر؟</h2>
+        <p>ابعتلهم على واتساب: مقاس الشباك واللون اللي في دماغك، وهما يقولولك المتاح والميعاد والسعر.</p>
+      </div>
+      <a class="btn gold" href="https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D9%8A%D8%B1" target="_blank" rel="noopener">افتح واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="info">
+      <div class="box">
+        <h3>العنوان والمواعيد</h3>
+        <div class="kv"><b>العنوان</b><span>توريل الجديدة، دوران جديلة، ثان المنصورة — الدقهلية 7661344</span></div>
+        <div class="kv"><b>التليفون</b><span>01069464197</span></div>
+        <div class="kv"><b>المواعيد</b><span>بتفتح 1:00 م — حسب إعلانهم على جوجل، والأفضل تتأكد قبل ما تروح.</span></div>
+        <div class="kv"><b>التقييم</b><span>4.8 من 56 مراجعة على جوجل</span></div>
+      </div>
+      <div class="box">
+        <h3>ليه صفحة زي دي؟</h3>
+        <p style="font-size:13px;color:#5A505C">الناس بتدوّر على «ستائر في المنصورة» وبتشوف الصور قبل ما تروح. صفحة فيها شغلهم وألوان وزر واتساب بتوفر عليك مكالمات وبتخلي الزبون يوصلك وهو عارف هو عايز إيه.</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+          <a class="btn ghost" href="https://maps.google.com/?q=%D8%A8%D8%AF%D9%8A%D8%B1+%D9%84%D9%84%D8%B3%D8%AA%D8%A7%D8%A6%D8%B1+%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D9%8A%D9%83%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener">الموقع على الخريطة</a>
+          <a class="btn ghost" href="tel:+201069464197">اتصال</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    بدير للستائر والأنتيكات — فرع المنصورة<br>
+    نموذج تصميم مقترح من إعداد هاجر عبد الحكيم — الصفحة دي مش الموقع الرسمي للنشاط، وكل الصور والمعلومات من إعلانهم المعلن على جوجل ماب ومراجعاتهم.
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/201069464197?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85" target="_blank" rel="noopener">واتساب</a>
+
+<script src="badeer-photos.js"></script>
+<script src="badeer-photos2.js"></script>
+<script src="badeer-photos3.js"></script>
+<script src="badeer-photos4.js"></script>
+<script src="three.min.js"></script>
+<script>
+(function(){
+  var P=Object.assign({},window.BD_P,window.BD_P1,window.BD_P2,window.BD_P3,window.BD_P4);
+  function u(v){return !v?'':(v.indexOf('data:')===0?v:'data:image/jpeg;base64,'+v);}
+  var keys=Object.keys(P);
+  document.getElementById('heroPh').src=u(P.p0);
+  var gal=document.getElementById('gal');
+  keys.slice(1,9).forEach(function(k){
+    var f=document.createElement('figure');
+    f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من معرض بدير للستائر على جوجل ماب">';
+    gal.appendChild(f);
+  });
+
+  // ---- 3D window with curtains
+  var cv=document.getElementById('win');
+  var renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  var scene=new THREE.Scene();
+  var cam=new THREE.PerspectiveCamera(40,1,0.1,100);
+  cam.position.set(0,0.4,6.4); cam.lookAt(0,0.3,0);
+  scene.add(new THREE.HemisphereLight(0xfff6e8,0x6b5b5c,1.25));
+  var dl=new THREE.DirectionalLight(0xfff1d8,1.35); dl.position.set(2.5,5,5); scene.add(dl);
+  var dl2=new THREE.DirectionalLight(0xC9A227,0.5); dl2.position.set(-4,2,-2); scene.add(dl2);
+
+  var grp=new THREE.Group(); scene.add(grp);
+  // wall
+  var wall=new THREE.Mesh(new THREE.PlaneGeometry(9,6),new THREE.MeshStandardMaterial({color:0xEFE4D3,roughness:1}));
+  wall.position.z=-0.6; grp.add(wall);
+  // window (sky behind)
+  var sky=new THREE.Mesh(new THREE.PlaneGeometry(3.1,2.5),new THREE.MeshStandardMaterial({color:0xBFDCE8,roughness:1,emissive:0x9EC9DB,emissiveIntensity:0.35}));
+  sky.position.set(0,0.35,-0.55); grp.add(sky);
+  var barM=new THREE.MeshStandardMaterial({color:0xF7F1E7,roughness:0.7});
+  // window frame
+  var top=new THREE.Mesh(new THREE.BoxGeometry(3.4,0.16,0.16),barM); top.position.set(0,1.66,-0.45); grp.add(top);
+  var bot=new THREE.Mesh(new THREE.BoxGeometry(3.4,0.16,0.16),barM); bot.position.set(0,-0.96,-0.45); grp.add(bot);
+  var lef=new THREE.Mesh(new THREE.BoxGeometry(0.16,2.7,0.16),barM); lef.position.set(-1.62,0.35,-0.45); grp.add(lef);
+  var rig=new THREE.Mesh(new THREE.BoxGeometry(0.16,2.7,0.16),barM); rig.position.set(1.62,0.35,-0.45); grp.add(rig);
+  var mid=new THREE.Mesh(new THREE.BoxGeometry(0.09,2.5,0.09),barM); mid.position.set(0,0.35,-0.45); grp.add(mid);
+  // pelmet / valance
+  var valance=new THREE.Mesh(new THREE.BoxGeometry(3.8,0.42,0.34),new THREE.MeshStandardMaterial({color:0xE6D6BE,roughness:0.85}));
+  valance.position.set(0,1.95,-0.28); grp.add(valance);
+  // curtains
+  var cloth=new THREE.MeshStandardMaterial({color:0xB9A48C,roughness:0.92,side:THREE.DoubleSide});
+  function curtain(sign){
+    var w=1.9,h=3.0,segX=34,segY=6;
+    var g=new THREE.PlaneGeometry(w,h,segX,segY);
+    var pos=g.attributes.position;
+    for(var i=0;i<pos.count;i++){
+      var x=pos.getX(i), y=pos.getY(i);
+      var wave=Math.sin((x/w)*Math.PI*7)*0.11;
+      pos.setZ(i,wave);
+      // slight taper at top
+      pos.setX(i,x*(1-0.06*((y+h/2)/h)));
+    }
+    g.computeVertexNormals();
+    var m=new THREE.Mesh(g,cloth);
+    m.position.set(sign*1.05,0.35,-0.28);
+    grp.add(m); return m;
+  }
+  var cL=curtain(-1), cR=curtain(1);
+  // tie-back hint
+  var rod=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,3.9,12),new THREE.MeshStandardMaterial({color:0xC9A227,metalness:0.9,roughness:0.25}));
+  rod.rotation.z=Math.PI/2; rod.position.set(0,2.0,-0.2); grp.add(rod);
+  // floor
+  var floor=new THREE.Mesh(new THREE.PlaneGeometry(9,3),new THREE.MeshStandardMaterial({color:0xE2D3BE,roughness:1}));
+  floor.rotation.x=-Math.PI/2; floor.position.set(0,-1.6,-0.1); grp.add(floor);
+
+  var st={rot:0,drag:false,lastX:0,open:0.18};
+  cv.addEventListener('pointerdown',function(e){st.drag=true;st.lastX=e.clientX});
+  window.addEventListener('pointermove',function(e){
+    if(!st.drag)return;
+    st.rot+= (e.clientX-st.lastX)*0.004; st.lastX=e.clientX;
+    st.rot=Math.max(-0.6,Math.min(0.6,st.rot));
+  });
+  window.addEventListener('pointerup',function(){st.drag=false});
+  cv.addEventListener('touchstart',function(e){st.drag=true;st.lastX=e.touches[0].clientX},{passive:true});
+  cv.addEventListener('touchmove',function(e){
+    if(!st.drag)return;
+    st.rot+=(e.touches[0].clientX-st.lastX)*0.004; st.lastX=e.touches[0].clientX;
+    st.rot=Math.max(-0.6,Math.min(0.6,st.rot));
+  },{passive:true});
+  cv.addEventListener('touchend',function(){st.drag=false});
+
+  var askEl=document.getElementById('ask'), curColor='بيج فاتح', colorName={'#B9A48C':'بيج فاتح','#8E6C8A':'موف هادي','#C98B8B':'وردي','#6E7F8D':'أزرق رمادي','#4A2C4D':'بنفسجي غامق','#E3C568':'ذهبي'};
+  function setAsk(){
+    askEl.href='https://wa.me/201069464197?text='+encodeURIComponent('السلام عليكم، عايز أعرف الستائر المتاحة عندكم في لون '+curColor+' والمقاسات والسعر.');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(b){
+    b.onclick=function(){
+      cloth.color.set(b.dataset.c); curColor=colorName[b.dataset.c]||'اللون ده';
+      Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(x){x.classList.toggle('on',x===b)});
+      setAsk();
+    };
+  });
+  document.getElementById('open').addEventListener('input',function(e){ st.open=(+e.target.value)/100; });
+  setAsk();
+
+  function size(){var w=cv.clientWidth||360,h=cv.clientHeight||350;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+  window.addEventListener('resize',size); size();
+
+  function loop(){
+    grp.rotation.y=st.rot*0.6;
+    var o=st.open; // 0 closed, 1 fully open
+    cL.position.x=-1.05-o*1.55; cR.position.x=1.05+o*1.55;
+    cL.scale.x=1-o*0.72; cR.scale.x=1-o*0.72;
+    renderer.render(scene,cam);
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+<script src="premium-motion.js" defer></script>
+</body>
+</html>
