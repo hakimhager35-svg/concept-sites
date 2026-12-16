@@ -6,84 +6,92 @@
 <title>ديزني لاند — حضانة أطفال بالمنصورة | Disney Land International Nursery</title>
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
-:root{--cream:#FFF7EC;--paper:#fff;--ink:#2C2A3A;--pink:#FF8FB1;--pinkd:#E8608C;--sky:#4EC5E8;--skyd:#1E9BC4;--sun:#FFC93C;--mint:#7FD8C0;--line:#F0E2D2;--mut:#7C7A8C}
+:root{--cream:#FFFBF3;--paper:#fff;--ink:#2C2A3A;--pink:#FF7FA8;--pinkd:#E85C88;--sky:#3FC0E0;--skyd:#1E9BC4;--sun:#FFC93C;--mint:#6FD9BE;--line:#F2E4D2;--mut:#7C7A8C}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.85}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.9;background-image:radial-gradient(#FFE6C7 1.2px,transparent 1.2px);background-size:22px 22px}
 h1,h2,h3,.cg{font-family:'Marhey','Tajawal',sans-serif}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
-header{position:sticky;top:0;z-index:40;background:rgba(255,247,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:10px 16px}
-.logo{width:44px;height:44px;border-radius:50%;background:linear-gradient(140deg,var(--pink),var(--sun));color:#fff;display:grid;place-items:center;font-family:'Marhey',sans-serif;font-size:16px;font-weight:700;flex:0 0 auto;box-shadow:0 6px 16px rgba(232,96,140,.3)}
-.bn{font-family:'Marhey',sans-serif;font-size:15.5px;font-weight:700;line-height:1.35}
+header{position:sticky;top:0;z-index:40;background:rgba(255,251,243,.96);backdrop-filter:blur(10px);border-bottom:2px dashed #FBD9E4}
+.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
+.logo{width:46px;height:46px;border-radius:50%;background:linear-gradient(140deg,var(--pink),var(--sun));color:#fff;display:grid;place-items:center;font-family:'Marhey',sans-serif;font-size:16px;font-weight:700;flex:0 0 auto;box-shadow:0 6px 16px rgba(232,92,136,.3)}
+.bn{font-family:'Marhey',sans-serif;font-size:16px;font-weight:700;line-height:1.35}
 .bs{font-size:11.5px;color:var(--mut)}
 .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--pinkd);color:#fff;padding:10px 18px;border-radius:99px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif;box-shadow:0 6px 16px rgba(232,96,140,.24)}
-.btn.sky{background:var(--skyd);box-shadow:0 6px 16px rgba(30,155,196,.24)}
-.btn.sun{background:var(--sun);color:#4A3400;box-shadow:0 6px 16px rgba(255,201,60,.3)}
-.btn.ghost{background:#fff;color:var(--pinkd);border:1.5px solid #F7C6D6;box-shadow:none}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--pinkd);color:#fff;padding:13px 22px;border-radius:99px;font-weight:700;font-size:14px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif;box-shadow:0 8px 18px rgba(232,92,136,.26);transition:transform .16s ease}
+.btn:active{transform:scale(.97)}
+.btn.sky{background:var(--skyd);box-shadow:0 8px 18px rgba(30,155,196,.26)}
+.btn.sun{background:var(--sun);color:#4A3400;box-shadow:0 8px 18px rgba(255,201,60,.32)}
+.btn.ghost{background:#fff;color:var(--pinkd);border:2px solid #FBC9DA;box-shadow:none}
 .wrap{max-width:1060px;margin:auto;padding:0 16px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:24px 0 6px}
-@media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px}}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#FFF0F5;color:#B03A62;border:1px solid #FBD3E0;padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:700;margin-bottom:12px}
-h1{font-size:32px;line-height:1.5;font-weight:700}
-@media(max-width:860px){h1{font-size:24px}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;padding:26px 0 8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:16px}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#FFF0F5;color:#B03A62;border:2px solid #FBD3E0;padding:6px 14px;border-radius:99px;font-size:12px;font-weight:700;margin-bottom:14px}
+h1{font-size:34px;line-height:1.5;font-weight:700}
+@media(max-width:860px){h1{font-size:26px}}
 h1 span{color:var(--skyd)}
-.lead{color:#565465;font-size:14.5px;margin-top:10px;max-width:46ch}
-.cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
-.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:15px;font-size:12.5px;color:var(--mut)}
+.lead{color:#565465;font-size:15px;margin-top:12px;max-width:46ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--mut)}
 .meta b{color:var(--ink);font-family:'Marhey',sans-serif}
-.heroimg{border-radius:26px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff;box-shadow:0 16px 36px rgba(44,42,58,.1)}
+.heroimg{border-radius:28px;overflow:hidden;border:2px solid #FBE3D0;position:relative;background:#fff;box-shadow:0 18px 40px rgba(44,42,58,.12)}
 .heroimg img{width:100%;height:380px;object-fit:cover}
-@media(max-width:860px){.heroimg img{height:230px}}
+@media(max-width:860px){.heroimg img{height:240px}}
 .cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(30,25,40,.86),transparent);color:#FFF3EA;font-size:11px;padding:22px 12px 9px}
-section{padding:38px 0}
-.sec-h{font-size:22px;font-weight:700;margin-bottom:5px}
-.sec-p{color:var(--mut);font-size:13.5px;margin-bottom:20px}
-/* day scrubber */
-.day{border-radius:26px;overflow:hidden;border:1px solid #CFEAF3;position:relative;background:linear-gradient(180deg,#BFE9F8,#E7F6FC)}
-#sky{display:block;width:100%;height:290px;touch-action:pan-y}
-.day .now{position:absolute;top:12px;inset-inline-start:14px;background:rgba(255,255,255,.9);border:1px solid #CFEAF3;border-radius:14px;padding:7px 13px;font-weight:700;font-size:13px;color:#166B87;box-shadow:0 4px 12px rgba(22,107,135,.12)}
-.day .now small{display:block;font-size:11px;color:#5E8B9C;font-weight:500}
-.scrub{padding:14px 16px 16px;background:#fff;border-top:1px solid #E7F0F4}
-.scrub input{width:100%;accent-color:var(--skyd);height:26px}
-.scrub .marks{display:flex;justify-content:space-between;font-size:10.5px;color:#8A97A2;margin-top:-2px}
-/* enroll */
+section{padding:42px 0}
+.sec-h{font-size:24px;font-weight:700;margin-bottom:6px}
+.sec-p{color:var(--mut);font-size:14px;margin-bottom:20px}
+.day{border-radius:28px;overflow:hidden;border:2px solid #CFEAF3;background:#fff;box-shadow:0 16px 34px rgba(30,155,196,.1)}
+.dayphoto{position:relative;background:#EAF7FC}
+.dayphoto img{width:100%;height:330px;object-fit:cover;display:block;transition:opacity .28s ease}
+@media(max-width:860px){.dayphoto img{height:250px}}
+.dayphoto .now{position:absolute;top:14px;inset-inline-start:14px;background:rgba(255,255,255,.94);border:2px solid #CFEAF3;border-radius:16px;padding:8px 14px;font-weight:700;font-size:14px;color:#166B87;box-shadow:0 6px 16px rgba(22,107,135,.14)}
+.dayphoto .now small{display:block;font-size:11.5px;color:#5E8B9C;font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 14px 16px;background:#fff;border-top:2px dashed #E7F0F4;-webkit-overflow-scrolling:touch}
+.chip{flex:0 0 auto;background:#F4FBFD;border:2px solid #D7EEF5;color:#166B87;border-radius:99px;padding:11px 16px;font-family:'Tajawal',sans-serif;font-size:13.5px;font-weight:700;cursor:pointer;transition:.16s}
+.chip.on{background:var(--skyd);border-color:var(--skyd);color:#fff;box-shadow:0 6px 14px rgba(30,155,196,.28)}
+.chip:active{transform:scale(.96)}
 .enroll{display:grid;grid-template-columns:1fr 380px;gap:16px}
 @media(max-width:860px){.enroll{grid-template-columns:1fr}}
-.card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:18px}
-.field{margin-bottom:11px}
-.field label{display:block;font-size:12.5px;font-weight:700;color:#4B4959;margin-bottom:5px}
-.field input,.field select,.field textarea{width:100%;border:1.5px solid #EDDFD0;border-radius:12px;padding:10px 12px;font-family:'Tajawal',sans-serif;font-size:14px;background:#FFFCF7;color:var(--ink)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #FFD9E5;border-color:var(--pink)}
+.card{background:#fff;border:2px solid var(--line);border-radius:24px;padding:20px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:700;color:#4B4959;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:2px solid #F3E3D2;border-radius:14px;padding:12px 14px;font-family:'Tajawal',sans-serif;font-size:15px;background:#FFFDF9;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid #FFE1EB;border-color:var(--pink)}
 .hintline{font-size:11.5px;color:var(--mut);margin-top:9px}
-.prev{background:#FFF6F9;border:1.5px dashed #F7C6D6;border-radius:18px;padding:15px;position:sticky;top:80px}
-.prev h3{font-size:15px;margin-bottom:8px;color:#B03A62}
-.prev .row{font-size:13px;color:#4B4959;padding:4px 0;border-bottom:1px dashed #F3DCE4;display:flex;gap:8px}
+.prev{background:#FFF6F9;border:2px dashed #FBC9DA;border-radius:22px;padding:16px;position:sticky;top:84px}
+.prev h3{font-size:16px;margin-bottom:9px;color:#B03A62}
+.prev .row{font-size:13px;color:#4B4959;padding:5px 0;border-bottom:1px dashed #F3DCE4;display:flex;gap:8px}
 .prev .row:last-of-type{border:0}
 .prev .row b{color:#8A8AA0;font-weight:500;min-width:64px;font-size:12px}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 @media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
-.gal figure{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#fff}
-.gal img{width:100%;height:150px;object-fit:cover}
-/* quotes */
+.gal figure{border-radius:20px;overflow:hidden;border:2px solid var(--line);background:#fff;cursor:pointer;position:relative}
+.gal img{width:100%;height:150px;object-fit:cover;transition:transform .3s ease}
+.gal figure:active img{transform:scale(1.04)}
+.lb{position:fixed;inset:0;z-index:9998;background:rgba(24,18,30,.92);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:88vh;border-radius:16px;object-fit:contain}
+.lb .x{position:absolute;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#2C2A3A;font-size:20px;font-weight:700;cursor:pointer}
 .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(max-width:860px){.quotes{grid-template-columns:1fr}}
-.q{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px;font-size:13.5px;color:#4B4959}
-.q b{display:block;font-size:12px;color:#B03A62;margin-bottom:6px;font-family:'Marhey',sans-serif}
-.q .st{color:#F0A93B;font-size:12px}
-/* info */
+.q{background:#fff;border:2px solid var(--line);border-radius:22px;padding:18px;font-size:13.5px;color:#4B4959}
+.q b{display:block;font-size:12.5px;color:#B03A62;margin-bottom:6px;font-family:'Marhey',sans-serif}
+.q .st{color:#F0A93B;font-size:12px;letter-spacing:1px}
 .info{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:860px){.info{grid-template-columns:1fr}}
-.box{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:17px}
-.box h3{font-size:15px;margin-bottom:9px}
-.kv{display:flex;gap:10px;font-size:13px;color:#4B4959;padding:7px 0;border-bottom:1px dashed #F1E4D6}
+.box{background:#fff;border:2px solid var(--line);border-radius:22px;padding:18px}
+.box h3{font-size:16px;margin-bottom:9px}
+.kv{display:flex;gap:10px;font-size:13px;color:#4B4959;padding:8px 0;border-bottom:1px dashed #F1E4D6}
 .kv:last-child{border:0}
 .kv b{color:var(--ink);min-width:70px;font-family:'Marhey',sans-serif;font-size:12.5px}
-footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8A8AA0;font-size:12px;text-align:center;line-height:2}
-.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:11px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+footer{border-top:2px dashed #FBD9E4;padding:24px 0 42px;color:#8A8AA0;font-size:12px;text-align:center;line-height:2}
+.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:12px 18px;border-radius:99px;box-shadow:0 10px 26px rgba(0,0,0,.2);font-size:14px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+
+.chips{flex-wrap:wrap}.chip{min-height:44px}
+body .ux-reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.dayphoto img,.btn,.chip{transition:none}}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
 </head>
@@ -125,14 +133,19 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8A8AA0;font-s
 
 <section style="padding-top:24px">
   <div class="wrap">
-    <h2 class="sec-h">يوم الطفل عندهم — حرّك الساعة</h2>
-    <p class="sec-p">اسحب الشريط تحت وشوف اليوم بيمشي إزاي من الصبح لحد آخر اليوم. الترتيب تقديري للعرض — المواعيد النهائية اسألهم عليها على واتساب.</p>
+    <h2 class="sec-h">يوم الطفل عندهم — دوس على الوقت</h2>
+    <p class="sec-p">دوس على أي وقت وشوف اليوم بيمشي إزاي من الصبح لحد آخر اليوم. الترتيب تقديري للعرض — المواعيد النهائية اسألهم عليها على واتساب.</p>
     <div class="day">
-      <canvas id="sky"></canvas>
-      <div class="now" id="nowBox">7:30 ص <small>استقبال الأطفال</small></div>
-      <div class="scrub">
-        <input id="scrub" type="range" min="0" max="4" step="1" value="0">
-        <div class="marks"><span>7:30 ص</span><span>9:00</span><span>11:00</span><span>1:00 م</span><span>3:00 م</span></div>
+      <div class="dayphoto">
+        <img id="dayImg" alt="من يوم حضانة ديزني لاند">
+        <div class="now" id="nowBox" aria-live="polite">7:30 ص <small>استقبال الأطفال</small></div>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip on" data-i="0">7:30 ص</button>
+        <button class="chip" data-i="1">9:00 ص</button>
+        <button class="chip" data-i="2">11:00 ص</button>
+        <button class="chip" data-i="3">1:00 م</button>
+        <button class="chip" data-i="4">3:00 م</button>
       </div>
     </div>
   </div>
@@ -209,6 +222,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8A8AA0;font-s
   </div>
 </section>
 
+<div class="lb" id="lb"><button class="x" id="lbX" type="button" aria-label="اقفل الصورة">✕</button><img id="lbImg" alt="صورة من الحضانة"></div>
 <footer>
   <div class="wrap">
     ديزني لاند — حضانة أطفال · مدينة مبارك، المنصورة<br>
@@ -220,7 +234,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8A8AA0;font-s
 
 <script src="disney-photos.js"></script>
 <script src="disney-photos2.js"></script>
-<script src="three.min.js"></script>
 <script>
 (function(){
   var P=Object.assign({},window.DN_P,window.DN_P1,window.DN_P2,window.DN_P3);
@@ -234,104 +247,36 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8A8AA0;font-s
     gal.appendChild(f);
   });
 
-  // ---- 3D sky through the day
-  var cv=document.getElementById('sky');
-  var renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-  var scene=new THREE.Scene();
-  var cam=new THREE.PerspectiveCamera(45,1,0.1,100); cam.position.set(0,0,8);
-  scene.add(new THREE.HemisphereLight(0xffffff,0xcfe9f5,1.4));
-  var dl=new THREE.DirectionalLight(0xfff3d0,1.2); dl.position.set(3,6,5); scene.add(dl);
-
-  // sun
-  var sun=new THREE.Mesh(new THREE.SphereGeometry(0.62,26,20),new THREE.MeshStandardMaterial({color:0xFFC93C,emissive:0xFFB300,emissiveIntensity:0.9,roughness:0.4}));
-  scene.add(sun);
-  var halo=new THREE.Mesh(new THREE.SphereGeometry(1.0,26,20),new THREE.MeshBasicMaterial({color:0xFFE9A8,transparent:true,opacity:0.28}));
-  scene.add(halo);
-  // clouds
-  function cloud(x,y,s){
-    var g=new THREE.Group();
-    var m=new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,metalness:0});
-    [[0,0,0.55],[-0.6,0.1,0.4],[0.6,0.05,0.45]].forEach(function(p){
-      var b=new THREE.Mesh(new THREE.SphereGeometry(p[2],16,12),m);
-      b.position.set(p[0],p[1],0); g.add(b);
-    });
-    g.position.set(x,y,-2.2); g.scale.setScalar(s); scene.add(g); return g;
-  }
-  var clouds=[cloud(-3.4,1.9,1.1),cloud(3.2,2.3,0.85),cloud(0.6,2.7,0.7)];
-  // ground + school
-  var ground=new THREE.Mesh(new THREE.BoxGeometry(20,0.5,4),new THREE.MeshStandardMaterial({color:0x8FD9C3,roughness:1}));
-  ground.position.set(0,-2.35,-1); scene.add(ground);
-  var wallM=new THREE.MeshStandardMaterial({color:0xFFE3EC,roughness:0.9});
-  var school=new THREE.Mesh(new THREE.BoxGeometry(3.6,1.7,1.4),wallM); school.position.set(-2.6,-1.35,0); scene.add(school);
-  var roof=new THREE.Mesh(new THREE.ConeGeometry(2.5,0.9,4),new THREE.MeshStandardMaterial({color:0x4EC5E8,roughness:0.7}));
-  roof.rotation.y=Math.PI/4; roof.position.set(-2.6,-0.2,0); roof.scale.set(1,1,0.55); scene.add(roof);
-  var doorM=new THREE.MeshStandardMaterial({color:0xE8608C,roughness:0.6});
-  var door=new THREE.Mesh(new THREE.BoxGeometry(0.55,0.95,0.1),doorM); door.position.set(-2.6,-1.72,0.72); scene.add(door);
-  // slide + swing (play area)
-  var slideM=new THREE.MeshStandardMaterial({color:0xFFC93C,roughness:0.6});
-  var slide=new THREE.Mesh(new THREE.BoxGeometry(0.22,1.5,0.5),slideM); slide.position.set(0.9,-1.6,0); slide.rotation.z=0.42; scene.add(slide);
-  var slideTop=new THREE.Mesh(new THREE.BoxGeometry(0.7,0.14,0.6),new THREE.MeshStandardMaterial({color:0xFF8FB1,roughness:0.6}));
-  slideTop.position.set(0.45,-0.95,0); scene.add(slideTop);
-  var poleM=new THREE.MeshStandardMaterial({color:0x9AA7B4,metalness:0.7,roughness:0.4});
-  var pole=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,2.1,12),poleM); pole.position.set(2.5,-1.5,0); scene.add(pole);
-  var bar=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,1.5,12),poleM); bar.rotation.z=Math.PI/2; bar.position.set(1.9,-0.5,0); scene.add(bar);
-  var swingSeats=[];
-  for(var i=0;i<2;i++){
-    var ropeM=new THREE.MeshStandardMaterial({color:0xD9CDBD,roughness:1});
-    var r1=new THREE.Mesh(new THREE.CylinderGeometry(0.02,0.02,1.0,8),ropeM); r1.position.set(1.5+i*0.7,-1.0,0); scene.add(r1);
-    var seat=new THREE.Mesh(new THREE.BoxGeometry(0.42,0.07,0.26),new THREE.MeshStandardMaterial({color:0x4EC5E8,roughness:0.6}));
-    seat.position.set(1.5+i*0.7,-1.5,0); scene.add(seat); swingSeats.push(seat);
-  }
-  // kids (simple figures)
-  var kids=[];
-  [[0.1,-1.9,0xE8608C],[-1.1,-1.95,0x4EC5E8],[1.7,-1.85,0x7FD8C0]].forEach(function(p){
-    var g=new THREE.Group();
-    var body=new THREE.Mesh(new THREE.CapsuleGeometry(0.16,0.3,6,10),new THREE.MeshStandardMaterial({color:p[2],roughness:0.7}));
-    body.position.y=0.0; g.add(body);
-    var head=new THREE.Mesh(new THREE.SphereGeometry(0.17,16,12),new THREE.MeshStandardMaterial({color:0xFFD9B8,roughness:0.8}));
-    head.position.y=0.38; g.add(head);
-    g.position.set(p[0],p[1],0.3); scene.add(g); kids.push(g);
-  });
-
-  var STEPS=[
-    {t:'7:30 ص',n:'استقبال الأطفال',c:[0.72,0.88,0.98],s:[2.0,2.1],k:0.28},
-    {t:'9:00 ص',n:'أنشطة وفصول',c:[0.58,0.83,0.96],s:[2.3,2.4],k:0.6},
-    {t:'11:00 ص',n:'لعب في الحوش',c:[0.45,0.78,0.94],s:[2.6,2.5],k:1},
-    {t:'1:00 م',n:'أكل ووقت راحة',c:[0.95,0.85,0.65],s:[2.1,2.3],k:0.55},
-    {t:'3:00 م',n:'آخر اليوم واستلام',c:[0.99,0.78,0.72],s:[1.6,1.5],k:0.3}
+  // ---- day timeline (tap)
+  var steps=[
+    {t:'7:30 ص',n:'استقبال الأطفال'},
+    {t:'9:00 ص',n:'أنشطة وفصول'},
+    {t:'11:00 ص',n:'لعب في الحوش'},
+    {t:'1:00 م',n:'أكل ووقت راحة'},
+    {t:'3:00 م',n:'آخر اليوم واستلام'}
   ];
-  var cur={i:0, mix:0};
-  var skyMat=new THREE.MeshBasicMaterial({color:0xBFE9F8,transparent:true,opacity:0.0});
-  var skyPlane=new THREE.Mesh(new THREE.PlaneGeometry(40,20),skyMat); skyPlane.position.z=-6; scene.add(skyPlane);
-  var bgCol=new THREE.Color(0xBFE9F8), tgt=new THREE.Color(0xBFE9F8);
-
-  function applyStep(i,animate){
-    var s=STEPS[i];
-    document.getElementById('nowBox').innerHTML=s.t+' <small>'+s.n+'</small>';
-    tgt.setRGB(s.c[0],s.c[1],s.c[2]);
-    cur.sunX=s.s[0]; cur.sunY=s.s[1]; cur.k=s.k;
+  var dayImgs=keys.slice(1,6).map(function(k){return u(P[k]);});
+  var dayImg=document.getElementById('dayImg'), nowBox=document.getElementById('nowBox');
+  function applyStep(i){
+    var st=steps[i]||steps[0];
+    nowBox.innerHTML=st.t+' <small>'+st.n+'</small>';
+    if(dayImgs[i]){ dayImg.style.opacity='0'; setTimeout(function(){ dayImg.src=dayImgs[i]; dayImg.style.opacity='1'; },140); }
+    Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'),function(c){ c.classList.toggle('on', +c.dataset.i===i); c.setAttribute('aria-pressed', String(+c.dataset.i===i)); });
   }
-  var sunX=2.6, sunY=2.2;
-  document.getElementById('scrub').addEventListener('input',function(e){ applyStep(+e.target.value); });
+  Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'),function(c){
+    c.addEventListener('click',function(){ applyStep(+c.dataset.i); });
+  });
+  applyStep(0);
 
-  function size(){var w=cv.clientWidth||360,h=cv.clientHeight||290;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
-  window.addEventListener('resize',size); size();
-
-  var t0=performance.now();
-  function loop(now){
-    var t=(now-t0)/1000;
-    bgCol.lerp(tgt,0.06); renderer.setClearColor(bgCol,1);
-    sunX+=((cur.sunX||2.6)-sunX)*0.05; sunY+=((cur.sunY||2.2)-sunY)*0.05;
-    sun.position.set(sunX,sunY,-1.5); halo.position.copy(sun.position);
-    halo.scale.setScalar(1+Math.sin(t*2)*0.05);
-    clouds.forEach(function(c,i){ c.position.x+=0.0025*(i%2?1:-1); if(c.position.x>4.6)c.position.x=-4.6; if(c.position.x<-4.6)c.position.x=4.6; });
-    swingSeats.forEach(function(s,i){ s.position.z=Math.sin(t*1.6+i)*0.22; });
-    kids.forEach(function(k,i){ k.position.y=(-1.9)+Math.abs(Math.sin(t*2.2+i*1.4))*0.1; });
-    renderer.render(scene,cam);
-    requestAnimationFrame(loop);
-  }
-  applyStep(0); requestAnimationFrame(loop);
+  // ---- gallery lightbox (tap)
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+  function closeLb(){ lb.classList.remove('on'); }
+  Array.prototype.forEach.call(document.querySelectorAll('#gal figure img'),function(im){
+    im.addEventListener('click',function(){ lbImg.src=im.src; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click',closeLb);
+  document.getElementById('lbX').addEventListener('click',function(e){ e.stopPropagation(); closeLb(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeLb(); });
 
   // ---- enrollment form -> whatsapp
   var els={n:'fName',a:'fAge',p:'fPhone',w:'fWhen',note:'fNote'};
