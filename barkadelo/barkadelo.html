@@ -47,11 +47,8 @@ section{padding:44px 0}
 .sec-p{color:var(--mut);font-size:13.5px;margin-bottom:20px}
 /* aquarium */
 .aq{border-radius:10px;overflow:hidden;border:1px solid #D8CFBF;background:#0E1A18;position:relative;box-shadow:0 18px 40px -28px rgba(30,64,56,.5)}
-.aq video{display:block;width:100%;height:340px;object-fit:cover}
-@media(max-width:860px){.aq video{height:230px}}
 .aq .badge{position:absolute;top:12px;inset-inline-start:12px;background:rgba(250,246,240,.92);border:1px solid rgba(0,0,0,.06);color:#2A241D;font-size:11.5px;padding:5px 11px;border-radius:4px;font-weight:700;letter-spacing:.2px}
-.vplay{position:absolute;inset-inline-start:12px;bottom:12px;z-index:2;display:none;align-items:center;gap:8px;background:var(--forest);color:#F6EFE4;border:0;border-radius:8px;padding:10px 16px;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;cursor:pointer}
-.vplay.on{display:inline-flex}
+
 /* builder */
 .build{display:grid;grid-template-columns:1fr 360px;gap:18px}
 @media(max-width:860px){.build{grid-template-columns:1fr}}
@@ -96,6 +93,17 @@ section{padding:44px 0}
 .kv b{color:var(--ink);min-width:72px;font-family:'Tajawal',sans-serif;font-weight:800;font-size:12.5px}
 footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8B8172;font-size:12px;text-align:center;line-height:2}
 .wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#1E4038;color:#F6EFE4;font-weight:700;padding:11px 17px;border-radius:8px;box-shadow:0 10px 26px rgba(24,40,34,.28);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+[data-exact-model]{position:relative;isolation:isolate;min-width:0;overflow:hidden}
+[data-exact-model] canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+[data-exact-model] canvas:active{cursor:grabbing}
+.model-state{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:12px;text-align:center;pointer-events:none;font-size:14px}
+[data-ready=true] .model-state{display:none}
+.model-reset{position:absolute;inset-inline-end:12px;top:12px;min-height:44px;padding:5px 12px;border:1px solid #a1b9b5;border-radius:8px;color:#23433d;background:#fff;cursor:pointer;font-family:inherit;font-size:12px;font-weight:700;display:none}
+[data-ready=true] .model-reset{display:block}
+.model-credit{margin:7px 0 0;font-size:12px;line-height:1.7}
+.aq .model-view{height:340px;background:radial-gradient(ellipse at 48% 28%,#39736c,#172d2b 54%,#0e1a18);color:#f6efe4}
+@media(max-width:860px){.aq .model-view{height:250px}}
+.aq .badge{pointer-events:none}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
 </head>
@@ -138,14 +146,15 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8B8172;font-s
 <section style="padding-top:26px">
   <div class="wrap">
     <h2 class="sec-h">حوض السمك بتاعهم</h2>
-    <p class="sec-p">قسم الأسماك والزينة واحد من الأقسام اللي عندهم. الفيديو ده من حوض أسماك حقيقي — شوف قسم الأسماك عندهم قبل ما تروح.</p>
+    <p class="sec-p">قسم الأسماك والزينة واحد من الأقسام اللي عندهم. اسحب النموذج ثلاثي الأبعاد عشان تلفّ السمكة وتشوفها من كل ناحية. النموذج للعرض، مش من مخزون المحل.</p>
     <div class="aq">
-      <video id="tankVid" autoplay muted loop playsinline preload="metadata" disablepictureinpicture tabindex="-1" aria-label="حوض أسماك حقيقي">
-        <source src="barkadelo-tank.mp4" type="video/mp4">
-      </video>
+      <div class="model-view " data-exact-model="fish" data-src="../media/barramundi-3d-v2.glb" tabindex="0" role="region" aria-label="نموذج ثلاثي الأبعاد لسمكة باراموندي">
+        <p class="model-state" role="status">النموذج ثلاثي الأبعاد بيحمّل…</p>
+        <button class="model-reset" type="button">رجّع زاوية العرض</button>
+      </div>
       <div class="badge">أسماك وزينة</div>
-      <button class="vplay" id="tankPlay" type="button">▶ شغّل الفيديو</button>
     </div>
+    <p class="model-credit">النموذج: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BarramundiFish/README.md">Barramundi Fish</a> · Microsoft · CC0</p>
   </div>
 </section>
 
@@ -295,24 +304,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8B8172;font-s
   render();
 })();
 </script>
-<script>
-(function(){
-  var v=document.getElementById('tankVid'), btn=document.getElementById('tankPlay');
-  if(!v) return;
-  v.muted=true; v.loop=true;
-  v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('webkit-playsinline','');
-  function show(){ if(btn) btn.classList.add('on'); }
-  function hide(){ if(btn) btn.classList.remove('on'); }
-  function play(){ var p=v.play(); if(p&&p.then){p.then(hide).catch(show);} else { hide(); } }
-  play();
-  v.addEventListener('playing',hide);
-  v.addEventListener('pause',function(){ if(!v.ended) show(); });
-  function kick(){ if(v.paused) play(); }
-  document.addEventListener('touchstart',kick,{passive:true});
-  document.addEventListener('click',kick);
-  if(btn) btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); play(); });
-})();
-</script>
 <script src="premium-motion.js" defer></script>
+<script type="module" src="../media/concept-3d-viewer-v2.js"></script>
 </body>
 </html>
