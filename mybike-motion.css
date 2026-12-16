@@ -11,7 +11,7 @@
 .ux-tilt:hover{box-shadow:0 22px 48px -30px color-mix(in srgb,var(--ux-accent),transparent 45%)}
 .ux-tap{transition:transform .18s ease,filter .18s ease!important}
 .ux-tap:active{transform:translateY(1px) scale(.97)!important;filter:saturate(1.15)}
-.ux-top{position:fixed;z-index:999;bottom:22px;inset-inline-end:20px;width:44px;height:44px;border:0;border-radius:50%;background:var(--ux-accent);color:#fff;font-size:20px;box-shadow:0 10px 26px #0002;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+.ux-top{position:fixed;z-index:999;bottom:22px;left:20px;right:auto;width:44px;height:44px;border:0;border-radius:50%;background:var(--ux-accent);color:#fff;font-size:20px;box-shadow:0 10px 26px #0002;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
 .ux-top.ux-show{opacity:1;visibility:visible;transform:translateY(0)}
 @media(hover:none),(max-width:700px){.ux-reveal{transform:translateY(14px)}.ux-tilt{transform:none!important;will-change:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.ux-reveal,.ux-tilt,.ux-tap,.ux-top{transition:none!important;transform:none!important}.ux-reveal{opacity:1!important}}
