@@ -1,0 +1,32 @@
+name: copy-fonts
+
+on:
+  push:
+    paths:
+      - '.github/workflows/copy-fonts.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Place fonts.css and remaining fonts, then clean up
+        run: |
+          set -e
+          for s in eyama karma msgift mybike rosale samah superstar; do
+            cp "tmp-src/$s-fonts.css" "$s/fonts/fonts.css"
+          done
+          cp tmp-src/rosale-font-0QIN.woff2 "rosale/fonts/0QINMXFD9oygTWy_R-FFlwV-bgfR7QJGeusUktdsBQEKSBoUrFoQbb47ug.woff2"
+          cp "eyama/fonts/tssoApxBaigK_hnnS_antn-Wow.woff2" "superstar/fonts/tssoApxBaigK_hnnS_antn-Wow.woff2"
+          cp "eyama/fonts/tssoApxBaigK_hnnS_antnqWo572.woff2" "superstar/fonts/tssoApxBaigK_hnnS_antnqWo572.woff2"
+          rm -rf tmp-src
+          rm -f .github/workflows/copy-assets.yml
+          rm -f .github/workflows/copy-fonts.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "ملفات الخطوط والمصادر" || echo "nothing to commit"
+          git push
