@@ -41,9 +41,9 @@
 
   var COPY = {
     ar: {
-      cta: 'اطلب الموقع ده',
-      title: 'اطلب الموقع ده',
-      sub: 'سيب بياناتك وهنكلمك في أقرب وقت.',
+      cta: 'اطلب تصميم موقع زي ده',
+      title: 'استفسار عن تصميم موقع زي ده',
+      sub: 'ده استفسار عن عمل موقع زي ده. رسالتك هتوصل لهاجر عبد الحكيم، مصممة الموقع، مش للنشاط التجاري.',
       name: 'الاسم',
       phone: 'رقم الموبايل',
       want: 'عايز إيه؟ (اختياري)',
@@ -52,16 +52,16 @@
       phWant: 'مثال: عايز موقع زي ده لمحلي',
       send: 'ابعت الطلب',
       sending: 'بينبع…',
-      ok: 'وصلنا طلبك. هنكلمك في أقرب وقت.',
+      ok: 'وصل استفسارك لهاجر عبد الحكيم. هتتواصل معاك قريب.',
       err: 'مقدرناش نبعت الطلب. جرّب تاني.',
-      wa: 'أو كلمنا على واتساب',
+      wa: 'للتواصل مع النشاط التجاري على واتساب',
       close: 'إغلاق',
       required: 'اكتب الاسم ورقم الموبايل.'
     },
     en: {
-      cta: 'Get this site',
-      title: 'Get this site',
-      sub: 'Leave your details and we will call you back.',
+      cta: 'Get a site like this made',
+      title: 'Website design enquiry',
+      sub: 'This is an enquiry about getting a site like this made. It goes to Hager Abd El Hakim, the designer, not the business.',
       name: 'Name',
       phone: 'Phone',
       want: 'What do you need? (optional)',
@@ -70,9 +70,9 @@
       phWant: 'e.g. a site like this for my shop',
       send: 'Send',
       sending: 'Sending…',
-      ok: 'Got it. We will call you back shortly.',
+      ok: 'Your enquiry reached Hager Abd El Hakim. She will contact you soon.',
       err: 'Could not send. Please try again.',
-      wa: 'or message us on WhatsApp',
+      wa: 'Contact the business on WhatsApp',
       close: 'Close',
       required: 'Please add your name and phone.'
     }
