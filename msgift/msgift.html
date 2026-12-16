@@ -6,80 +6,83 @@
 <title>M&amp;S Gift Gallery — المنصورة | هدايا واكسسوارات وشنط</title>
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
-:root{--navy:#101A2E;--navy2:#182642;--line:#2A3A57;--cream:#F8F1E6;--rose:#D9A3A0;--rose2:#C07F7B;--gold:#D9B26A;--mut:#93A0B8}
+:root{--ivory:#FBF6EE;--paper:#FFFFFF;--ink:#2B2320;--wine:#7A2233;--wine2:#96303F;--gold:#B98B4A;--blush:#E8CFC6;--line:#E7DACA;--mut:#7C6F63}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Tajawal',system-ui,sans-serif;background:var(--navy);color:#EFF2F8;line-height:1.85}
+body{font-family:'Tajawal',system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.85}
 h1,h2,h3,.cg{font-family:'Lalezar','Tajawal',sans-serif;font-weight:400}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
-header{position:sticky;top:0;z-index:40;background:rgba(16,26,46,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
-.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(140deg,var(--rose),var(--gold));color:#241505;display:grid;place-items:center;font-family:'Lalezar',sans-serif;font-size:14px;flex:0 0 auto}
-.bn{font-family:'Lalezar',sans-serif;font-size:17px;line-height:1.4}
+.strip{background:#F3E7D6;color:#5A4630;font-size:12px;padding:9px 14px;text-align:center;border-bottom:1px solid #E4D5C1;font-weight:600;font-family:'Tajawal',sans-serif}
+header{position:sticky;top:0;z-index:40;background:rgba(251,246,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:12px 16px}
+.logo{width:44px;height:44px;border-radius:8px;background:var(--wine);color:#F7E9D6;display:grid;place-items:center;font-family:'Lalezar',sans-serif;font-size:15px;flex:0 0 auto;letter-spacing:.5px}
+.bn{font-family:'Lalezar',sans-serif;font-size:18px;line-height:1.35;color:var(--wine)}
 .bs{font-size:11.5px;color:var(--mut)}
 .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--rose);color:#2B1412;padding:10px 18px;border-radius:10px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--wine);color:#FBF1E3;padding:11px 19px;border-radius:8px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif;transition:background .18s ease}
+.btn:hover{background:var(--wine2)}
 .btn.gold{background:var(--gold);color:#2C1F00}
-.btn.ghost{background:transparent;color:#E6ECF7;border:1.4px solid #3A4C6B}
+.btn.ghost{background:transparent;color:var(--wine);border:1.4px solid #D9C6AE}
+.btn.ghost:hover{background:#fff}
 .wrap{max-width:1060px;margin:auto;padding:0 16px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:26px 0 8px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;padding:28px 0 8px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px}}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#1B2A45;border:1px solid #33486B;color:#E9DCCB;padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:700;margin-bottom:12px}
-h1{font-size:38px;line-height:1.35}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#F6E9DA;border:1px solid #E6D3BB;color:#6B4A2A;padding:5px 12px;border-radius:4px;font-size:11.5px;font-weight:700;margin-bottom:12px}
+h1{font-size:38px;line-height:1.35;color:var(--ink)}
 @media(max-width:860px){h1{font-size:29px}}
-h1 em{font-style:normal;color:var(--rose)}
-.lead{color:#C6D0E2;font-size:14.5px;margin-top:8px;max-width:46ch}
+h1 em{font-style:normal;color:var(--wine)}
+.lead{color:#574B41;font-size:14.5px;margin-top:8px;max-width:46ch}
 .cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
 .meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:15px;font-size:12.5px;color:var(--mut)}
-.meta b{color:#EFF2F8}
-.heroimg{border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative;background:#16223A}
+.meta b{color:var(--ink)}
+.heroimg{border-radius:10px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff}
 .heroimg img{width:100%;height:390px;object-fit:cover}
 @media(max-width:860px){.heroimg img{height:240px}}
-.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(8,14,26,.95),transparent);color:#E4EAF5;font-size:11px;padding:22px 12px 9px}
-section{padding:38px 0}
-.sec-h{font-size:26px;margin-bottom:4px}
+.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(30,20,14,.9),transparent);color:#F3E9DA;font-size:11px;padding:22px 12px 9px}
+section{padding:40px 0}
+.sec-h{font-size:26px;margin-bottom:4px;color:var(--wine)}
 .sec-p{color:var(--mut);font-size:13.5px;margin-bottom:20px}
-/* gift configurator */
+/* gift stage */
 .gift{display:grid;grid-template-columns:1fr 340px;gap:16px}
 @media(max-width:860px){.gift{grid-template-columns:1fr}}
-.stage{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 45%,#22314F 0%,#131F36 60%,#0C1526 100%);min-height:350px}
-#box3d{display:block;width:100%;height:350px;touch-action:pan-y}
-.stage .hint{position:absolute;top:10px;inset-inline-start:12px;font-size:11px;color:#B7C4DA;background:rgba(10,16,28,.66);padding:4px 9px;border-radius:99px;border:1px solid #2C3E5E}
-.stage .openbtn{position:absolute;bottom:12px;inset-inline-end:12px;background:var(--gold);color:#2C1F00;border:0;border-radius:99px;padding:8px 15px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:12.5px;cursor:pointer}
-.panel{padding:16px;background:var(--navy2);border:1px solid var(--line);border-radius:16px}
+.stage{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#1B1410;min-height:350px}
+.stage video{display:block;width:100%;height:350px;object-fit:cover}
+@media(max-width:860px){.stage video{height:250px}}
+.vplay{position:absolute;inset-inline-start:12px;bottom:12px;z-index:2;display:none;align-items:center;gap:8px;background:var(--wine);color:#FBF1E3;border:0;border-radius:8px;padding:10px 16px;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;cursor:pointer}
+.vplay.on{display:inline-flex}
+.panel{padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
 .plabel{font-size:11.5px;font-weight:700;color:var(--mut);margin:0 0 8px}
 .occs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:14px}
-.occ{background:#131F36;border:1px solid #2C3E5E;color:#DCE4F2;padding:8px 6px;border-radius:9px;font-family:'Tajawal',sans-serif;font-size:12.5px;cursor:pointer;text-align:center}
-.occ.on{border-color:var(--rose);background:#2A1E2C;box-shadow:0 0 0 1px rgba(217,163,160,.3) inset}
+.occ{background:#FDF9F3;border:1px solid var(--line);color:#4B4038;padding:9px 6px;border-radius:8px;font-family:'Tajawal',sans-serif;font-size:12.5px;cursor:pointer;text-align:center;transition:.15s}
+.occ.on{border-color:var(--wine);background:#F8EBE7;color:var(--wine);font-weight:700}
 .cols{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.sw{width:30px;height:30px;border-radius:8px;border:2px solid #33486B;cursor:pointer}
-.sw.on{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
-.panel .note{font-size:11.5px;color:var(--mut);border-top:1px dashed #2C3E5E;padding-top:10px;margin-top:12px}
+.sw{width:30px;height:30px;border-radius:6px;border:2px solid #E3D4C0;cursor:pointer}
+.sw.on{border-color:var(--wine);box-shadow:0 0 0 2px rgba(122,34,51,.14)}
+.panel .note{font-size:11.5px;color:var(--mut);border-top:1px dashed var(--line);padding-top:10px;margin-top:12px}
 /* services + gallery */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
 @media(max-width:860px){.grid3{grid-template-columns:1fr}}
-.svc{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:17px}
-.svc h3{font-size:18px;margin-bottom:6px}
-.svc p{font-size:13px;color:#C6D0E2}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+.svc h3{font-size:19px;margin-bottom:6px;color:var(--wine)}
+.svc p{font-size:13px;color:#574B41}
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
 @media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
-.gal figure{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#16223A}
+.gal figure{border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .gal img{width:100%;height:150px;object-fit:cover}
-.q{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:17px;font-size:13.5px;color:#C6D0E2}
-.q b{display:block;font-size:12px;color:var(--rose);margin-bottom:6px}
-.band{background:linear-gradient(120deg,#1A2742,#232F4E 55%,#2C2337);border:1px solid #3A4A6B;border-radius:16px;padding:26px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.band h2{font-size:23px}
-.band p{color:#C6D0E2;font-size:13px;margin-top:5px;max-width:52ch}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;font-size:13.5px;color:#574B41}
+.q b{display:block;font-size:12.5px;color:var(--wine);margin-bottom:6px}
+.band{background:linear-gradient(120deg,#7A2233,#96303F 60%,#A9494F);border-radius:10px;padding:28px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;color:#FBF1E3}
+.band h2{font-size:23px;color:#FBF1E3}
+.band p{color:#F0D9CE;font-size:13px;margin-top:5px;max-width:52ch}
 .info{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}
 @media(max-width:860px){.info{grid-template-columns:1fr}}
-.box{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:17px}
-.box h3{font-size:17px;margin-bottom:9px}
-.kv{display:flex;gap:10px;font-size:13px;color:#C6D0E2;padding:7px 0;border-bottom:1px dashed #2A3A57}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px}
+.box h3{font-size:18px;margin-bottom:9px;color:var(--wine)}
+.kv{display:flex;gap:10px;font-size:13px;color:#574B41;padding:8px 0;border-bottom:1px dashed var(--line)}
 .kv:last-child{border:0}
-.kv b{color:#EFF2F8;min-width:72px;font-size:12.5px}
-footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-size:12px;text-align:center;line-height:2}
-.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:11px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.4);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+.kv b{color:var(--ink);min-width:72px;font-size:12.5px}
+footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8B7D6F;font-size:12px;text-align:center;line-height:2}
+.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:var(--wine);color:#FBF1E3;font-weight:800;padding:11px 16px;border-radius:8px;box-shadow:0 10px 24px rgba(60,20,25,.28);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
 </head>
@@ -121,13 +124,14 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-s
 
 <section style="padding-top:24px">
   <div class="wrap">
-    <h2 class="sec-h">افتح العلبة وشوف الهدية</h2>
-    <p class="sec-p">اختار المناسبة واللون، واضغط «افتح العلبة». الشكل توضيحي بس — المتاح الحقيقي في المحل، واسألهم عليه على واتساب.</p>
+    <h2 class="sec-h">شكل الهدية عندهم</h2>
+    <p class="sec-p">اختار المناسبة واللون، وهما يجهزوا الهدية. الفيديو ده هدية حقيقية — المتاح الحقيقي في المحل، واسألهم عليه على واتساب.</p>
     <div class="gift">
       <div class="stage">
-        <canvas id="box3d"></canvas>
-        <div class="hint">اسحب لتدوير العلبة</div>
-        <button class="openbtn" id="openBtn">افتح العلبة</button>
+        <video id="giftVid" autoplay muted loop playsinline preload="metadata" disablepictureinpicture tabindex="-1" aria-label="هدية حقيقية بتتقدم">
+          <source src="msgift-gift.mp4" type="video/mp4">
+        </video>
+        <button class="vplay" id="giftPlay" type="button">▶ شغّل الفيديو</button>
       </div>
       <div class="panel">
         <p class="plabel">المناسبة</p>
@@ -228,7 +232,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-s
 <script src="msgift-photos.js"></script>
 <script src="msgift-photos2.js"></script>
 <script src="msgift-photos3.js"></script>
-<script src="three.min.js"></script>
 <script>
 (function(){
   var P=Object.assign({},window.MS_P,window.MS_P1,window.MS_P2,window.MS_P3,window.MS_P4);
@@ -240,72 +243,6 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-s
     var f=document.createElement('figure');
     f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من محل M&amp;S Gift Gallery على جوجل ماب">';
     gal.appendChild(f);
-  });
-
-  // ---- 3D gift box
-  var cv=document.getElementById('box3d');
-  var renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-  var scene=new THREE.Scene();
-  var cam=new THREE.PerspectiveCamera(40,1,0.1,100);
-  cam.position.set(3.2,2.5,5.8); cam.lookAt(0,0.6,0);
-  scene.add(new THREE.HemisphereLight(0xdfe9ff,0x1a2438,1.2));
-  var d1=new THREE.DirectionalLight(0xffffff,1.4); d1.position.set(4,6,5); scene.add(d1);
-  var d2=new THREE.DirectionalLight(0xD9A3A0,0.7); d2.position.set(-5,3,-3); scene.add(d2);
-
-  var grp=new THREE.Group(); scene.add(grp);
-  var boxMat=new THREE.MeshStandardMaterial({color:0x1E3A5F,roughness:0.55,metalness:0.15});
-  var ribMat=new THREE.MeshStandardMaterial({color:0xD9B26A,roughness:0.35,metalness:0.5});
-  var innerMat=new THREE.MeshStandardMaterial({color:0xF8F1E6,roughness:0.9});
-
-  var base=new THREE.Mesh(new THREE.BoxGeometry(2.1,1.5,2.1),boxMat);
-  base.position.y=0.75; grp.add(base);
-  var inner=new THREE.Mesh(new THREE.BoxGeometry(1.9,0.1,1.9),innerMat);
-  inner.position.y=1.5; grp.add(inner);
-  // ribbon on base
-  var r1=new THREE.Mesh(new THREE.BoxGeometry(0.26,1.52,2.14),ribMat); r1.position.y=0.76; grp.add(r1);
-  var r2=new THREE.Mesh(new THREE.BoxGeometry(2.14,1.52,0.26),ribMat); r2.position.y=0.76; grp.add(r2);
-  // lid group
-  var lid=new THREE.Group(); grp.add(lid);
-  var lidBox=new THREE.Mesh(new THREE.BoxGeometry(2.26,0.34,2.26),boxMat);
-  lidBox.position.y=1.72; lid.add(lidBox);
-  var lr1=new THREE.Mesh(new THREE.BoxGeometry(0.28,0.36,2.3),ribMat); lr1.position.y=1.72; lid.add(lr1);
-  var lr2=new THREE.Mesh(new THREE.BoxGeometry(2.3,0.36,0.28),ribMat); lr2.position.y=1.72; lid.add(lr2);
-  // bow
-  var bow=new THREE.Group(); lid.add(bow);
-  [0,Math.PI/2].forEach(function(a){
-    var t=new THREE.Mesh(new THREE.TorusGeometry(0.26,0.07,10,22),ribMat);
-    t.position.set(0,1.96,0); t.rotation.x=Math.PI/2; t.rotation.z=a; bow.add(t);
-  });
-  var knot=new THREE.Mesh(new THREE.SphereGeometry(0.11,14,12),ribMat);
-  knot.position.set(0,1.96,0); bow.add(knot);
-
-  // little gift things peeking when open
-  var peek=new THREE.Group(); peek.visible=false; grp.add(peek);
-  var bear=new THREE.Mesh(new THREE.SphereGeometry(0.26,16,14),new THREE.MeshStandardMaterial({color:0xB07C5A,roughness:0.85}));
-  bear.position.set(-0.35,1.66,0.2); peek.add(bear);
-  var bearHead=new THREE.Mesh(new THREE.SphereGeometry(0.17,16,14),new THREE.MeshStandardMaterial({color:0xC08C68,roughness:0.85}));
-  bearHead.position.set(-0.35,1.98,0.2); peek.add(bearHead);
-  var heart=new THREE.Mesh(new THREE.TorusGeometry(0.16,0.06,8,16),new THREE.MeshStandardMaterial({color:0xD9A3A0,roughness:0.5}));
-  heart.position.set(0.42,1.8,-0.1); heart.rotation.x=0.5; peek.add(heart);
-
-  // floor glow
-  var ring=new THREE.Mesh(new THREE.CircleGeometry(2.6,48),new THREE.MeshBasicMaterial({color:0xD9B26A,transparent:true,opacity:0.06}));
-  ring.rotation.x=-Math.PI/2; ring.position.y=0.002; scene.add(ring);
-
-  var st={rot:-0.4,drag:false,lastX:0,vel:0.12,open:0,opening:false};
-  cv.addEventListener('pointerdown',function(e){st.drag=true;st.lastX=e.clientX});
-  window.addEventListener('pointermove',function(e){if(!st.drag)return;st.vel=(e.clientX-st.lastX)*0.01;st.rot+=st.vel;st.lastX=e.clientX});
-  window.addEventListener('pointerup',function(){st.drag=false});
-  cv.addEventListener('touchstart',function(e){st.drag=true;st.lastX=e.touches[0].clientX},{passive:true});
-  cv.addEventListener('touchmove',function(e){if(!st.drag)return;st.vel=(e.touches[0].clientX-st.lastX)*0.01;st.rot+=st.vel;st.lastX=e.touches[0].clientX},{passive:true});
-  cv.addEventListener('touchend',function(){st.drag=false});
-
-  var btn=document.getElementById('openBtn');
-  btn.addEventListener('click',function(){
-    st.opening=!st.opening;
-    btn.textContent=st.opening?'اقفل العلبة':'افتح العلبة';
-    if(st.opening) peek.visible=true;
   });
 
   var occ='عيد ميلاد', colorName={'#1E3A5F':'كحلي','#8E3B4E':'نبيتي','#D9A3A0':'روز','#3F6B5A':'أخضر','#D9B26A':'ذهبي'}, curColor='كحلي';
@@ -322,7 +259,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-s
   });
   Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(b){
     b.onclick=function(){
-      boxMat.color.set(b.dataset.c); curColor=colorName[b.dataset.c]||'اللون ده';
+      curColor=colorName[b.dataset.c]||'اللون ده';
       Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(x){x.classList.toggle('on',x===b)});
       setAsk();
     };
@@ -345,6 +282,24 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#7F8DA6;font-s
     requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('giftVid'), btn=document.getElementById('giftPlay');
+  if(!v) return;
+  v.muted=true; v.loop=true;
+  v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('webkit-playsinline','');
+  function show(){ if(btn) btn.classList.add('on'); }
+  function hide(){ if(btn) btn.classList.remove('on'); }
+  function play(){ var p=v.play(); if(p&&p.then){p.then(hide).catch(show);} else { hide(); } }
+  play();
+  v.addEventListener('playing',hide);
+  v.addEventListener('pause',function(){ if(!v.ended) show(); });
+  function kick(){ if(v.paused) play(); }
+  document.addEventListener('touchstart',kick,{passive:true});
+  document.addEventListener('click',kick);
+  if(btn) btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); play(); });
 })();
 </script>
 <script src="premium-motion.js" defer></script>
