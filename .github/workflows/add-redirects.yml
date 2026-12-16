@@ -1,0 +1,43 @@
+name: add-redirects
+
+on:
+  push:
+    paths:
+      - '.github/workflows/add-redirects.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  redirects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Point the old flat URLs at the new folders
+        run: |
+          set -e
+          for s in samah rosale eyama superstar karma barkadelo disney mybike badeer msgift; do
+            cat > "$s.html" <<EOF
+          <!DOCTYPE html>
+          <html lang="ar" dir="rtl">
+          <head>
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>الموقع</title>
+          <link rel="canonical" href="$s/$s.html">
+          <meta http-equiv="refresh" content="0;url=$s/$s.html">
+          <script>location.replace("$s/$s.html");</script>
+          </head>
+          <body style="font-family:system-ui,sans-serif;padding:3rem 1rem;text-align:center">
+          <p><a href="$s/$s.html">افتح الموقع</a></p>
+          </body>
+          </html>
+          EOF
+          done
+          rm -f .github/workflows/import.yml
+          rm -f .github/workflows/add-redirects.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "توجيه الروابط القديمة للنسخ الجديدة" || echo "nothing"
+          git push
