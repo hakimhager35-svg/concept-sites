@@ -43,11 +43,6 @@ section{padding:42px 0}
 .sec-h{font-size:24px;font-weight:700;margin-bottom:6px}
 .sec-p{color:var(--mut);font-size:14px;margin-bottom:20px}
 .day{border-radius:28px;overflow:hidden;border:2px solid #CFEAF3;background:#fff;box-shadow:0 16px 34px rgba(30,155,196,.1)}
-.dayphoto{position:relative;background:#EAF7FC}
-.dayphoto img{width:100%;height:330px;object-fit:cover;display:block;transition:opacity .28s ease}
-@media(max-width:860px){.dayphoto img{height:250px}}
-.dayphoto .now{position:absolute;top:14px;inset-inline-start:14px;background:rgba(255,255,255,.94);border:2px solid #CFEAF3;border-radius:16px;padding:8px 14px;font-weight:700;font-size:14px;color:#166B87;box-shadow:0 6px 16px rgba(22,107,135,.14)}
-.dayphoto .now small{display:block;font-size:11.5px;color:#5E8B9C;font-weight:600}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 14px 16px;background:#fff;border-top:2px dashed #E7F0F4;-webkit-overflow-scrolling:touch}
 .chip{flex:0 0 auto;background:#F4FBFD;border:2px solid #D7EEF5;color:#166B87;border-radius:99px;padding:11px 16px;font-family:'Tajawal',sans-serif;font-size:13.5px;font-weight:700;cursor:pointer;transition:.16s}
 .chip.on{background:var(--skyd);border-color:var(--skyd);color:#fff;box-shadow:0 6px 14px rgba(30,155,196,.28)}
@@ -93,6 +88,16 @@ footer{border-top:2px dashed #FBD9E4;padding:24px 0 42px;color:#8A8AA0;font-size
 body .ux-reveal{opacity:1;transform:none}
 body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
 @media(prefers-reduced-motion:reduce){.dayphoto img,.btn,.chip{transition:none}}
+[data-exact-model]{position:relative;isolation:isolate;min-width:0;overflow:hidden}
+[data-exact-model] canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+[data-exact-model] canvas:active{cursor:grabbing}
+.model-state{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:12px;text-align:center;pointer-events:none;font-size:14px}
+[data-ready=true] .model-state{display:none}
+.model-reset{position:absolute;inset-inline-end:12px;top:12px;min-height:44px;padding:5px 12px;border:1px solid #a1b9b5;border-radius:8px;color:#23433d;background:#fff;cursor:pointer;font-family:inherit;font-size:12px;font-weight:700;display:none}
+[data-ready=true] .model-reset{display:block}
+.model-credit{margin:7px 0 0;font-size:12px;line-height:1.7}
+.day .model-view{height:330px;background:radial-gradient(ellipse at 45% 35%,#fff7d8,#e7f7ff 65%,#c9eaf5);color:#195e75}
+@media(max-width:860px){.day .model-view{height:275px}}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
 </head>
@@ -134,21 +139,15 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
 
 <section style="padding-top:24px">
   <div class="wrap">
-    <h2 class="sec-h">يوم الطفل عندهم — دوس على الوقت</h2>
-    <p class="sec-p">دوس على أي وقت وشوف اليوم بيمشي إزاي من الصبح لحد آخر اليوم. الترتيب تقديري للعرض — المواعيد النهائية اسألهم عليها على واتساب.</p>
+    <h2 class="sec-h">منطقة لعب ثلاثية الأبعاد</h2>
+    <p class="sec-p">اسحب بإصبعك ولفّ الزحليقة عشان تشوفها من كل ناحية. ده نموذج للعرض، مش تصوير لمعدات الحضانة.</p>
     <div class="day">
-      <div class="dayphoto">
-        <img id="dayImg" alt="من يوم حضانة ديزني لاند">
-        <div class="now" id="nowBox" aria-live="polite">7:30 ص <small>استقبال الأطفال</small></div>
-      </div>
-      <div class="chips" id="chips">
-        <button class="chip on" data-i="0">7:30 ص</button>
-        <button class="chip" data-i="1">9:00 ص</button>
-        <button class="chip" data-i="2">11:00 ص</button>
-        <button class="chip" data-i="3">1:00 م</button>
-        <button class="chip" data-i="4">3:00 م</button>
+      <div class="model-view " data-exact-model="nursery" data-src="../media/playground-tower-v2.glb" tabindex="0" role="region" aria-label="نموذج تفاعلي لبرج ألعاب وزحليقة للأطفال">
+        <p class="model-state" role="status">النموذج ثلاثي الأبعاد بيحمّل…</p>
+        <button class="model-reset" type="button">رجّع زاوية العرض</button>
       </div>
     </div>
+    <p class="model-credit">النموذج: <a href="https://tevy.dev/models/playground-slide-tower">Playground Slide Tower</a> · tevy · CC0</p>
   </div>
 </section>
 
@@ -248,27 +247,6 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
     gal.appendChild(f);
   });
 
-  // ---- day timeline (tap)
-  var steps=[
-    {t:'7:30 ص',n:'استقبال الأطفال'},
-    {t:'9:00 ص',n:'أنشطة وفصول'},
-    {t:'11:00 ص',n:'لعب في الحوش'},
-    {t:'1:00 م',n:'أكل ووقت راحة'},
-    {t:'3:00 م',n:'آخر اليوم واستلام'}
-  ];
-  var dayImgs=keys.slice(1,6).map(function(k){return u(P[k]);});
-  var dayImg=document.getElementById('dayImg'), nowBox=document.getElementById('nowBox');
-  function applyStep(i){
-    var st=steps[i]||steps[0];
-    nowBox.innerHTML=st.t+' <small>'+st.n+'</small>';
-    if(dayImgs[i]){ dayImg.style.opacity='0'; setTimeout(function(){ dayImg.src=dayImgs[i]; dayImg.style.opacity='1'; },140); }
-    Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'),function(c){ c.classList.toggle('on', +c.dataset.i===i); c.setAttribute('aria-pressed', String(+c.dataset.i===i)); });
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('#chips .chip'),function(c){
-    c.addEventListener('click',function(){ applyStep(+c.dataset.i); });
-  });
-  applyStep(0);
-
   // ---- gallery lightbox (tap)
   var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
   function closeLb(){ lb.classList.remove('on'); }
@@ -300,5 +278,6 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
 })();
 </script>
 <script src="premium-motion.js" defer></script>
+<script type="module" src="../media/concept-3d-viewer-v2.js"></script>
 </body>
 </html>
