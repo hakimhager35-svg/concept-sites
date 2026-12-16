@@ -1,0 +1,17 @@
+
+/* Premium interaction layer */
+:root{--ux-accent:#b88766;--ux-soft:#f6e8dc}
+#ux-progress{position:fixed;inset:0 0 auto;height:3px;z-index:9999;pointer-events:none;background:transparent}
+#ux-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ux-accent),color-mix(in srgb,var(--ux-accent),white 35%));box-shadow:0 0 14px color-mix(in srgb,var(--ux-accent),transparent 30%);transform-origin:right;transition:width .08s linear}
+.ux-reveal{opacity:0;transform:translateY(22px) scale(.985);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--ux-delay,0ms)}
+.ux-reveal.ux-visible{opacity:1;transform:translateY(0) scale(1)}
+.ux-tilt{transform-style:preserve-3d;will-change:transform;transition:transform .22s ease,box-shadow .22s ease;position:relative;isolation:isolate}
+.ux-tilt:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--ux-x,50%) var(--ux-y,50%),color-mix(in srgb,var(--ux-accent),transparent 82%),transparent 58%);transition:opacity .25s;z-index:-1}
+.ux-tilt:hover:after{opacity:1}
+.ux-tilt:hover{box-shadow:0 22px 48px -30px color-mix(in srgb,var(--ux-accent),transparent 45%)}
+.ux-tap{transition:transform .18s ease,filter .18s ease!important}
+.ux-tap:active{transform:translateY(1px) scale(.97)!important;filter:saturate(1.15)}
+.ux-top{position:fixed;z-index:999;bottom:22px;inset-inline-start:20px;width:44px;height:44px;border:0;border-radius:50%;background:var(--ux-accent);color:#fff;font-size:20px;box-shadow:0 10px 26px #0002;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+.ux-top.ux-show{opacity:1;visibility:visible;transform:translateY(0)}
+@media(hover:none),(max-width:700px){.ux-reveal{transform:translateY(14px)}.ux-tilt{transform:none!important;will-change:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.ux-reveal,.ux-tilt,.ux-tap,.ux-top{transition:none!important;transform:none!important}.ux-reveal{opacity:1!important}}
