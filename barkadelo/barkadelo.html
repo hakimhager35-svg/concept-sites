@@ -6,91 +6,96 @@
 <title>باركاديلو للحيوانات الأليفة — المنصورة | مستلزمات قطط وكلاب وطيور وأسماك</title>
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
-:root{--cream:#FFF8EE;--paper:#FFFFFF;--ink:#26313B;--teal:#0F7C77;--teal2:#12A39B;--coral:#FF7A59;--sun:#FFC24B;--line:#EADFCF;--mut:#6B7A86}
+:root{--cream:#FAF6F0;--paper:#FFFFFF;--ink:#231F1B;--forest:#1E4038;--forest2:#2C5B4E;--clay:#B0623C;--sand:#EDE3D5;--line:#E4DACA;--mut:#6F675C}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.85}
-h1,h2,h3,.cg{font-family:'Baloo Bhaijaan 2','Tajawal',sans-serif}
+h1,h2,h3,.cg{font-family:'Tajawal',sans-serif;font-weight:800}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-.strip{background:#FFE9A8;color:#5A3E00;font-size:12.5px;padding:9px 14px;text-align:center;border-bottom:1px solid #E9CE78;font-weight:700;font-family:'Tajawal',sans-serif}
-header{position:sticky;top:0;z-index:40;background:rgba(255,248,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:11px;padding:11px 16px}
-.logo{width:44px;height:44px;border-radius:14px;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:18px;font-weight:800;flex:0 0 auto;box-shadow:0 6px 16px rgba(15,124,119,.28)}
-.bn{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:16px;font-weight:800;line-height:1.3}
+.strip{background:#EFE7D9;color:#4A3F31;font-size:12px;padding:9px 14px;text-align:center;border-bottom:1px solid #E0D5C3;font-weight:600;font-family:'Tajawal',sans-serif;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:40;background:rgba(250,246,240,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hrow{max-width:1060px;margin:auto;display:flex;align-items:center;gap:12px;padding:13px 16px}
+.logo{width:42px;height:42px;border-radius:8px;background:var(--forest);color:#F6EFE4;display:grid;place-items:center;font-family:'Tajawal',sans-serif;font-size:15px;font-weight:800;flex:0 0 auto;letter-spacing:.5px}
+.bn{font-family:'Tajawal',sans-serif;font-size:15.5px;font-weight:800;line-height:1.35}
 .bs{font-size:11.5px;color:var(--mut)}
 .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:7px;background:var(--teal);color:#fff;padding:10px 18px;border-radius:12px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif}
-.btn.coral{background:var(--coral);color:#3A1206}
-.btn.sun{background:var(--sun);color:#3A2A00}
-.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--forest);color:#F6EFE4;padding:11px 19px;border-radius:8px;font-weight:700;font-size:13.5px;border:0;cursor:pointer;font-family:'Tajawal',sans-serif;letter-spacing:.2px;transition:background .18s ease,transform .18s ease}
+.btn:hover{background:var(--forest2)}
+.btn.coral{background:var(--clay);color:#fff}
+.btn.coral:hover{background:#9B5433}
+.btn.sun{background:#F3E7D4;color:#3A2B1B}
+.btn.sun:hover{background:#EADCC5}
+.btn.ghost{background:transparent;color:var(--forest);border:1.4px solid #C9BFAC}
+.btn.ghost:hover{border-color:var(--forest);background:#fff}
 .wrap{max-width:1060px;margin:auto;padding:0 16px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:26px 0 8px}
-@media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px}}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#E8F6F4;color:#0B5F5B;border:1px solid #CBE9E5;padding:5px 12px;border-radius:99px;font-size:11.5px;font-weight:700;margin-bottom:12px}
-h1{font-size:33px;line-height:1.45;font-weight:800}
-@media(max-width:860px){h1{font-size:25px}}
-h1 span{color:var(--coral)}
-.lead{color:#4E5E6B;font-size:14.5px;margin-top:10px;max-width:46ch}
-.cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
-.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:15px;font-size:12.5px;color:var(--mut)}
-.meta b{color:var(--ink);font-family:'Baloo Bhaijaan 2',sans-serif}
-.heroimg{border-radius:22px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff;box-shadow:0 14px 34px rgba(38,49,59,.09)}
-.heroimg img{width:100%;height:380px;object-fit:cover}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;padding:30px 0 10px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:16px}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#F1EBE0;color:#4A3F31;border:1px solid #E2D8C7;padding:5px 12px;border-radius:4px;font-size:11.5px;font-weight:700;margin-bottom:14px;letter-spacing:.2px}
+h1{font-size:34px;line-height:1.45;font-weight:800;letter-spacing:-.2px}
+@media(max-width:860px){h1{font-size:26px}}
+h1 span{color:var(--clay)}
+.lead{color:#544C43;font-size:14.5px;margin-top:12px;max-width:46ch}
+.cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--mut)}
+.meta b{color:var(--ink);font-family:'Tajawal',sans-serif;font-weight:800}
+.heroimg{border-radius:10px;overflow:hidden;border:1px solid var(--line);position:relative;background:#fff}
+.heroimg img{width:100%;height:390px;object-fit:cover}
 @media(max-width:860px){.heroimg img{height:230px}}
-.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(20,28,34,.9),transparent);color:#F4EDE3;font-size:11px;padding:22px 12px 9px}
-section{padding:40px 0}
-.sec-h{font-size:23px;font-weight:800;margin-bottom:5px}
+.cap{position:absolute;inset-inline:0;bottom:0;background:linear-gradient(to top,rgba(24,20,16,.88),transparent);color:#EFE6D8;font-size:11px;padding:22px 12px 9px}
+section{padding:44px 0}
+.sec-h{font-size:22px;font-weight:800;margin-bottom:6px;letter-spacing:-.2px}
 .sec-p{color:var(--mut);font-size:13.5px;margin-bottom:20px}
 /* aquarium */
-.aq{border-radius:22px;overflow:hidden;border:1px solid #CFE6E4;background:linear-gradient(180deg,#D8F3F1,#BFE7E4 55%,#9FD8D4);position:relative;box-shadow:inset 0 0 40px rgba(11,95,91,.12)}
-#fish{display:block;width:100%;height:330px;touch-action:pan-y}
-.aq .badge{position:absolute;top:10px;inset-inline-start:12px;background:rgba(255,255,255,.82);border:1px solid #B9DEDB;color:#0B5F5B;font-size:11.5px;padding:5px 10px;border-radius:99px;font-weight:700}
-.aq .hint{position:absolute;bottom:9px;inset-inline-start:12px;background:rgba(255,255,255,.78);border:1px solid #B9DEDB;color:#0B5F5B;font-size:11px;padding:4px 9px;border-radius:8px}
+.aq{border-radius:10px;overflow:hidden;border:1px solid #D8CFBF;background:#0E1A18;position:relative;box-shadow:0 18px 40px -28px rgba(30,64,56,.5)}
+.aq video{display:block;width:100%;height:340px;object-fit:cover}
+@media(max-width:860px){.aq video{height:230px}}
+.aq .badge{position:absolute;top:12px;inset-inline-start:12px;background:rgba(250,246,240,.92);border:1px solid rgba(0,0,0,.06);color:#2A241D;font-size:11.5px;padding:5px 11px;border-radius:4px;font-weight:700;letter-spacing:.2px}
+.vplay{position:absolute;inset-inline-start:12px;bottom:12px;z-index:2;display:none;align-items:center;gap:8px;background:var(--forest);color:#F6EFE4;border:0;border-radius:8px;padding:10px 16px;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;cursor:pointer}
+.vplay.on{display:inline-flex}
 /* builder */
-.build{display:grid;grid-template-columns:1fr 360px;gap:16px}
+.build{display:grid;grid-template-columns:1fr 360px;gap:18px}
 @media(max-width:860px){.build{grid-template-columns:1fr}}
 .pets{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
 @media(max-width:860px){.pets{grid-template-columns:repeat(3,1fr)}}
-.pet{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:13px 6px;text-align:center;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;color:#4E5E6B;transition:.16s}
-.pet .e{font-size:22px;display:block;line-height:1.4}
-.pet.on{border-color:var(--teal);background:#EAF7F5;color:#0B5F5B;box-shadow:0 6px 16px rgba(15,124,119,.14)}
+.pet{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 6px;text-align:center;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:14px;font-weight:700;color:#544C43;transition:.16s}
+.pet.on{border-color:var(--forest);background:#EFF3F0;color:var(--forest)}
 .list{display:grid;gap:8px}
-.item{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:13px;padding:10px 12px;cursor:pointer;font-size:13.5px;color:#3D4B57;transition:.15s}
-.item.on{border-color:var(--coral);background:#FFF3EF}
-.item .box{width:20px;height:20px;border-radius:6px;border:2px solid #D9CDBD;display:grid;place-items:center;color:#fff;font-size:12px;flex:0 0 auto}
-.item.on .box{background:var(--coral);border-color:var(--coral)}
-.item .tag{margin-inline-start:auto;font-size:11px;color:#8A97A2}
-.summary{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:16px;position:sticky;top:80px}
-.summary h3{font-size:16px;margin-bottom:8px}
-.summary ul{list-style:none;font-size:13px;color:#465562;margin-bottom:12px}
-.summary li{padding:4px 0;border-bottom:1px dashed #EFE6D9}
+.item{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:11px 13px;cursor:pointer;font-size:13.5px;color:#3D3830;transition:.15s}
+.item.on{border-color:var(--clay);background:#FBF1EA}
+.item .box{width:19px;height:19px;border-radius:4px;border:1.5px solid #D3C7B4;display:grid;place-items:center;color:#fff;font-size:12px;flex:0 0 auto}
+.item.on .box{background:var(--clay);border-color:var(--clay)}
+.item .tag{margin-inline-start:auto;font-size:11px;color:#8B8172}
+.summary{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px;position:sticky;top:84px}
+.summary h3{font-size:16px;margin-bottom:9px}
+.summary ul{list-style:none;font-size:13px;color:#4A443B;margin-bottom:12px}
+.summary li{padding:5px 0;border-bottom:1px dashed #EEE6D8}
 .summary li:last-child{border:0}
-.summary .empty{color:#93A0AB;font-size:12.5px}
-.summary .note{font-size:11.5px;color:var(--mut);margin-top:10px;border-top:1px dashed #EFE6D9;padding-top:9px}
+.summary .empty{color:#93897A;font-size:12.5px}
+.summary .note{font-size:11.5px;color:var(--mut);margin-top:11px;border-top:1px dashed #EEE6D8;padding-top:10px}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
 @media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
-.gal figure{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.gal figure{border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .gal img{width:100%;height:150px;object-fit:cover}
 /* reviews */
 .revs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 @media(max-width:860px){.revs{grid-template-columns:1fr}}
-.rev{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:15px;font-size:13px;color:#465562}
-.rev b{display:block;font-size:12px;color:#0B5F5B;margin-bottom:6px;font-family:'Baloo Bhaijaan 2',sans-serif}
-.rev .st{color:#F0A93B;font-size:12px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;font-size:13px;color:#4A443B}
+.rev b{display:block;font-size:12.5px;color:var(--forest);margin-bottom:6px;font-family:'Tajawal',sans-serif;font-weight:800}
+.rev .st{color:#C08A3E;font-size:12px;letter-spacing:1px}
 /* band + info */
-.band{background:linear-gradient(120deg,#0F7C77,#12A39B 65%,#2BB3A6);color:#fff;border-radius:22px;padding:26px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.band{background:linear-gradient(120deg,#1E4038,#2C5B4E 70%,#35695A);color:#F6EFE4;border-radius:10px;padding:28px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .band h2{font-size:21px}
-.band p{color:#DCF4F1;font-size:13px;margin-top:5px;max-width:52ch}
+.band p{color:#D6E2DC;font-size:13px;margin-top:5px;max-width:52ch}
 .info{display:grid;grid-template-columns:1.05fr .95fr;gap:14px}
 @media(max-width:860px){.info{grid-template-columns:1fr}}
-.box{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:17px}
-.box h3{font-size:15px;margin-bottom:9px}
-.kv{display:flex;gap:10px;font-size:13px;color:#465562;padding:7px 0;border-bottom:1px dashed #EFE6D9}
+.box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.box h3{font-size:15px;margin-bottom:10px}
+.kv{display:flex;gap:10px;font-size:13px;color:#4A443B;padding:8px 0;border-bottom:1px dashed #EEE6D8}
 .kv:last-child{border:0}
-.kv b{color:var(--ink);min-width:72px;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:12.5px}
-footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8A97A2;font-size:12px;text-align:center;line-height:2}
-.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#25D366;color:#062B14;font-weight:800;padding:11px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.18);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
+.kv b{color:var(--ink);min-width:72px;font-family:'Tajawal',sans-serif;font-weight:800;font-size:12.5px}
+footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8B8172;font-size:12px;text-align:center;line-height:2}
+.wa{position:fixed;inset-inline-start:14px;bottom:14px;z-index:60;background:#1E4038;color:#F6EFE4;font-weight:700;padding:11px 17px;border-radius:8px;box-shadow:0 10px 26px rgba(24,40,34,.28);font-size:13.5px;display:inline-flex;gap:7px;align-items:center;font-family:'Tajawal',sans-serif}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
 </head>
@@ -132,12 +137,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8A97A2;font-s
 
 <section style="padding-top:26px">
   <div class="wrap">
-    <h2 class="sec-h">حوض السمك بتاعهم — حرّكه بإيدك</h2>
-    <p class="sec-p">قسم الأسماك والزينة واحد من الأقسام اللي عندهم. حرّك الماوس أو إصبعك جوه الحوض والسمك بيتحرك معاك.</p>
+    <h2 class="sec-h">حوض السمك بتاعهم</h2>
+    <p class="sec-p">قسم الأسماك والزينة واحد من الأقسام اللي عندهم. الفيديو ده من حوض أسماك حقيقي — شوف قسم الأسماك عندهم قبل ما تروح.</p>
     <div class="aq">
-      <canvas id="fish"></canvas>
+      <video id="tankVid" autoplay muted loop playsinline preload="metadata" disablepictureinpicture tabindex="-1" aria-label="حوض أسماك حقيقي">
+        <source src="barkadelo-tank.mp4" type="video/mp4">
+      </video>
       <div class="badge">أسماك وزينة</div>
-      <div class="hint">حرّك المؤشر جوه الحوض</div>
+      <button class="vplay" id="tankPlay" type="button">▶ شغّل الفيديو</button>
     </div>
   </div>
 </section>
@@ -234,7 +241,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8A97A2;font-s
 <script src="barkadelo-photos2.js"></script>
 <script src="barkadelo-photos3.js"></script>
 <script src="barkadelo-photos4.js"></script>
-<script src="three.min.js"></script>
 <script>
 (function(){
   var P = Object.assign({},window.BK_P,window.BK_P1,window.BK_P2,window.BK_P3,window.BK_P4);
@@ -247,91 +253,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8A97A2;font-s
     f.innerHTML='<img src="'+u(P[k])+'" alt="صورة من محل باركاديلو على جوجل ماب">';
     gal.appendChild(f);
   });
-
-  // ---- 3D aquarium
-  var cv=document.getElementById('fish');
-  var renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-  var scene=new THREE.Scene();
-  var cam=new THREE.PerspectiveCamera(45,1,0.1,100);
-  cam.position.set(0,0,7.2);
-  scene.add(new THREE.HemisphereLight(0xffffff,0x7fc9c4,1.5));
-  var dl=new THREE.DirectionalLight(0xffffff,1.1); dl.position.set(3,5,6); scene.add(dl);
-
-  // water caustics plane
-  var water=new THREE.Mesh(new THREE.PlaneGeometry(20,20,1,1),new THREE.MeshBasicMaterial({color:0x9FD8D4,transparent:true,opacity:0.35}));
-  water.position.z=-2.4; scene.add(water);
-
-  function fishMesh(col,tail){
-    var g=new THREE.Group();
-    var body=new THREE.Mesh(new THREE.SphereGeometry(0.34,18,14),new THREE.MeshStandardMaterial({color:col,roughness:0.45,metalness:0.15}));
-    body.scale.set(1.5,1,0.7); g.add(body);
-    var t=new THREE.Mesh(new THREE.ConeGeometry(0.3,0.5,4),new THREE.MeshStandardMaterial({color:tail,roughness:0.5}));
-    t.rotation.z=Math.PI/2; t.position.x=-0.62; g.add(t);
-    var e=new THREE.Mesh(new THREE.SphereGeometry(0.06,8,8),new THREE.MeshBasicMaterial({color:0x1B2B33}));
-    e.position.set(0.36,0.08,0.2); g.add(e);
-    return g;
-  }
-  var fishes=[], cols=[0xFF7A59,0xFFC24B,0x2BB3A6,0x6C8CFF,0xFF9EC4,0x9AD06B];
-  for(var i=0;i<6;i++){
-    var f=fishMesh(cols[i],cols[(i+2)%cols.length]);
-    var s=0.7+Math.random()*0.6;
-    f.scale.setScalar(s);
-    f.position.set(-3.2+Math.random()*6.4,-1.2+Math.random()*2.4,-1+Math.random()*1.6);
-    f.userData={ph:Math.random()*6.28,sp:0.5+Math.random()*0.5,dir:Math.random()>0.5?1:-1,base:f.position.y};
-    scene.add(f); fishes.push(f);
-  }
-  // bubbles
-  var bg=new THREE.BufferGeometry(), NB=90, bp=new Float32Array(NB*3);
-  for(var j=0;j<NB;j++){bp[j*3]=-3.4+Math.random()*6.8;bp[j*3+1]=-2+Math.random()*4;bp[j*3+2]=-1+Math.random()*1.5;}
-  bg.setAttribute('position',new THREE.BufferAttribute(bp,3));
-  var bubbles=new THREE.Points(bg,new THREE.PointsMaterial({color:0xFFFFFF,size:0.1,transparent:true,opacity:0.75,depthWrite:false}));
-  scene.add(bubbles);
-  // plants
-  var pm=new THREE.MeshStandardMaterial({color:0x2E8B57,roughness:0.8});
-  [[-3,-2],[2.8,-2.05],[1.2,-2.1],[-1.6,-2.05]].forEach(function(p,k){
-    for(var q=0;q<3;q++){
-      var blade=new THREE.Mesh(new THREE.ConeGeometry(0.12,1.2+q*0.25,6),pm);
-      blade.position.set(p[0]+q*0.16,p[1]+0.6,-1.2+k*0.2);
-      blade.rotation.z=(q-1)*0.25; scene.add(blade);
-    }
-  });
-
-  var mouse={x:0,y:0};
-  cv.addEventListener('pointermove',function(e){
-    var r=cv.getBoundingClientRect();
-    mouse.x=((e.clientX-r.left)/r.width)*2-1;
-    mouse.y=((e.clientY-r.top)/r.height)*2-1;
-  });
-  cv.addEventListener('touchmove',function(e){
-    var r=cv.getBoundingClientRect(), t=e.touches[0];
-    mouse.x=((t.clientX-r.left)/r.width)*2-1;
-    mouse.y=((t.clientY-r.top)/r.height)*2-1;
-  },{passive:true});
-
-  function size(){var w=cv.clientWidth||360,h=cv.clientHeight||330;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
-  window.addEventListener('resize',size); size();
-
-  var t0=performance.now();
-  function loop(now){
-    var t=(now-t0)/1000;
-    fishes.forEach(function(f,i){
-      var d=f.userData;
-      f.position.x += d.dir*d.sp*0.02;
-      if(f.position.x>3.5) d.dir=-1;
-      if(f.position.x<-3.5) d.dir=1;
-      f.position.y = d.base + Math.sin(t*1.2+d.ph)*0.22 + (-mouse.y*0.5);
-      f.rotation.y = d.dir>0 ? 0 : Math.PI;
-      f.rotation.z = Math.sin(t*3+d.ph)*0.06;
-      f.position.z = -1 + Math.sin(t*0.7+d.ph)*0.5 + (-mouse.x*0.4*(i%2?1:-1));
-    });
-    var pos=bg.attributes.position.array;
-    for(var k=0;k<NB;k++){ pos[k*3+1]+=0.008; if(pos[k*3+1]>2.6){pos[k*3+1]=-2.1;} }
-    bg.attributes.position.needsUpdate=true;
-    renderer.render(scene,cam);
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
 
   // ---- bag builder
   var NEEDS={
@@ -372,6 +293,24 @@ footer{border-top:1px solid var(--line);padding:26px 0 42px;color:#8A97A2;font-s
     };
   });
   render();
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('tankVid'), btn=document.getElementById('tankPlay');
+  if(!v) return;
+  v.muted=true; v.loop=true;
+  v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('webkit-playsinline','');
+  function show(){ if(btn) btn.classList.add('on'); }
+  function hide(){ if(btn) btn.classList.remove('on'); }
+  function play(){ var p=v.play(); if(p&&p.then){p.then(hide).catch(show);} else { hide(); } }
+  play();
+  v.addEventListener('playing',hide);
+  v.addEventListener('pause',function(){ if(!v.ended) show(); });
+  function kick(){ if(v.paused) play(); }
+  document.addEventListener('touchstart',kick,{passive:true});
+  document.addEventListener('click',kick);
+  if(btn) btn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); play(); });
 })();
 </script>
 <script src="premium-motion.js" defer></script>
