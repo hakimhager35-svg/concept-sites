@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html data-studio="badeer" lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -92,6 +92,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8E8492;font-s
 @media(prefers-reduced-motion:reduce){.ci.active{display:none}}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
+<link rel="stylesheet" href="../studio-v2.css">
 </head>
 <body>
 <div class="ci" id="ci">
@@ -144,12 +145,12 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8E8492;font-s
       <div class="panel">
         <p class="plabel">لون الستارة</p>
         <div class="cols" id="cols">
-          <button class="sw on" data-c="#B9A48C" style="background:#B9A48C"></button>
-          <button class="sw" data-c="#8E6C8A" style="background:#8E6C8A"></button>
-          <button class="sw" data-c="#C98B8B" style="background:#C98B8B"></button>
-          <button class="sw" data-c="#6E7F8D" style="background:#6E7F8D"></button>
-          <button class="sw" data-c="#4A2C4D" style="background:#4A2C4D"></button>
-          <button class="sw" data-c="#E3C568" style="background:#E3C568"></button>
+          <button class="sw on" aria-label="بيج فاتح" aria-pressed="true" data-c="#B9A48C" style="background:#B9A48C"></button>
+          <button class="sw" aria-label="موف هادي" aria-pressed="false" data-c="#8E6C8A" style="background:#8E6C8A"></button>
+          <button class="sw" aria-label="وردي" aria-pressed="false" data-c="#C98B8B" style="background:#C98B8B"></button>
+          <button class="sw" aria-label="أزرق رمادي" aria-pressed="false" data-c="#6E7F8D" style="background:#6E7F8D"></button>
+          <button class="sw" aria-label="بنفسجي غامق" aria-pressed="false" data-c="#4A2C4D" style="background:#4A2C4D"></button>
+          <button class="sw" aria-label="ذهبي" aria-pressed="false" data-c="#E3C568" style="background:#E3C568"></button>
         </div>
         <a class="btn" id="ask" href="#" target="_blank" rel="noopener" style="width:100%;justify-content:center;margin-top:14px">اسأل عن اللون ده على واتساب</a>
         <p class="note">الأسعار والمقاسات مش منشورة على صفحتهم، فمش هنخترعها — اسألهم على واتساب.</p>
@@ -258,7 +259,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 42px;color:#8E8492;font-s
   Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(b){
     b.onclick=function(){
       curColor=colorName[b.dataset.c]||'اللون ده';
-      Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(x){x.classList.toggle('on',x===b)});
+      Array.prototype.forEach.call(document.querySelectorAll('#cols .sw'),function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});
       setAsk();
     };
   });

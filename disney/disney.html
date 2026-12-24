@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html data-studio="disney" lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -100,7 +100,8 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
 @media(max-width:860px){.day .model-view{height:275px}}
 </style>
 <link rel="stylesheet" href="premium-motion.css">
-</head>
+<link rel="stylesheet" href="../studio-v2.css">
+<style>.model-reset{display:block}.model-reset:disabled{opacity:.65;cursor:wait}</style></head>
 <body>
 <div class="strip">نموذج تصميم مقترح — إعداد هاجر عبد الحكيم · الصفحة دي مش الموقع الرسمي للنشاط، ومحتواها للعرض بس.</div>
 <header>
@@ -144,7 +145,7 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
     <div class="day">
       <div class="model-view " data-exact-model="nursery" data-src="../media/playground-tower-v2.glb" tabindex="0" role="region" aria-label="نموذج تفاعلي لبرج ألعاب وزحليقة للأطفال">
         <p class="model-state" role="status">النموذج ثلاثي الأبعاد بيحمّل…</p>
-        <button class="model-reset" type="button">رجّع زاوية العرض</button>
+        <button class="model-reset" type="button" disabled>رجّع زاوية العرض</button>
       </div>
     </div>
     <p class="model-credit">النموذج: <a href="https://tevy.dev/models/playground-slide-tower">Playground Slide Tower</a> · tevy · CC0</p>
@@ -278,6 +279,14 @@ body .ux-top{inset-inline-start:auto;inset-inline-end:14px}
 })();
 </script>
 <script src="premium-motion.js" defer></script>
+<script>
+document.querySelectorAll('[data-exact-model]').forEach(function(model){
+  var reset=model.querySelector('.model-reset');
+  function update(){reset.disabled=model.dataset.ready!=='true';}
+  new MutationObserver(update).observe(model,{attributes:true,attributeFilter:['data-ready']});
+  update();
+});
+</script>
 <script type="module" src="../media/concept-3d-viewer-v2.js"></script>
 </body>
 </html>
